@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T21:29:19.076697+00:00",
+  "as_of": "2026-12-05T02:58:16.094300+00:00",
   "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
   "source": "ESPN (endpoint no oficial, sin garantía de disponibilidad)",
@@ -16107,65 +16107,10 @@
         "abbr": "PHI",
         "name": "Philadelphia 76ers"
       },
-      "status": "pre",
-      "home_score": null,
-      "away_score": null,
+      "status": "post",
+      "home_score": 107,
+      "away_score": 98,
       "source": "https://www.espn.com/nba/game/_/gameId/401909450",
-      "context": {
-        "injuries": {
-          "home": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          },
-          "away": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          }
-        },
-        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
-        "news": [
-          {
-            "title": "Philadelphia 76ers vs Atlanta Hawks Dec 4, 2026 Game Summary",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ERXF5RFN1TXJpVlJJRkJRcS1lWXYxWlJTV1gxR2VVQmxWUGhLck4ta0NqSUl3MDRrYWZqVlFsbjNVeWM1ZXA4VGEyNS0ycVNhYk1vTEdWQWtzUQ?oc=5",
-            "published": "Fri, 04 Dec 2026 19:10:17 GMT",
-            "source": "NBA.com",
-            "feed": "Google News"
-          },
-          {
-            "title": "Philadelphia 76ers @ Atlanta Hawks: Live game updates, stats, play-by-play",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81bU9YS2pMaUhlUGttWFNESlpnTGw2UDFjZVg1SjNMVXdnOVh5UlVZWVhNc3ZqVmV4Z3MxbHBSYzlhc0NjOEVWTU9vSjEzTlR4cG1PSjJnUlNPN0tDZVdzVC0tdUVCQjNPMTJ1cm14bXVlM2R4MVdyUkdKOUJuUQ?oc=5",
-            "published": "Fri, 04 Dec 2026 19:19:39 GMT",
-            "source": "Yahoo Sports",
-            "feed": "Google News"
-          },
-          {
-            "title": "Atlanta Hawks - Philadelphia 76ers NBA Cup Preview: Injuries, Odds, Score Prediction & Projected Starters",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSF9hNDhJMHkzOHRfbmp4QmlXTVNSNWRWdng0UFZyc2VXVDdFOTM3RFJzVGxFTXBVQXlhZjZYVjN4M05uOFo2b3F6bzh5YWdqXzRrUC1Vd0J0R1Z6Tk1pSDhtSU5kY2RBNEJmZFk1Q0ZuNzREQW9oRXhUOTBiTmNHSkItSVBabExMWDBFQUh0TnI5ZlF1VWljenFSUHBuNzVYSFA0M2xKUG1LS2MyTDlzd01iajhUenFZYUF6VXA3OXBDN3JxQUt0eHFfUGNHS2lpRk9QMEUtVXFvS0VlS1E?oc=5",
-            "published": "Fri, 04 Dec 2026 15:00:02 GMT",
-            "source": "Sports Illustrated",
-            "feed": "Google News"
-          },
-          {
-            "title": "How to watch 76ers vs. Hawks: TV channel and streaming options for December 4",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJKNTRzOFl1bXVGQXg2Z2JSbHJGYU1vb05Lb1VpNE9XaXNyNjM4YTJQQkFTNWtLRC1Sbk1zRjdLSEFpSXByakFkekdVQjEwTTFuNG96T3dmN3hRTUt6LUdvelp5YmpsUkE0TGwzS3lFTkZtQnlBNEpvS2hsMVo0Q2Rkanltb19odHlSVU8wcm1NcU9Rc25fTw?oc=5",
-            "published": "Fri, 04 Dec 2026 20:04:10 GMT",
-            "source": "The New York Times",
-            "feed": "Google News"
-          }
-        ],
-        "forum": {
-          "status": "No conectado",
-          "discussion_url": "https://www.reddit.com/r/nba/search/?q=76ers+Hawks&restrict_sr=1&sort=new&t=day",
-          "posts": [],
-          "count": 0
-        },
-        "analysis_notes": [
-          "Noticias y foros son contexto, no una encuesta representativa.",
-          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
-          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
-        ],
-        "context_updated_at": "2026-12-04T21:29:44.065309+00:00"
-      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 57.3,
@@ -16214,6 +16159,183 @@
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      },
+      "lineups": {
+        "home": [
+          {
+            "id": "4431680",
+            "name": "Onyeka Okongwu",
+            "starter": true,
+            "game_pts": 10.0,
+            "game_reb": 4.0,
+            "game_ast": 2.0,
+            "game_min": "28"
+          },
+          {
+            "id": "4701230",
+            "name": "Jalen Johnson",
+            "starter": true,
+            "game_pts": 23.0,
+            "game_reb": 9.0,
+            "game_ast": 6.0,
+            "game_min": "34"
+          },
+          {
+            "id": "4278039",
+            "name": "Nickeil Alexander-Walker",
+            "starter": true,
+            "game_pts": 21.0,
+            "game_reb": 3.0,
+            "game_ast": 2.0,
+            "game_min": "31"
+          },
+          {
+            "id": "4869342",
+            "name": "Dyson Daniels",
+            "starter": true,
+            "game_pts": 17.0,
+            "game_reb": 10.0,
+            "game_ast": 3.0,
+            "game_min": "38"
+          },
+          {
+            "id": "5149077",
+            "name": "Kingston Flemings",
+            "starter": true,
+            "game_pts": 4.0,
+            "game_reb": 6.0,
+            "game_ast": 9.0,
+            "game_min": "31"
+          },
+          {
+            "id": "4280151",
+            "name": "Corey Kispert",
+            "starter": false,
+            "game_pts": 7.0,
+            "game_reb": 6.0,
+            "game_ast": 1.0,
+            "game_min": "19"
+          },
+          {
+            "id": "5106262",
+            "name": "Zuby Ejiofor",
+            "starter": false,
+            "game_pts": 2.0,
+            "game_reb": 4.0,
+            "game_ast": 3.0,
+            "game_min": "20"
+          },
+          {
+            "id": "3146557",
+            "name": "Jock Landale",
+            "starter": false,
+            "game_pts": 2.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "4"
+          },
+          {
+            "id": "4397020",
+            "name": "Luguentz Dort",
+            "starter": false,
+            "game_pts": 3.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "4"
+          },
+          {
+            "id": "4397183",
+            "name": "Aaron Wiggins",
+            "starter": false,
+            "game_pts": 18.0,
+            "game_reb": 7.0,
+            "game_ast": 3.0,
+            "game_min": "31"
+          }
+        ],
+        "away": [
+          {
+            "id": "1966",
+            "name": "LeBron James",
+            "starter": true,
+            "game_pts": 28.0,
+            "game_reb": 4.0,
+            "game_ast": 4.0,
+            "game_min": "36"
+          },
+          {
+            "id": "4870562",
+            "name": "Dominick Barlow",
+            "starter": true,
+            "game_pts": 8.0,
+            "game_reb": 5.0,
+            "game_ast": 0.0,
+            "game_min": "25"
+          },
+          {
+            "id": "3059318",
+            "name": "Joel Embiid",
+            "starter": true,
+            "game_pts": 24.0,
+            "game_reb": 7.0,
+            "game_ast": 9.0,
+            "game_min": "35"
+          },
+          {
+            "id": "4431678",
+            "name": "Tyrese Maxey",
+            "starter": true,
+            "game_pts": 15.0,
+            "game_reb": 4.0,
+            "game_ast": 4.0,
+            "game_min": "40"
+          },
+          {
+            "id": "5124612",
+            "name": "VJ Edgecombe",
+            "starter": true,
+            "game_pts": 15.0,
+            "game_reb": 6.0,
+            "game_ast": 6.0,
+            "game_min": "36"
+          },
+          {
+            "id": "4432446",
+            "name": "Jabari Walker",
+            "starter": false,
+            "game_pts": 4.0,
+            "game_reb": 4.0,
+            "game_ast": 0.0,
+            "game_min": "12"
+          },
+          {
+            "id": "5105637",
+            "name": "Adem Bona",
+            "starter": false,
+            "game_pts": 0.0,
+            "game_reb": 2.0,
+            "game_ast": 0.0,
+            "game_min": "13"
+          },
+          {
+            "id": "2581018",
+            "name": "Kentavious Caldwell-Pope",
+            "starter": false,
+            "game_pts": 4.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "24"
+          },
+          {
+            "id": "4351851",
+            "name": "Anfernee Simons",
+            "starter": false,
+            "game_pts": 0.0,
+            "game_reb": 0.0,
+            "game_ast": 2.0,
+            "game_min": "20"
+          }
+        ]
       }
     },
     {
@@ -16230,65 +16352,10 @@
         "abbr": "SA",
         "name": "San Antonio Spurs"
       },
-      "status": "pre",
+      "status": "in",
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401909451",
-      "context": {
-        "injuries": {
-          "home": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          },
-          "away": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          }
-        },
-        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
-        "news": [
-          {
-            "title": "San Antonio Spurs vs Dallas Mavericks Dec 4, 2026 Game Summary",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oTUVKMktkdUVab2EzMlpic3dsampEOE5xajY3a29kRUtUNktYZHhZeVU2dGJRdC1sWFhCVmwwZDNORjFBcHpFdEhsQmxlcTZ1OHZuZ1hwM3k3QQ?oc=5",
-            "published": "Fri, 04 Dec 2026 20:20:27 GMT",
-            "source": "NBA.com",
-            "feed": "Google News"
-          },
-          {
-            "title": "San Antonio Spurs @ Dallas Mavericks: Live game updates, stats, play-by-play",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjN1Q0QwZzdRTUhoODdqUTZ3TXExZHVaNXVES05PYm1iNVpKLWJ3Y1pwYVJsOEtqcVpKcmpyaFdJYTU0d0pIRXpmeWk0QWJmTzJIOFRFQklFUFRuOW9pYm9XZi1LOHZPTEtFcGFZUkRpZmpsdEsxb1ZhZzhOaVhKNg?oc=5",
-            "published": "Fri, 04 Dec 2026 19:17:54 GMT",
-            "source": "Yahoo Sports",
-            "feed": "Google News"
-          },
-          {
-            "title": "San Antonio Spurs @ Dallas Mavericks Odds",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2Z1Q0llZGVFczQ3RFl1YUZlb1JkMm8wUW5sdnRrTm9XY2xQLUhiTllzekwwclRWLTBWSWVBMW5MVFZNdHRrV05HVFUtUVlkOVhYZDNtTlBVSWEzRGNDU1lKS255VURzWW85clpuTExndWNza2dVakVxVGFueGpxUTFyQXU4Vlk5NUJfMUNkNFNHTzNzUGc?oc=5",
-            "published": "Fri, 04 Dec 2026 17:47:29 GMT",
-            "source": "FanDuel Sportsbook",
-            "feed": "Google News"
-          },
-          {
-            "title": "The Quarterfinals Are Here: Preview, How to Watch Spurs vs. Mavericks in NBA Cup",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazA4WTNLTjBJeHJ6bkJ4SDdpTC05dUpabWJyMjExMXQ4TS1tOVc4NldmeXdmTFVMdTlsb2Jnek1MVzhaci1tV3JLWGlHLVJsQ1lpUjNSYmFqYjAzbENqS3ZIUTBwbXN6MHVBZVU0anpXNTc2cV8wakdSdFV2M2RBRWJDUG5wekh5TS0yRXdWUlhjeE9EWW1yWEY3TzhGalJvRnh1M1RZUEUtZDE0Z3VibWY3WFhvUy0weGlWTHNFYUQyUFZoZ2R5eERB?oc=5",
-            "published": "Fri, 04 Dec 2026 17:24:22 GMT",
-            "source": "Sports Illustrated",
-            "feed": "Google News"
-          }
-        ],
-        "forum": {
-          "status": "No conectado",
-          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Spurs+Mavericks&restrict_sr=1&sort=new&t=day",
-          "posts": [],
-          "count": 0
-        },
-        "analysis_notes": [
-          "Noticias y foros son contexto, no una encuesta representativa.",
-          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
-          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
-        ],
-        "context_updated_at": "2026-12-04T21:29:44.712200+00:00"
-      },
       "head_to_head": [
         {
           "date": "2026-11-04",
@@ -16351,6 +16418,138 @@
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      },
+      "lineups": {
+        "home": [
+          {
+            "id": "4278049",
+            "name": "Daniel Gafford",
+            "starter": true,
+            "game_pts": 10.0,
+            "game_reb": 1.0,
+            "game_ast": 1.0,
+            "game_min": "6"
+          },
+          {
+            "id": "4278078",
+            "name": "P.J. Washington",
+            "starter": true,
+            "game_pts": 0.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "6"
+          },
+          {
+            "id": "5041939",
+            "name": "Cooper Flagg",
+            "starter": true,
+            "game_pts": 2.0,
+            "game_reb": 1.0,
+            "game_ast": 0.0,
+            "game_min": "6"
+          },
+          {
+            "id": "5211175",
+            "name": "Zaccharie Risacher",
+            "starter": true,
+            "game_pts": 0.0,
+            "game_reb": 0.0,
+            "game_ast": 2.0,
+            "game_min": "6"
+          },
+          {
+            "id": "6442",
+            "name": "Kyrie Irving",
+            "starter": true,
+            "game_pts": 5.0,
+            "game_reb": 2.0,
+            "game_ast": 2.0,
+            "game_min": "6"
+          },
+          {
+            "id": "4593125",
+            "name": "Santi Aldama",
+            "starter": false,
+            "game_pts": 0.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "-"
+          },
+          {
+            "id": "4432582",
+            "name": "Max Christie",
+            "starter": false,
+            "game_pts": 0.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "--"
+          }
+        ],
+        "away": [
+          {
+            "id": "5104157",
+            "name": "Victor Wembanyama",
+            "starter": true,
+            "game_pts": 0.0,
+            "game_reb": 1.0,
+            "game_ast": 0.0,
+            "game_min": "6"
+          },
+          {
+            "id": "4066259",
+            "name": "De'Aaron Fox",
+            "starter": true,
+            "game_pts": 3.0,
+            "game_reb": 2.0,
+            "game_ast": 2.0,
+            "game_min": "4"
+          },
+          {
+            "id": "4395630",
+            "name": "Devin Vassell",
+            "starter": true,
+            "game_pts": 3.0,
+            "game_reb": 0.0,
+            "game_ast": 1.0,
+            "game_min": "6"
+          },
+          {
+            "id": "4845367",
+            "name": "Stephon Castle",
+            "starter": true,
+            "game_pts": 2.0,
+            "game_reb": 3.0,
+            "game_ast": 3.0,
+            "game_min": "6"
+          },
+          {
+            "id": "5037871",
+            "name": "Dylan Harper",
+            "starter": true,
+            "game_pts": 7.0,
+            "game_reb": 1.0,
+            "game_ast": 0.0,
+            "game_min": "6"
+          },
+          {
+            "id": "4592479",
+            "name": "Julian Champagnie",
+            "starter": false,
+            "game_pts": 3.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "2"
+          },
+          {
+            "id": "3064560",
+            "name": "Luke Kornet",
+            "starter": false,
+            "game_pts": 0.0,
+            "game_reb": 0.0,
+            "game_ast": 0.0,
+            "game_min": "--"
+          }
+        ]
       }
     },
     {
@@ -16467,19 +16666,19 @@
       },
       "elo_baseline_home_pct": 60.1,
       "revised_prediction": {
-        "home_pct": 67.8,
-        "away_pct": 32.2,
-        "predicted_at": "2026-12-04T10:43:48.923850+00:00",
+        "home_pct": 65.7,
+        "away_pct": 34.3,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
         "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 76.9
+        "elo_baseline_home_pct": 77.2
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Portland Trail Blazers",
         "opponent": "Memphis Grizzlies",
-        "favorite_pct_original": 67.8,
+        "favorite_pct_original": 65.7,
         "classification": "Ventaja moderada",
         "observations": [
           "El favorito llega con menos días de descanso registrado."
@@ -16607,16 +16806,23 @@
         "locked": true
       },
       "elo_baseline_home_pct": 58.0,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 49.0,
+        "away_pct": 51.0,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por ventaja de localía.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 45.4
+      },
       "scouting": {
         "version": "contexto-v1",
-        "favorite": "Utah Jazz",
-        "opponent": "Milwaukee Bucks",
-        "favorite_pct_original": 51.7,
+        "favorite": "Milwaukee Bucks",
+        "opponent": "Utah Jazz",
+        "favorite_pct_original": 51.0,
         "classification": "Partido muy cerrado",
         "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
-          "El favorito llega con menos días de descanso registrado."
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
         ],
         "home_form": {
           "games": 10,
@@ -16667,18 +16873,23 @@
         "locked": true
       },
       "elo_baseline_home_pct": 51.5,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 48.3,
+        "away_pct": 51.7,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por defensa reciente y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 57.0
+      },
       "scouting": {
         "version": "contexto-v1",
-        "favorite": "Cleveland Cavaliers",
-        "opponent": "Orlando Magic",
-        "favorite_pct_original": 50.2,
+        "favorite": "Orlando Magic",
+        "opponent": "Cleveland Cavaliers",
+        "favorite_pct_original": 51.7,
         "classification": "Partido muy cerrado",
         "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
-          "Alerta: el rival tiene un mejor margen de puntos reciente.",
-          "Alerta: el rival tiene mayor porcentaje de victorias recientes.",
-          "El favorito llega con menos días de descanso registrado."
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
         ],
         "home_form": {
           "games": 10,
@@ -16729,12 +16940,20 @@
         "locked": true
       },
       "elo_baseline_home_pct": 69.2,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 76.7,
+        "away_pct": 23.3,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 91.8
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "New York Knicks",
         "opponent": "Washington Wizards",
-        "favorite_pct_original": 75.0,
+        "favorite_pct_original": 76.7,
         "classification": "Favorito estadístico",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -23457,8 +23676,8 @@
       "id": "20",
       "abbr": "PHI",
       "name": "Philadelphia 76ers",
-      "rating": 1601.4,
-      "games": 23
+      "rating": 1589.0,
+      "games": 24
     },
     {
       "id": "22",
@@ -23489,18 +23708,18 @@
       "games": 23
     },
     {
+      "id": "1",
+      "abbr": "ATL",
+      "name": "Atlanta Hawks",
+      "rating": 1560.0,
+      "games": 22
+    },
+    {
       "id": "2",
       "abbr": "BOS",
       "name": "Boston Celtics",
       "rating": 1557.1,
       "games": 22
-    },
-    {
-      "id": "1",
-      "abbr": "ATL",
-      "name": "Atlanta Hawks",
-      "rating": 1547.6,
-      "games": 21
     },
     {
       "id": "6",
@@ -23638,17 +23857,24 @@
   ],
   "news": [
     {
-      "title": "Israeli NBA star Deni Avdija cracks top 10 in league’s MVP rankings",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY1RDWjB2R0pCWFU5OEFkYWxYNDVCeFBMbnVfZnV6aHVwM1E0WEFXYTRMbkJmZG9lalhaeVgyZFhjWmt4TnBmNUEzUVZ6NzJ3UXg5SklYaVVyZlhFdVhjQkM2cGdNa3ZYNW42TktER2NEeV9zYnpTNERZeXV1NzhkUGZiVHhfM0NFc1ZUb2lqaTI2Ukk2LUdpUDl6NERjXzZIRWd3cmlJaDVBQXFzVWdpeEln?oc=5",
-      "published": "Fri, 04 Dec 2026 17:45:48 GMT",
-      "source": "The Times of Israel",
+      "title": "How To Bet Today's Best Games: Nuggets-76ers, Louisville-Texas, More — Dec. 2",
+      "url": "https://www.foxsports.com/stories/nba/how-bet-todays-best-games-nuggets-76ers-louisville-texas-more-dec-2",
+      "published": "Wed, 02 Dec 2026 09:28:19 -0500",
+      "source": "FOX Sports",
+      "feed": "FOX Sports"
+    },
+    {
+      "title": "Deni Avdija Makes NBA MVP Ladder's Top 10 for the First Time",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXNuNF9UelRKRHo4WUxlbUxQZ05EQ2xjWjFjNHd1RnJQWkdFcl9aeUVqS2FNX0lmdzlKWm14cnZINGliZlJoNURvMmtqemp4WWtNUmJhRDQ5eWFjeFNvOWwwaTR4aDNvTUY1ejdTdjh2RUloOHpvb3VWdGM2V2VXTnJiMWVFamxua2ZDLXdDYVZBaEs3ZUI4Vl9vUWs5XzJGVU5tUmdsUEpIZEMzcHNhQlpuX2hXVE4ta3ZnYUVLVEVza21oMl8tWW5LbGlGUnVUVGFfdmFBQ2tLbDkxa18xRWx3NDBiZDBNVU16NDBpMA?oc=5",
+      "published": "Sat, 05 Dec 2026 02:19:00 GMT",
+      "source": "Haaretz",
       "feed": "Google News"
     },
     {
-      "title": "Klay Thompson passes Ray Allen for 3rd on NBA's career 3-pointers list",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWFkOGJqVmlGd1NkTF9DREU0QWVqbXFJZU9HZnd1aExZYTd2bHNYaDlTVERNdkNybG83WXNMRmVRV0hnRWt6QUQ4STBvblY0X21acDkzMXM0alZENDk5aThobTYyVi03U1NENFhuRk9wTmJmTF9qQk9DTHJZVUtOWkR5eVgyZ2t2V2tsX0tRcUIwN0tvNFdvUEdnSlBYR1BzM29RZGFOSmd1cU9takpIdzhRaw?oc=5",
-      "published": "Fri, 04 Dec 2026 09:33:41 GMT",
-      "source": "News4JAX",
+      "title": "Israeli NBA star Deni Avdija cracks top 10 in league’s MVP rankings",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY1RDWjB2R0pCWFU5OEFkYWxYNDVCeFBMbnVfZnV6aHVwM1E0WEFXYTRMbkJmZG9lalhaeVgyZFhjWmt4TnBmNUEzUVZ6NzJ3UXg5SklYaVVyZlhFdVhjQkM2cGdNa3ZYNW42TktER2NEeV9zYnpTNERZeXV1NzhkUGZiVHhfM0NFc1ZUb2lqaTI2Ukk2LUdpUDl6NERjXzZIRWd3cmlJaDVBQXFzVWdpeEln?oc=5",
+      "published": "Fri, 04 Dec 2026 17:43:00 GMT",
+      "source": "The Times of Israel",
       "feed": "Google News"
     },
     {
@@ -23659,6 +23885,13 @@
       "feed": "Google News"
     },
     {
+      "title": "Klay Thompson passes Ray Allen for 3rd on NBA's career 3-pointers list",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWFkOGJqVmlGd1NkTF9DREU0QWVqbXFJZU9HZnd1aExZYTd2bHNYaDlTVERNdkNybG83WXNMRmVRV0hnRWt6QUQ4STBvblY0X21acDkzMXM0alZENDk5aThobTYyVi03U1NENFhuRk9wTmJmTF9qQk9DTHJZVUtOWkR5eVgyZ2t2V2tsX0tRcUIwN0tvNFdvUEdnSlBYR1BzM29RZGFOSmd1cU9takpIdzhRaw?oc=5",
+      "published": "Fri, 04 Dec 2026 09:33:41 GMT",
+      "source": "News4JAX",
+      "feed": "Google News"
+    },
+    {
       "title": "Klay rescues Heat and moves to third all-time in triples",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmpCSmdtNURwMVJGazlINDA2MVp6ckoySV9BMHhNUVZ0N2NWSV83T2o0OGdCS09ROEpLbkdlTS10MVE0aWJ1YVRNOUJOVE12U2ZZUHdiemYzSTNTR2RZam51Z2JiQjAteDBVQjRhZGczaVJPN3Jybm1EVGRfVGdnUTYzQWo2bHlLcjlnMzRXTXdpZk94QnfSAZsBQVVfeXFMTWJtLWFuNmZHSndVU2tleUR5WURrN0hMQV9KRG0xekRSSmUtaUZKMWZVVlZHLXd2TDRuaXQ0QjF3RnJYQzd6SWxhTWllN1dSTXVkZ0FqNjZGdjh0a3VLNG52R1VxZnhwTHRjSHNZckQ1bm9iUVVGb0VBeDZ4Z1ZQRGFINDI4MjM4RDNNNXpEY2FaZEs4dUc5eHREUkE?oc=5",
       "published": "Fri, 04 Dec 2026 21:21:00 GMT",
@@ -23666,24 +23899,10 @@
       "feed": "Google News"
     },
     {
-      "title": "A 'semi-retired' Kevin Love still shining light on mental health as he waits for an NBA call",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPaUZoNWgweEdCVVh4eW1hU2pqQUoxMWpMam1Ga05KSElnT01INVRSQmdGQ0MtMlpkZzUybmJXUDdtQ1AxTkZXSGVjQS04TEFRSFNaY1dwQml1VlhDS1o5RzVaZXBzSGNWQ2dubDdaTDBOY0M0anE3ZVp2RkFCLWhkRXlSQ2xJWk1UXzVDZ200UXZ6TlBybUhza0xMaVpKMmFZMVpNM3NUWlprRUNBV3FQMmlGWWtuWEtoRHpfR1pJODNmdFRWSXFjNW9YM29UeEhlUUd2Z0xrdHhxQkJ5ZVpmdENpbXgxbXo0RUtDbXdRV3U2YmhHWW1pRHE1LUZzbWtIMC0tOQ?oc=5",
-      "published": "Fri, 04 Dec 2026 15:45:23 GMT",
-      "source": "Henry Herald",
-      "feed": "Google News"
-    },
-    {
-      "title": "Warriors Send Message to Klay Thompson After Heat Star Surpasses Ray Allen on Historic All-Time List",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaDRDekxhd0dIRGNhSEhlbmVWSVk2ZzdQMk56RmtkeHJyc1hndGMxVjl6Ymg0NlpnT1N5ckNCeHBKTUZzSXM1a3VVSzI2QXc2VmNGal9Pel9pejQ0TXpBMUJSOXFTd1FRZ2VqR0lxVm9QSmpVTGJ2YUZjNExRTkJGQXpGeXdQMl90RDduczMzdHFPWjFsbWN3TVdHR2t4T2RMdlM5NktrMkFyN0ROZTE0U201YzFzZVRlSjRsMmNQRTNPcTg3Rnd6QWd6ZlJUdldTZEJIXzNjWkRMOEppNkJxT0ZBNVJJWVZidDlsd1diZzJGRDZEUFBjbENEQlVvS19fQnMtWkcxVTYxcWR6WU1HRW9fZzZFQQ?oc=5",
-      "published": "Fri, 04 Dec 2026 04:29:35 GMT",
-      "source": "BasketballNews.com",
-      "feed": "Google News"
-    },
-    {
-      "title": "Klay Thompson passes Ray Allen for 3rd on NBA's career 3-pointers list | Ap Sports | pmg-ky2.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSTM1TmhCTUxka0duMlZXOHVIUWlDdzVTLTZGVENteEwtNGZSeWE5R3Bsa2ZFRS1wRUZmUFI2N1NkMG5BcC15RENzRVZobmN5QU56SmdaZ3J1VGROa0Y2M0tTUFRuMmR5VmR6cFc0TUJjLTRIdlhITC1lWXJxM3d4cWxBM011R25CSS1qakVhcnVhMkdlQW9CaTgydC1WODFXdG84ZWJ0NURaUkcwaHZwY3laQWRGSG9KbkpJWlNnVzA1WlRmaGRhV1diOHJjcVNoLUFHQTZtZlVPa2pib1JCdkh2OXNZTl8tTEVabQ?oc=5",
-      "published": "Fri, 04 Dec 2026 02:18:08 GMT",
-      "source": "pmg-ky2.com",
+      "title": "Stephen Curry returns to practice with Warriors and goes through scrimmage to test torn abdominal",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNams5OEhFZHB3RkhueHZKZGE0LVk3Z1VhLTlXSWQxNXdPdFNMSHdjUEtjOVdCYm5ZZEFTOGt1TkVFbVVDMlpSVk1xWGF5Vll6NEJkRWRheXNkOFBoOWEwZHBFeENPU1Rpa1dza2R1SG9BZk5HakxVbk1BaTJkamgxSFNHcjJuQThVdE53VtIBjAFBVV95cUxNams5OEhFZHB3RkhueHZKZGE0LVk3Z1VhLTlXSWQxNXdPdFNMSHdjUEtjOVdCYm5ZZEFTOGt1TkVFbVVDMlpSVk1xWGF5Vll6NEJkRWRheXNkOFBoOWEwZHBFeENPU1Rpa1dza2R1SG9BZk5HakxVbk1BaTJkamgxSFNHcjJuQThVdE53Vg?oc=5",
+      "published": "Fri, 04 Dec 2026 22:07:40 GMT",
+      "source": "WHIO TV",
       "feed": "Google News"
     },
     {
@@ -23699,17 +23918,31 @@
       "published": "Fri, 04 Dec 2026 05:45:48 GMT",
       "source": "Oskaloosa Herald",
       "feed": "Google News"
+    },
+    {
+      "title": "Warriors Send Message to Klay Thompson After Heat Star Surpasses Ray Allen on Historic All-Time List",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaDRDekxhd0dIRGNhSEhlbmVWSVk2ZzdQMk56RmtkeHJyc1hndGMxVjl6Ymg0NlpnT1N5ckNCeHBKTUZzSXM1a3VVSzI2QXc2VmNGal9Pel9pejQ0TXpBMUJSOXFTd1FRZ2VqR0lxVm9QSmpVTGJ2YUZjNExRTkJGQXpGeXdQMl90RDduczMzdHFPWjFsbWN3TVdHR2t4T2RMdlM5NktrMkFyN0ROZTE0U201YzFzZVRlSjRsMmNQRTNPcTg3Rnd6QWd6ZlJUdldTZEJIXzNjWkRMOEppNkJxT0ZBNVJJWVZidDlsd1diZzJGRDZEUFBjbENEQlVvS19fQnMtWkcxVTYxcWR6WU1HRW9fZzZFQQ?oc=5",
+      "published": "Fri, 04 Dec 2026 04:29:35 GMT",
+      "source": "BasketballNews.com",
+      "feed": "Google News"
+    },
+    {
+      "title": "Klay Thompson passes Ray Allen for 3rd on NBA's career 3-pointers list | Ap Sports | pmg-ky2.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSTM1TmhCTUxka0duMlZXOHVIUWlDdzVTLTZGVENteEwtNGZSeWE5R3Bsa2ZFRS1wRUZmUFI2N1NkMG5BcC15RENzRVZobmN5QU56SmdaZ3J1VGROa0Y2M0tTUFRuMmR5VmR6cFc0TUJjLTRIdlhITC1lWXJxM3d4cWxBM011R25CSS1qakVhcnVhMkdlQW9CaTgydC1WODFXdG84ZWJ0NURaUkcwaHZwY3laQWRGSG9KbkpJWlNnVzA1WlRmaGRhV1diOHJjcVNoLUFHQTZtZlVPa2pib1JCdkh2OXNZTl8tTEVabQ?oc=5",
+      "published": "Fri, 04 Dec 2026 02:18:08 GMT",
+      "source": "pmg-ky2.com",
+      "feed": "Google News"
     }
   ],
-  "news_source": "Google News RSS",
-  "news_updated_at": "2026-12-04T21:29:44.712225+00:00",
+  "news_source": "FOX Sports RSS + Google News RSS",
+  "news_updated_at": "2026-12-05T02:58:29.102322+00:00",
   "archive_days": 7,
   "validation": {
-    "completed_predictions": 202,
-    "brier_score": 0.2278,
+    "completed_predictions": 203,
+    "brier_score": 0.2276,
     "baseline_50_brier": 0.25,
-    "favorite_accuracy_pct": 63.9,
-    "log_loss": 0.6463,
+    "favorite_accuracy_pct": 64.0,
+    "log_loss": 0.6459,
     "calibration": [
       {
         "range": "0-20%",
@@ -23725,9 +23958,9 @@
       },
       {
         "range": "40-60%",
-        "count": 77,
-        "average_predicted_pct": 50.1,
-        "actual_home_win_pct": 46.8
+        "count": 78,
+        "average_predicted_pct": 50.2,
+        "actual_home_win_pct": 47.4
       },
       {
         "range": "60-80%",
@@ -23790,9 +24023,9 @@
         },
         {
           "range": "40-60%",
-          "count": 29,
+          "count": 30,
           "average_predicted_pct": 51.2,
-          "actual_home_win_pct": 44.8
+          "actual_home_win_pct": 46.7
         },
         {
           "range": "60-80%",
@@ -23848,10 +24081,10 @@
         "favorite_accuracy_pct": 67.0
       },
       "hybrid-v2-v3-experimental": {
-        "n": 103,
-        "brier": 0.2292,
-        "log_loss": 0.6483,
-        "favorite_accuracy_pct": 61.2
+        "n": 104,
+        "brier": 0.2293,
+        "log_loss": 0.6485,
+        "favorite_accuracy_pct": 61.5
       },
       "logistic-v3-production": {
         "n": 27,
@@ -25263,38 +25496,44 @@
           "predicted_at": "2026-12-03T06:59:35.916664+00:00",
           "home_pct": 76.5,
           "winner": "home"
+        },
+        {
+          "scheduled_at": "2026-12-05T00:00Z",
+          "predicted_at": "2026-12-04T01:08:03.468091+00:00",
+          "home_pct": 50.8,
+          "winner": "home"
         }
       ]
     },
     "prospective_model_comparison": {
-      "completed_paired_games": 103,
-      "pending_forecasts": 11,
+      "completed_paired_games": 104,
+      "pending_forecasts": 10,
       "models": {
         "v2": {
-          "n": 103,
-          "favorite_accuracy_pct": 59.2,
-          "brier": 0.222,
-          "log_loss": 0.6326
+          "n": 104,
+          "favorite_accuracy_pct": 58.7,
+          "brier": 0.2226,
+          "log_loss": 0.6339
         },
         "v3": {
-          "n": 103,
-          "favorite_accuracy_pct": 61.2,
-          "brier": 0.2447,
-          "log_loss": 0.6851
+          "n": 104,
+          "favorite_accuracy_pct": 61.5,
+          "brier": 0.2443,
+          "log_loss": 0.6843
         },
         "hybrid": {
-          "n": 103,
-          "favorite_accuracy_pct": 61.2,
-          "brier": 0.2292,
-          "log_loss": 0.6483
+          "n": 104,
+          "favorite_accuracy_pct": 61.5,
+          "brier": 0.2293,
+          "log_loss": 0.6485
         }
       },
       "selection_policy": "Última captura prepartido con V2, V3 e híbrido guardados al mismo tiempo."
     },
     "elo_comparison": {
-      "n": 103,
-      "model_brier": 0.2292,
-      "elo_brier": 0.2614
+      "n": 104,
+      "model_brier": 0.2293,
+      "elo_brier": 0.2611
     },
     "elo_comparison_by_model": {
       "elo-forma10-v2": {
@@ -25308,9 +25547,9 @@
         "elo_brier": 0.2728
       },
       "hybrid-v2-v3-experimental": {
-        "n": 103,
-        "model_brier": 0.2292,
-        "elo_brier": 0.2614
+        "n": 104,
+        "model_brier": 0.2293,
+        "elo_brier": 0.2611
       }
     },
     "sample_warning": "Comparar con referencia; Brier no demuestra calibración por sí solo.",
@@ -25367,7 +25606,16 @@
       "away_pct": 25.0,
       "model": "hybrid-v2-v3-experimental",
       "result": null,
-      "elo_baseline_home_pct": 69.2
+      "elo_baseline_home_pct": 69.2,
+      "revised_prediction": {
+        "home_pct": 76.7,
+        "away_pct": 23.3,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 91.8
+      }
     },
     {
       "id": "401937098",
@@ -25380,7 +25628,16 @@
       "away_pct": 49.8,
       "model": "hybrid-v2-v3-experimental",
       "result": null,
-      "elo_baseline_home_pct": 51.5
+      "elo_baseline_home_pct": 51.5,
+      "revised_prediction": {
+        "home_pct": 48.3,
+        "away_pct": 51.7,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por defensa reciente y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 57.0
+      }
     },
     {
       "id": "401937097",
@@ -25393,7 +25650,16 @@
       "away_pct": 48.3,
       "model": "hybrid-v2-v3-experimental",
       "result": null,
-      "elo_baseline_home_pct": 58.0
+      "elo_baseline_home_pct": 58.0,
+      "revised_prediction": {
+        "home_pct": 49.0,
+        "away_pct": 51.0,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por ventaja de localía.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 45.4
+      }
     },
     {
       "id": "401937096",
@@ -25421,13 +25687,13 @@
       "result": null,
       "elo_baseline_home_pct": 60.1,
       "revised_prediction": {
-        "home_pct": 67.8,
-        "away_pct": 32.2,
-        "predicted_at": "2026-12-04T10:43:48.923850+00:00",
+        "home_pct": 65.7,
+        "away_pct": 34.3,
+        "predicted_at": "2026-12-05T02:58:16.094300+00:00",
         "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 76.9
+        "elo_baseline_home_pct": 77.2
       }
     },
     {
@@ -25484,7 +25750,11 @@
       "home_pct": 57.3,
       "away_pct": 42.7,
       "model": "hybrid-v2-v3-experimental",
-      "result": null,
+      "result": {
+        "home_score": 107,
+        "away_score": 98,
+        "winner": "home"
+      },
       "elo_baseline_home_pct": 54.0,
       "revised_prediction": {
         "home_pct": 50.8,
@@ -26385,7 +26655,7 @@
     "history_partial": false,
     "missing_historical_days": 0,
     "cached_games": 336,
-    "cached_player_boxes": 280
+    "cached_player_boxes": 282
   },
   "notes": [
     "Modelo activo experimental híbrido: mezcla 50% de V3 y 50% de V2",
