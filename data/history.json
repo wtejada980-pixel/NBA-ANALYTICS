@@ -403637,7 +403637,11 @@
       "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
       "elo_baseline_home_pct": 41.2,
       "scheduled_at": "2026-12-08T00:00Z",
-      "result": null,
+      "result": {
+        "home_score": 138,
+        "away_score": 110,
+        "winner": "home"
+      },
       "model_comparisons": [
         {
           "predicted_at": "2026-12-05T07:49:49.822255+00:00",
@@ -412183,6 +412187,15 @@
           "hybrid_home_pct": 52.8,
           "v2_weight_pct": 50.0,
           "v3_weight_pct": 50.0
+        },
+        {
+          "predicted_at": "2026-12-08T02:58:13.115340+00:00",
+          "scheduled_at": "2026-12-09T00:00Z",
+          "v2_home_pct": 52.8,
+          "v3_home_pct": 52.8,
+          "hybrid_home_pct": 52.8,
+          "v2_weight_pct": 50.0,
+          "v3_weight_pct": 50.0
         }
       ],
       "input_snapshots": [
@@ -413173,6 +413186,203 @@
         },
         {
           "captured_at": "2026-12-07T19:04:07.816942+00:00",
+          "scheduled_at": "2026-12-09T00:00Z",
+          "model": "hybrid-v2-v3-experimental",
+          "home_pct": 52.8,
+          "away_pct": 47.2,
+          "inputs": {
+            "home": {
+              "team_id": "1",
+              "form": {
+                "played": 10,
+                "wins": 7,
+                "margin": 5.07,
+                "win_rate": 0.673,
+                "points_for": 110.2,
+                "points_against": 105.1
+              },
+              "rest_days": 4,
+              "player_trend": 0.2722222222222222,
+              "players": [
+                {
+                  "id": "4701230",
+                  "name": "Jalen Johnson",
+                  "games": 5,
+                  "pts": 23.0,
+                  "reb": 9.6,
+                  "ast": 4.8,
+                  "recent_points": [
+                    23.0,
+                    26.0,
+                    16.0,
+                    26.0,
+                    24.0
+                  ]
+                },
+                {
+                  "id": "4278039",
+                  "name": "Nickeil Alexander-Walker",
+                  "games": 5,
+                  "pts": 16.2,
+                  "reb": 2.6,
+                  "ast": 2.4,
+                  "recent_points": [
+                    21.0,
+                    9.0,
+                    12.0,
+                    19.0,
+                    20.0
+                  ]
+                },
+                {
+                  "id": "4397183",
+                  "name": "Aaron Wiggins",
+                  "games": 5,
+                  "pts": 12.4,
+                  "reb": 2.8,
+                  "ast": 2.2,
+                  "recent_points": [
+                    18.0,
+                    16.0,
+                    2.0,
+                    15.0,
+                    11.0
+                  ]
+                },
+                {
+                  "id": "4869342",
+                  "name": "Dyson Daniels",
+                  "games": 5,
+                  "pts": 11.0,
+                  "reb": 7.6,
+                  "ast": 4.4,
+                  "recent_points": [
+                    17.0,
+                    16.0,
+                    0.0,
+                    17.0,
+                    5.0
+                  ]
+                },
+                {
+                  "id": "4431680",
+                  "name": "Onyeka Okongwu",
+                  "games": 5,
+                  "pts": 9.8,
+                  "reb": 5.8,
+                  "ast": 2.2,
+                  "recent_points": [
+                    10.0,
+                    11.0,
+                    13.0,
+                    11.0,
+                    4.0
+                  ]
+                }
+              ],
+              "injury_report": {
+                "source": "ESPN (consulta complementaria)",
+                "items": []
+              }
+            },
+            "away": {
+              "team_id": "2",
+              "form": {
+                "played": 10,
+                "wins": 4,
+                "margin": 5.15,
+                "win_rate": 0.582,
+                "points_for": 108.4,
+                "points_against": 103.3
+              },
+              "rest_days": 3,
+              "player_trend": 0.17777777777777776,
+              "players": [
+                {
+                  "id": "4065648",
+                  "name": "Jayson Tatum",
+                  "games": 5,
+                  "pts": 21.0,
+                  "reb": 8.0,
+                  "ast": 7.0,
+                  "recent_points": [
+                    23.0,
+                    17.0,
+                    22.0,
+                    23.0,
+                    20.0
+                  ]
+                },
+                {
+                  "id": "4066354",
+                  "name": "Payton Pritchard",
+                  "games": 5,
+                  "pts": 14.0,
+                  "reb": 1.8,
+                  "ast": 4.8,
+                  "recent_points": [
+                    18.0,
+                    16.0,
+                    17.0,
+                    9.0,
+                    10.0
+                  ]
+                },
+                {
+                  "id": "3078576",
+                  "name": "Derrick White",
+                  "games": 5,
+                  "pts": 13.8,
+                  "reb": 3.0,
+                  "ast": 5.0,
+                  "recent_points": [
+                    12.0,
+                    18.0,
+                    12.0,
+                    14.0,
+                    13.0
+                  ]
+                },
+                {
+                  "id": "4251",
+                  "name": "Paul George",
+                  "games": 4,
+                  "pts": 12.2,
+                  "reb": 3.8,
+                  "ast": 3.0,
+                  "recent_points": [
+                    8.0,
+                    21.0,
+                    12.0,
+                    8.0
+                  ]
+                },
+                {
+                  "id": "4683689",
+                  "name": "Jordan Walsh",
+                  "games": 3,
+                  "pts": 12.0,
+                  "reb": 4.0,
+                  "ast": 0.0,
+                  "recent_points": [
+                    17.0,
+                    2.0,
+                    17.0
+                  ]
+                }
+              ],
+              "injury_report": {
+                "source": "ESPN (consulta complementaria)",
+                "items": []
+              }
+            }
+          },
+          "context": {
+            "news": []
+          }
+        },
+        {
+          "captured_at": "2026-12-08T02:58:13.115340+00:00",
           "scheduled_at": "2026-12-09T00:00Z",
           "model": "hybrid-v2-v3-experimental",
           "home_pct": 52.8,
@@ -413447,6 +413657,15 @@
           "hybrid_home_pct": 36.2,
           "v2_weight_pct": 50.0,
           "v3_weight_pct": 50.0
+        },
+        {
+          "predicted_at": "2026-12-08T02:58:13.115340+00:00",
+          "scheduled_at": "2026-12-09T02:30Z",
+          "v2_home_pct": 45.2,
+          "v3_home_pct": 27.3,
+          "hybrid_home_pct": 36.2,
+          "v2_weight_pct": 50.0,
+          "v3_weight_pct": 50.0
         }
       ],
       "input_snapshots": [
@@ -414432,6 +414651,202 @@
         },
         {
           "captured_at": "2026-12-07T19:04:07.816942+00:00",
+          "scheduled_at": "2026-12-09T02:30Z",
+          "model": "hybrid-v2-v3-experimental",
+          "home_pct": 36.2,
+          "away_pct": 63.8,
+          "inputs": {
+            "home": {
+              "team_id": "29",
+              "form": {
+                "played": 10,
+                "wins": 6,
+                "margin": 2.44,
+                "win_rate": 0.509,
+                "points_for": 102.7,
+                "points_against": 100.2
+              },
+              "rest_days": 3,
+              "player_trend": -0.0777777777777778,
+              "players": [
+                {
+                  "id": "4903027",
+                  "name": "Cedric Coward",
+                  "games": 5,
+                  "pts": 15.4,
+                  "reb": 7.2,
+                  "ast": 2.8,
+                  "recent_points": [
+                    9.0,
+                    12.0,
+                    24.0,
+                    16.0,
+                    16.0
+                  ]
+                },
+                {
+                  "id": "4433083",
+                  "name": "Cam Spencer",
+                  "games": 5,
+                  "pts": 15.4,
+                  "reb": 4.2,
+                  "ast": 5.6,
+                  "recent_points": [
+                    24.0,
+                    10.0,
+                    21.0,
+                    6.0,
+                    16.0
+                  ]
+                },
+                {
+                  "id": "4065733",
+                  "name": "Ty Jerome",
+                  "games": 5,
+                  "pts": 14.2,
+                  "reb": 3.0,
+                  "ast": 3.4,
+                  "recent_points": [
+                    15.0,
+                    17.0,
+                    12.0,
+                    11.0,
+                    16.0
+                  ]
+                },
+                {
+                  "id": "4432810",
+                  "name": "Isaiah Stewart",
+                  "games": 4,
+                  "pts": 10.0,
+                  "reb": 6.0,
+                  "ast": 0.5,
+                  "recent_points": [
+                    13.0,
+                    6.0,
+                    7.0,
+                    14.0
+                  ]
+                },
+                {
+                  "id": "4684806",
+                  "name": "Taylor Hendricks",
+                  "games": 5,
+                  "pts": 9.8,
+                  "reb": 4.0,
+                  "ast": 0.4,
+                  "recent_points": [
+                    8.0,
+                    12.0,
+                    13.0,
+                    14.0,
+                    2.0
+                  ]
+                }
+              ],
+              "injury_report": {
+                "source": "ESPN (consulta complementaria)",
+                "items": []
+              }
+            },
+            "away": {
+              "team_id": "24",
+              "form": {
+                "played": 10,
+                "wins": 7,
+                "margin": 7.24,
+                "win_rate": 0.745,
+                "points_for": 119.6,
+                "points_against": 112.3
+              },
+              "rest_days": 4,
+              "player_trend": 0.13333333333333333,
+              "players": [
+                {
+                  "id": "5104157",
+                  "name": "Victor Wembanyama",
+                  "games": 4,
+                  "pts": 19.2,
+                  "reb": 6.2,
+                  "ast": 2.0,
+                  "recent_points": [
+                    0.0,
+                    34.0,
+                    40.0,
+                    3.0
+                  ]
+                },
+                {
+                  "id": "5037871",
+                  "name": "Dylan Harper",
+                  "games": 4,
+                  "pts": 16.8,
+                  "reb": 2.5,
+                  "ast": 2.5,
+                  "recent_points": [
+                    7.0,
+                    31.0,
+                    21.0,
+                    8.0
+                  ]
+                },
+                {
+                  "id": "4845367",
+                  "name": "Stephon Castle",
+                  "games": 4,
+                  "pts": 12.5,
+                  "reb": 5.0,
+                  "ast": 5.8,
+                  "recent_points": [
+                    2.0,
+                    27.0,
+                    17.0,
+                    4.0
+                  ]
+                },
+                {
+                  "id": "4592479",
+                  "name": "Julian Champagnie",
+                  "games": 5,
+                  "pts": 9.2,
+                  "reb": 4.2,
+                  "ast": 1.4,
+                  "recent_points": [
+                    3.0,
+                    0.0,
+                    27.0,
+                    14.0,
+                    2.0
+                  ]
+                },
+                {
+                  "id": "4395630",
+                  "name": "Devin Vassell",
+                  "games": 5,
+                  "pts": 9.0,
+                  "reb": 2.2,
+                  "ast": 3.4,
+                  "recent_points": [
+                    3.0,
+                    17.0,
+                    17.0,
+                    8.0,
+                    0.0
+                  ]
+                }
+              ],
+              "injury_report": {
+                "source": "ESPN (consulta complementaria)",
+                "items": []
+              }
+            }
+          },
+          "context": {
+            "news": []
+          }
+        },
+        {
+          "captured_at": "2026-12-08T02:58:13.115340+00:00",
           "scheduled_at": "2026-12-09T02:30Z",
           "model": "hybrid-v2-v3-experimental",
           "home_pct": 36.2,
