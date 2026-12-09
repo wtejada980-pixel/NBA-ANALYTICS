@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T05:58:27.361995+00:00",
+  "as_of": "2026-12-09T11:27:24.777828+00:00",
   "date": "2026-12-09",
   "timezone": "America/Santo_Domingo",
   "source": "ESPN (endpoint no oficial, sin garantía de disponibilidad)",
@@ -10561,35 +10561,12 @@
       "prediction": {
         "home_pct": 47.3,
         "away_pct": 52.7,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
-        "elo_baseline_home_pct": 44.0,
-        "factors": {
-          "elo_difference": -0.9669,
-          "margin_difference": -0.48,
-          "win_rate_difference": -0.3,
-          "scoring_difference": -1.06,
-          "defense_difference": 0.58,
-          "rest_difference": -0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 43.5,
-          "v2_home_pct": 51.1,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -2.08,
-            "recent_margin_component": -0.43,
-            "recent_wins_component": -0.26,
-            "scoring_component": -0.11,
-            "rest_component": 0.0,
-            "player_component": 1.19
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-09T05:58:27.361995+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 51.3,
       "revised_prediction": null,
@@ -19210,10 +19187,24 @@
       "feed": "Google News"
     },
     {
-      "title": "Spurs guard Dylan Harper leaves NBA Cup game against Grizzlies with right ankle injury",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNS09QTkc3VFlSanZVdzJUVUNFeFVrWmpVb3NJS1o4WlZTWGpRdE13aUM1OU9TVVZYVjFzM3NzNHB5QzVydzlPdGhhd2xRd2l1bWFiZHdoWmlhTXl2cmF4X0d5THUtVm03Sm55OG5SM3QwMUdNTEVFSHYtZVFjT3ZURWtMNjliUjNyempHYzJDb04yUFBJR2JQeTctVl9sRHYzSUs4MEQ3Y2ZRUmNXQlFkWUNXbmI1X2ZVZlN1Nm5UZmNzbDBYaEJBQ1FfOFRaenNsalNDbXhSRUJmTUp5MVpjMTBNU25Zbm11V0tuWUFWdVVUekxGejJzd1VUUGpubXJyLXJWZE9RbnVMc0k?oc=5",
-      "published": "Wed, 09 Dec 2026 04:01:41 GMT",
+      "title": "Wembanyama has 35 points and 14 rebounds as the Spurs beat the Grizzlies to reach the NBA Cup final",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQ0JDZDRlRmVjeG1ObGEtaXlXN21sZGdCWlZCaXhTdEVUWVZtd0s0eGpfX0Iyb05UT1dhdzNyY3pSdDdubWY1VF9XSWl6eWJ6eVltTC1QNHlRaWRNeTZRVlFaWVI1QVgxNldvdTRWcGNYMl9HeGVFejVvOW5PUTlvMXpaaGY2QXF5dTBQUXhBeV9jdHU5QzladWhMT1dPS29ycmtpTTA0SEl3enQ1bXlEdklOdE9abmZmTEVFZjV3ZjRMU3RvMzB1T2Roc2pVNVkxcDZOa1UzcEd6UHJqTlN5ZEVCWWFJWXV2V3hJdFBHX25uRXgzdWxhLXFRTm1GMXh6TVlZNg?oc=5",
+      "published": "Wed, 09 Dec 2026 05:39:29 GMT",
       "source": "Daily Jefferson County Union",
+      "feed": "Google News"
+    },
+    {
+      "title": "Spurs guard Dylan Harper leaves NBA Cup game against Grizzlies with right ankle injury",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNlBocWp2aF9HYkxFQW9QZko5UTV2U2xmZmI3N2tVbzlxUjQtcnVpNDdHQ0h5a2VTbWttR3M4bkVvVFdTZUhBRktwclE3NExZeFFsbUVJTjBndW1fYXpjSjJGSmJuNHdrQWpTVFNvYjZFaVZNMmlfZ0JoSEdsbVQtRm5YLXJQak1iLUtRQjRNS2pKb2h1N0tDWDUzQQ?oc=5",
+      "published": "Wed, 09 Dec 2026 08:24:59 GMT",
+      "source": "The Messenger",
+      "feed": "Google News"
+    },
+    {
+      "title": "Celtics' Robinson sparks NBA Cup Finals push with season-high 15 rebounds",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcXVnV0tFVVluSHA0ZVdmM0tpSlNBbW5XN3J1ZXdPbjNXTExaWXZUdVlUNU5qX0hzQjFxUDB2WXNkOEJQOXdZcHl6T285b2tJQWcxbHAtVnpFcTF2ckgxMmxPYUZkSjllc1lvQ0hKSUlNWFFvWnY0T2MwYVpYYVpuckRTbWw0V2QyeTBDMXEtdzVIQjBvTHduRkNHeEdSektYaGNQaUhnX3ZPeEcyWkRNQUdTVWJmcC01WklwdWducm9MMDhyMF9oTERCcWIyd1NVMjRmT0J2OHRLWUZPeV9JUmpWNHdkUEFuc3R0ZmExcnRoYTdOZV9WeW1tTVI4Ny05THh0V1ZmaHk?oc=5",
+      "published": "Wed, 09 Dec 2026 05:23:00 GMT",
+      "source": "The Journal Gazette",
       "feed": "Google News"
     },
     {
@@ -19224,29 +19215,22 @@
       "feed": "Google News"
     },
     {
-      "title": "Michael Jordan donates $20M to support retired NBA players | Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkdIemYtZnYyNDg5cXZZZEdqMHJoeWt5dUh5Q0ZVQ2JBNjBITXpEbDhGTmx4aFhtN2JVMDRldVFSRmNsOEFuS2kwbm9OQm1XLUVxTWNsTkxjVWIycmdmUEdnemdEVnBCY2MtRFVZeHcxbGxtbklFdjJnMWthbnVubzdkYzR4OEl6cDg5bVlMVElEQUh5dkg3RU9CNUpoVkpqVDNycdIBqgFBVV95cUxNbldRZFk2WEw1a3g5eFd5MlhWTUp1V1o1WndnTmlvZ1B2YXFxSFN6NHM3Q1hBR25TWHJOZlpycEVOd0tDVkktUjIyZ051bEtySTZ3ZURxRFZvaUNZejg4cUx2STd0dVdzZkRDbHk5Sk44UFg2RUdVa3pjOFZpNkRDS2lESlUtT2NvUmxwcGVuYkJOSENjckxBNkI1dTFvVEp6RVhUSk1vSkh2Zw?oc=5",
-      "published": "Tue, 08 Dec 2026 08:18:00 GMT",
-      "source": "Daily Sabah",
-      "feed": "Google News"
-    },
-    {
-      "title": "Raptors star Kawhi Leonard on recovery from knee swelling: 'It's very frustrating'",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSHRkSnAwMllweEZ0UGZzUDIwbkpMRUtnTVdaSVJuVVlvbXlERFJQbWVTY3VCZGQ3U2J3SlBpTEFjajdvNnJ3NE9yMnhWTkNwVkVhSEV3YXhpcktNd09RYkFzWFR4WE5fV3doamtDZGlxUmJOS2wxMU85cXVSWVV4dHMtRmtBSy1NUlBOa0I4MFhFOGdxYV9CWEh3b3BGZk0taG1oVFhn?oc=5",
-      "published": "Tue, 08 Dec 2026 23:45:08 GMT",
-      "source": "Penticton Herald",
-      "feed": "Google News"
-    },
-    {
       "title": "Michael Jordan donates $20M to NBA Player Legacy Fund",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZmRFeWNRcWVwbmo1b3drN0NFbGFjNUprMUNrNmtmQUcwb09LX3RYOHVFUDg1d1dxbDFnNGVja2I4OUpfamZvT0RFNTJlOEVoNGRMZ0RYa1lIampLdkpKNFRPMFRHUQ?oc=5",
       "published": "Mon, 07 Dec 2026 17:02:00 GMT",
       "source": "Sacramento Bee",
       "feed": "Google News"
+    },
+    {
+      "title": "Michael Jordan donates $20M to support retired NBA players | Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkdIemYtZnYyNDg5cXZZZEdqMHJoeWt5dUh5Q0ZVQ2JBNjBITXpEbDhGTmx4aFhtN2JVMDRldVFSRmNsOEFuS2kwbm9OQm1XLUVxTWNsTkxjVWIycmdmUEdnemdEVnBCY2MtRFVZeHcxbGxtbklFdjJnMWthbnVubzdkYzR4OEl6cDg5bVlMVElEQUh5dkg3RU9CNUpoVkpqVDNycdIBqgFBVV95cUxNbldRZFk2WEw1a3g5eFd5MlhWTUp1V1o1WndnTmlvZ1B2YXFxSFN6NHM3Q1hBR25TWHJOZlpycEVOd0tDVkktUjIyZ051bEtySTZ3ZURxRFZvaUNZejg4cUx2STd0dVdzZkRDbHk5Sk44UFg2RUdVa3pjOFZpNkRDS2lESlUtT2NvUmxwcGVuYkJOSENjckxBNkI1dTFvVEp6RVhUSk1vSkh2Zw?oc=5",
+      "published": "Tue, 08 Dec 2026 08:18:00 GMT",
+      "source": "Daily Sabah",
+      "feed": "Google News"
     }
   ],
   "news_source": "FOX Sports RSS + Google News RSS",
-  "news_updated_at": "2026-12-09T05:58:44.246377+00:00",
+  "news_updated_at": "2026-12-09T11:27:40.839412+00:00",
   "archive_days": 7,
   "validation": {
     "completed_predictions": 219,
