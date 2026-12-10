@@ -3,6 +3,43 @@ from __future__ import annotations
 import math
 
 
+def _paired_diagnostics(games):
+    """Historical results only, using precisely the same games as the model table."""
+    groups = {side: {"n": 0, "wins": 0, "confidence_sum": 0.0}
+              for side in ("all", "home", "away")}
+    disagreements = {"hybrid_only": 0, "v2_only": 0}
+    misses = []
+    for game in games:
+        values, winner = game["values"], game["winner"]
+        hybrid = "home" if values["hybrid"] >= 50 else "away"
+        v2 = "home" if values["v2"] >= 50 else "away"
+        if hybrid != v2:
+            key = "hybrid_only" if hybrid == winner else "v2_only"
+            disagreements[key] += 1
+        confidence = max(values["hybrid"], 100 - values["hybrid"])
+        if confidence <= 70:
+            continue
+        for side in ("all", hybrid):
+            groups[side]["n"] += 1
+            groups[side]["wins"] += int(hybrid == winner)
+            groups[side]["confidence_sum"] += confidence
+        if hybrid != winner:
+            misses.append({
+                "scheduled_at": game["scheduled_at"],
+                "predicted_at": game["predicted_at"],
+                "home": game["home"], "away": game["away"],
+                "favorite": hybrid, "winner": winner, "confidence_pct": round(confidence, 4),
+                "home_score": game["home_score"], "away_score": game["away_score"],
+            })
+    for row in groups.values():
+        confidence_sum = row.pop("confidence_sum")
+        row["mean_forecast_pct"] = round(confidence_sum / row["n"], 1) if row["n"] else None
+        row["expected_wins"] = round(confidence_sum / 100, 2) if row["n"] else None
+    misses.sort(key=lambda row: (row["confidence_pct"], row["scheduled_at"]), reverse=True)
+    return {"hybrid_vs_v2": disagreements, "high_confidence": groups,
+            "top_misses": misses[:6]}
+
+
 def prospective_comparison(predictions):
     """Compare V2, V3 and hybrid on the same timestamped pregame forecasts."""
     from datetime import datetime
@@ -11,42 +48,55 @@ def prospective_comparison(predictions):
     for record in predictions.values():
         if not isinstance(record, dict):
             continue
+        scheduled_at = record.get("scheduled_at")
         try:
-            scheduled = datetime.fromisoformat(
-                str(record["scheduled_at"]).replace("Z", "+00:00"))
-            comparisons = record.get("model_comparisons", [])
-            valid = []
-            for entry in comparisons if isinstance(comparisons, list) else []:
-                if not isinstance(entry, dict):
-                    continue
-                predicted = datetime.fromisoformat(
-                    str(entry["predicted_at"]).replace("Z", "+00:00"))
-                if predicted >= scheduled or entry.get("scheduled_at") != record.get("scheduled_at"):
-                    continue
-                values = {key: float(entry[key]) / 100.0
-                          for key in ("v2_home_pct", "v3_home_pct", "hybrid_home_pct")}
-                if any(not math.isfinite(p) or not 0 <= p <= 1 for p in values.values()):
-                    continue
-                valid.append((predicted, values))
-            if not valid:
+            scheduled = datetime.fromisoformat(str(scheduled_at).replace("Z", "+00:00"))
+            if scheduled.tzinfo is None:
                 continue
-            _, latest = max(valid, key=lambda item: item[0])
-            result = record.get("result")
-            if isinstance(result, dict) and result.get("winner") in ("home", "away"):
-                completed.append((latest, 1.0 if result["winner"] == "home" else 0.0))
-            elif result is None:
-                pending += 1
-        except (KeyError, TypeError, ValueError, OverflowError):
+        except (TypeError, ValueError, OverflowError):
             continue
+        comparisons = record.get("model_comparisons", [])
+        latest = None
+        for entry in comparisons if isinstance(comparisons, list) else []:
+            if not isinstance(entry, dict) or entry.get("scheduled_at") != scheduled_at:
+                continue
+            try:
+                stamp = str(entry["predicted_at"])
+                predicted = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+                if predicted.tzinfo is None or predicted >= scheduled:
+                    continue
+                keys = ("v2", "v3", "hybrid")
+                if any(isinstance(entry[key + "_home_pct"], bool) for key in keys):
+                    continue
+                values = {key: float(entry[key + "_home_pct"]) for key in keys}
+                if any(not math.isfinite(p) or not 0 <= p <= 100 for p in values.values()):
+                    continue
+            except (KeyError, TypeError, ValueError, OverflowError):
+                continue
+            if latest is None or predicted > latest[0]:
+                latest = (predicted, stamp, values)
+        if latest is None:
+            continue
+        result = record.get("result")
+        if isinstance(result, dict) and result.get("winner") in ("home", "away"):
+            completed.append({
+                "values": latest[2], "winner": result["winner"],
+                "scheduled_at": scheduled_at, "predicted_at": latest[1],
+                "home": str(record.get("home") or ""), "away": str(record.get("away") or ""),
+                "home_score": result.get("home_score"), "away_score": result.get("away_score"),
+            })
+        elif result is None:
+            pending += 1
 
     reports = {}
     for key in ("v2", "v3", "hybrid"):
-        pairs = [(row[key + "_home_pct"], y) for row, y in completed]
+        pairs = [(row["values"][key] / 100, float(row["winner"] == "home"))
+                 for row in completed]
         n = len(pairs)
         reports[key] = {
             "n": n,
             "favorite_accuracy_pct": round(100 * sum((p >= .5) == bool(y)
-                                                       for p, y in pairs) / n, 1) if n else None,
+                                                      for p, y in pairs) / n, 1) if n else None,
             "brier": round(sum((p-y) ** 2 for p, y in pairs) / n, 4) if n else None,
             "log_loss": round(-sum(y * math.log(max(1e-9, p)) +
                                     (1-y) * math.log(max(1e-9, 1-p))
@@ -54,6 +104,7 @@ def prospective_comparison(predictions):
         }
     return {"completed_paired_games": len(completed),
             "pending_forecasts": pending, "models": reports,
+            "diagnostics": _paired_diagnostics(completed),
             "selection_policy": "Última captura prepartido con V2, V3 e híbrido guardados al mismo tiempo."}
 
 

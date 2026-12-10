@@ -654,6 +654,48 @@
       'Se publicará cuando termine la actualización de datos verificados.</p>';
   }
 
+  function renderPairedDiagnostics(report) {
+    const target = $('paired-diagnostics');
+    if (!target) return;
+    const wasOpen = target.querySelector?.("details")?.open;
+    const diagnostics = report?.diagnostics;
+    if (!diagnostics) {
+      target.innerHTML = '<p>El diagnóstico aparecerá cuando se actualicen los datos.</p>';
+      return;
+    }
+    const split = diagnostics.hybrid_vs_v2;
+    const groups = diagnostics.high_confidence || {};
+    const count = value => Number.isInteger(value) && value >= 0 ? value : '—';
+    const number = (value, digits) => Number.isFinite(value) ? value.toFixed(digits) : '—';
+    const splitText = split ?
+      '<p class="diagnostic-split">Cuando el híbrido y V2 eligieron ganadores distintos: <strong>solo acertó el híbrido en ' +
+      count(split.hybrid_only) + '</strong> y <strong>solo acertó V2 en ' + count(split.v2_only) + '</strong>.</p>' : '';
+    if (!groups.all?.n) {
+      target.innerHTML = splitText + '<p>Aún no hay partidos finalizados con un favorito del híbrido por encima del 70%.</p>';
+      return;
+    }
+    const row = (label, group = {}) => '<div class="diagnostic-stat"><span>' + label + '</span><strong>' +
+      count(group.wins) + ' / ' + count(group.n) + '</strong><small>' +
+      (group.n ? number(group.expected_wins, 1) + ' triunfos esperados' : 'Sin casos') + '</small></div>';
+    const misses = Array.isArray(diagnostics.top_misses) ? diagnostics.top_misses.slice(0,6) : [];
+    const club = (game, side) => escapeHtml(game[side] || (side === 'home' ? 'Local' : 'Visitante'));
+    const details = misses.length ? '<details class="diagnostic-misses"' + (wasOpen ? ' open' : '') + '><summary>Ver fallos de mayor confianza (' +
+      misses.length + ')</summary><ul>' + misses.map(game => {
+        const scores = Number.isInteger(game.away_score) && Number.isInteger(game.home_score) ?
+          ' · ' + game.away_score + '–' + game.home_score : '';
+        const date = Date.parse(game.scheduled_at);
+        const day = Number.isFinite(date) ?
+          new Intl.DateTimeFormat('es-DO', {month:'short',day:'numeric',timeZone:zone}).format(date) : '';
+        return '<li><strong>' + club(game,'away') + ' vs. ' + club(game,'home') +
+          scores + '</strong><span>' + (day ? day + ' · ' : '') + 'Favorito: ' + club(game,game.favorite) +
+          ' (' + number(game.confidence_pct,1) + '%) · Ganó ' + club(game,game.winner) + '</span></li>';
+      }).join('') + '</ul></details>' : '<p>No hubo fallos en este grupo.</p>';
+    target.innerHTML = splitText + '<h3>Favoritos del híbrido con más de 70%</h3>' +
+      '<div class="diagnostic-grid">' + row('Todos',groups.all) + row('Locales',groups.home) +
+      row('Visitantes',groups.away) + '</div>' + details +
+      '<p>Los triunfos esperados son la suma de las probabilidades. Una muestra pequeña no demuestra un sesgo.</p>';
+  }
+
   function renderValidation() {
     const metrics = data.validation || {};
     const activeName = String(metrics.active_model || 'hybrid-v2-v3-experimental');
@@ -705,6 +747,7 @@
         'Muestra inicial: ' + pairedN + ' partidos evaluados y ' + pendingN + ' pendientes. Se mantiene el peso 50/50 durante la recopilación.' :
         'Muestra pareada: ' + pairedN + ' partidos evaluados y ' + pendingN + ' pendientes. La comparación no ajusta automáticamente los pesos.') + '</p>' :
       '<p>Hay ' + pendingN + ' pronósticos pareados pendientes. Las métricas aparecerán al finalizar esos partidos.</p>';
+    renderPairedDiagnostics(pairedReport);
     const comparison = metrics.elo_comparison || {};
     const paired = Number.isInteger(comparison.n) ? comparison.n : 0;
     $('elo-validation').innerHTML = paired > 0 &&

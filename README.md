@@ -18,6 +18,8 @@ Plataforma independiente para consultar partidos NBA, estadísticas y probabilid
 
 El modelo activo es un **híbrido experimental 50/50 de V2 y V3**. V2 aporta sus reglas de Elo, forma, localía, descanso y tendencia reciente de jugadores cuando hay datos; V3 aporta la regresión logística cronológica. Las tres probabilidades se guardan juntas para compararlas en los mismos partidos antes del inicio. Los pesos no cambian automáticamente durante esta evaluación.
 
+La sección **Validación** muestra cuándo solo acertó el híbrido o solo acertó V2, y separa los favoritos del híbrido por encima del 70% entre locales y visitantes. Compara las victorias observadas con las esperadas y lista hasta seis fallos, ordenados por confianza. Usa las mismas capturas prepartido de la tabla; los grupos pequeños son descriptivos.
+
 Las probabilidades no están calibradas para apostar. El sistema no utiliza cuotas ni promete resultados. Noticias, disponibilidad y alineaciones se muestran como contexto y no cambian directamente el porcentaje. Las versiones anteriores permanecen identificadas en el historial.
 
 ## Actualización de datos

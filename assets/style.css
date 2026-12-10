@@ -227,6 +227,17 @@ h2 {font-size:27px;letter-spacing:-.04em;margin:0}
 .prospective-table th:first-child,.prospective-table td:first-child{text-align:left}
 .prospective-table tbody th{color:#fff;font-weight:750}
 .prospective-comparison>p{margin-top:9px}
+.paired-diagnostics{margin-top:14px;padding-top:14px;border-top:1px solid #303137}
+.paired-diagnostics h3{margin:12px 0 8px;font-size:13px}
+.diagnostic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.diagnostic-stat{display:flex;flex-direction:column;gap:4px;padding:10px;background:#18191e;border:1px solid #303137;border-radius:10px}
+.diagnostic-stat span,.diagnostic-stat small,.diagnostic-misses li span{color:#b4b7bf;font-size:11px}
+.diagnostic-stat strong{font-size:19px;line-height:1.2;font-variant-numeric:tabular-nums}
+.diagnostic-misses{margin:12px 0}
+.diagnostic-misses summary{cursor:pointer;color:#f3f3f6;font-size:12px;font-weight:700;padding:5px 0}
+.diagnostic-misses ul{margin:8px 0 0;padding-left:18px;display:grid;gap:8px}
+.diagnostic-misses li strong,.diagnostic-misses li span{display:block;font-size:11px}
+
 .history-section{margin-top:32px;padding-top:27px;border-top:1px solid #303139}
 .history-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
 .history-entry{padding:14px;background:linear-gradient(150deg,#1b1c20,#121315);border:1px solid #353238;border-radius:13px;min-width:0}
