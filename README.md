@@ -62,3 +62,9 @@ npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-fro
 ```
 
 También se puede añadir desde el marketplace de plugins registrado en `.agents/plugins/marketplace.json`. Requiere Node 22 o superior y Chrome, Edge o Chromium para las comprobaciones visuales.
+
+La final de la NBA Cup del 11 de diciembre de 2026 se juega en sede neutral
+(ESPN `401909456`). Se muestran su ficha y marcador, pero no un pronóstico con
+localía. No entra en el historial visible de pronósticos, las métricas ni los
+resultados usados por el modelo de temporada regular. El pronóstico original
+queda intacto en el archivo de auditoría.

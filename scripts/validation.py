@@ -2,6 +2,19 @@
 from __future__ import annotations
 import math
 
+# ESPN's designated home team is not a true home team in this championship.
+# This result does not count toward the NBA regular season.
+NBA_CUP_CHAMPIONSHIP_ID = "401909456"
+
+
+def is_cup_championship(game_id):
+    return str(game_id) == NBA_CUP_CHAMPIONSHIP_ID
+
+
+def regular_season_records(predictions):
+    return {gid: row for gid, row in predictions.items()
+            if not is_cup_championship(gid)}
+
 
 def _paired_diagnostics(games):
     """Historical results only, using precisely the same games as the model table."""
@@ -45,7 +58,7 @@ def prospective_comparison(predictions):
     from datetime import datetime
 
     completed, pending = [], 0
-    for record in predictions.values():
+    for record in regular_season_records(predictions).values():
         if not isinstance(record, dict):
             continue
         scheduled_at = record.get("scheduled_at")
@@ -110,6 +123,7 @@ def prospective_comparison(predictions):
 
 def evaluate(predictions):
     """Brier binario (0-1), aciertos del favorito y confiabilidad por intervalos."""
+    predictions = regular_season_records(predictions)
     valid = []
     for record in predictions.values():
         result = record.get("result")

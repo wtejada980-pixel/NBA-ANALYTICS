@@ -54,7 +54,11 @@
     const age = Date.now() - when;
     return !loadError && Number.isFinite(when) && age >= -15*60*1000 && age < 30*60*60*1000;
   }
+  // Keep the ESPN home/away slots for logos and score, not for forecasting this final.
+  const isCupChampionship = id => String(id) === '401909456';
+  const noCupForecast = 'El modelo usa la localía. Este partido no cuenta para la temporada regular.';
   function validPrediction(game) {
+    if (isCupChampionship(game.id)) return false;
     const p = game.prediction;
     if (!isFresh() || !p || !Number.isFinite(p.home_pct) || !Number.isFinite(p.away_pct)) return false;
     return p.home_pct >= 0 && p.away_pct >= 0 &&
@@ -427,7 +431,7 @@
   }
   function renderHistory() {
     const list = Array.isArray(data.history_recent) ? data.history_recent : [];
-    const safe = list.filter(row => row && row.predicted_at && row.scheduled_at &&
+    const safe = list.filter(row => row && !isCupChampionship(row.id) && row.predicted_at && row.scheduled_at &&
       Date.parse(row.predicted_at) < Date.parse(row.scheduled_at)).slice(0, 45);
     const isFinished = row => row.result && ['home', 'away'].includes(row.result.winner);
     // Mostrar primero los partidos ya evaluados, luego los pendientes:
@@ -458,6 +462,7 @@
   }
 
   function gameCard(game) {
+    const cupFinal = isCupChampionship(game.id);
     const hasPrediction = validPrediction(game);
     const revision = game.revised_prediction;
     const validRevision = revision &&
@@ -487,7 +492,8 @@
         '<span class="team-full-name">' + escapeHtml(t.name || 'Equipo por confirmar') + '</span>' +
       '</div>';
     };
-    let percentageBar = '<div class="probability-unavailable">Porcentajes no disponibles</div>';
+    let percentageBar = '<div class="probability-unavailable">' +
+      (cupFinal ? noCupForecast : 'Porcentajes no disponibles') + '</div>';
     let verdict = '<span class="outcome-chip neutral">SIN PRONÓSTICO</span>';
     if (hasPrediction) {
       const away = Number(p.away_pct);
@@ -516,7 +522,7 @@
       }
     } else {
       verdict = '<span class="outcome-chip neutral" title="' +
-        escapeHtml(shortReason(game,false)) + '">SIN PRONÓSTICO</span>';
+        escapeHtml(cupFinal ? noCupForecast : shortReason(game,false)) + '">SIN PRONÓSTICO</span>';
     }
     const scoreboard = hasScore ?
       '<div class="scoreline" aria-label="Marcador: ' +
@@ -536,6 +542,8 @@
         escapeHtml(stateLabel(game)) + '</span></div>' +
       teamMark('home') + '</div>' +
       '<div class="matchup">' + teamName('away') + teamName('home') + '</div>' +
+      (cupFinal ? '<div class="revision-note"><strong>Final de la NBA Cup · Sede neutral</strong>' +
+        '<span>' + escapeHtml(game.venue || 'Hinkle Fieldhouse') + ' · Indianapolis</span></div>' : '') +
       scoreboard + percentageBar +
       (hasPrediction && validRevision ?
         '<div class="revision-note"><strong>ACTUALIZADO PREPARTIDO · ' +
@@ -555,7 +563,7 @@
         '<p class="archive-note">Este es un partido histórico. Solo se muestran porcentajes prepartido si se guardaron antes del inicio. ' +
         'Los jugadores y sus puntos corresponden al box score de ese encuentro.</p>' +
         playersPanel(game) + teamLeadersPanel(game) :
-        matchupInsights(game) + playersPanel(game) + teamLeadersPanel(game) + contextPanel(game)) +
+        (cupFinal ? '' : matchupInsights(game)) + playersPanel(game) + teamLeadersPanel(game) + contextPanel(game)) +
       (sourceUrl && !game.historical ? '<a class="game-link" href="' + escapeHtml(sourceUrl) +
         '" target="_blank" rel="noopener noreferrer">Ficha del partido en ESPN ↗</a>' : '') +
       '</div></details>';
@@ -775,7 +783,7 @@
   function renderTeamFilter(){const el=$('team-filter');if(!el)return;const teams=Object.entries(data.teams||{}).map(([id,t])=>[id,t.name||t.abbr||id]).sort((x,y)=>x[1].localeCompare(y[1]));const prev=selectedTeam;el.innerHTML='<option value="">Todos los equipos</option>'+teams.map(([id,n])=>'<option value="'+escapeHtml(id)+'">'+escapeHtml(n)+'</option>').join('');el.value=teams.some(([id])=>id===prev)?prev:'';}
   function restLabel(teamId,gameDate){const recent=data.teams?.[String(teamId)]?.form?.recent;if(!Array.isArray(recent))return '';const prior=recent.map(x=>String(x.date||'')).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x)&&x<gameDate).sort().pop();if(!prior)return '';const days=Math.round((Date.parse(gameDate+'T12:00:00Z')-Date.parse(prior+'T12:00:00Z'))/86400000)-1;return days===0?'B2B':days>0?days+(days===1?' día de descanso':' días de descanso'):'';}
   function renderAnalytics(){const rows=Array.isArray(data.elo_ratings)?data.elo_ratings:[];$('elo-ratings').innerHTML=rows.length?'<table><thead><tr><th>Equipo</th><th>Elo</th><th>Partidos</th></tr></thead><tbody>'+rows.slice().sort((x,y)=>y.rating-x.rating).map(x=>'<tr><td>'+escapeHtml(x.name||x.abbr)+'</td><td>'+Math.round(x.rating)+'</td><td>'+Number(x.games||0)+'</td></tr>').join('')+'</tbody></table>':'<p>Ratings Elo todavía no publicados.</p>';const activeModel=data.validation?.active_model;const history=(data.validation?.history_by_model?.[activeModel]||[]).filter(x=>x&&['home','away'].includes(x.winner)&&Number.isFinite(Number(x.home_pct))).sort((x,y)=>Date.parse(x.scheduled_at)-Date.parse(y.scheduled_at));if(!history.length){$('brier-chart').textContent='Aún no hay resultados evaluados de V3.';return;}let sum=0;const pts=history.map((r,i)=>{sum+=(Number(r.home_pct)/100-(r.winner==='home'?1:0))**2;return {i:i+1,v:sum/(i+1)};});const w=480,h=150,p=22,max=Math.max(.25,...pts.map(x=>x.v))*1.08;const coords=pts.map((x,i)=>(p+i*(w-2*p)/Math.max(1,pts.length-1))+','+(h-p-x.v/max*(h-2*p))).join(' ');$('brier-chart').innerHTML='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Brier acumulado; menor es mejor"><polyline points="'+coords+'" class="brier-line"/><text x="12" y="15">Brier acumulado · menor es mejor · n='+pts.length+'</text></svg>';}
-  async function downloadHistoryCsv(){const btn=$('download-history');if(btn)btn.disabled=true;try{const r=await fetch('data/history.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const raw=await r.json(),list=Array.isArray(raw)?raw:Object.values(raw?.predictions||{});if(!list.length)throw Error();const cols=['game_id','scheduled_at','predicted_at','away_team','home_team','away_pct','home_pct','winner','away_score','home_score'];const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv='\uFEFF'+[cols,...list.map(x=>[x.game_id||x.id,x.scheduled_at||x.datetime,x.predicted_at,x.away?.name||x.away_team,x.home?.name||x.home_team,x.away_pct,x.home_pct,x.result?.winner||x.winner,x.result?.away_score||x.away_score,x.result?.home_score||x.home_score])].map(row=>row.map(q).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download='nba-analytics-historial.csv';link.click();URL.revokeObjectURL(url);}catch(_){if(btn)btn.textContent='CSV no disponible ahora';}finally{if(btn)btn.disabled=false;}}
+  async function downloadHistoryCsv(){const btn=$('download-history');if(btn)btn.disabled=true;try{const r=await fetch('data/history.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const raw=await r.json(),list=Array.isArray(raw)?raw:Object.entries(raw?.predictions||{}).filter(([id])=>!isCupChampionship(id)).map(([,x])=>x);if(!list.length)throw Error();const cols=['game_id','scheduled_at','predicted_at','away_team','home_team','away_pct','home_pct','winner','away_score','home_score'];const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv='\uFEFF'+[cols,...list.map(x=>[x.game_id||x.id,x.scheduled_at||x.datetime,x.predicted_at,x.away?.name||x.away_team,x.home?.name||x.home_team,x.away_pct,x.home_pct,x.result?.winner||x.winner,x.result?.away_score||x.away_score,x.result?.home_score||x.home_score])].map(row=>row.map(q).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download='nba-analytics-historial.csv';link.click();URL.revokeObjectURL(url);}catch(_){if(btn)btn.textContent='CSV no disponible ahora';}finally{if(btn)btn.disabled=false;}}
 
   function renderLive() {
     const games = Array.isArray(data.games) ? data.games : [];
@@ -868,7 +876,8 @@
   }
   function parseLiveEvent(event) {
     try {
-      const competitors = event.competitions[0].competitors;
+      const competition = event.competitions[0];
+      const competitors = competition.competitors;
       const h = competitors.find(c => c.homeAway === 'home');
       const a = competitors.find(c => c.homeAway === 'away');
       if (!h?.team || !a?.team || !event.id || !event.date) return null;
@@ -886,6 +895,8 @@
         home_score: status === 'pre' ? null : parseScore(h.score),
         away_score: status === 'pre' ? null : parseScore(a.score),
         status_detail: detail,
+        neutral_site: competition.neutralSite === true || isCupChampionship(event.id),
+        venue: competition.venue?.fullName || null,
         source: 'https://www.espn.com/nba/game/_/gameId/' + encodeURIComponent(String(event.id))
       };
     } catch (e) { return null; }

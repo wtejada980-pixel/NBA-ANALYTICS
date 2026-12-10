@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 from context_sources import collect, injuries_for_team
 from model_v2 import elo_before, elo_baseline_probability  # Elo simple de referencia, no pronosticador V2
 from v3_production import ACTIVE_MODEL, fit_model as fit_v3_model, predict as predict_v3, current_rows as v3_current_rows
-from validation import evaluate
+from validation import evaluate, is_cup_championship, regular_season_records
 from scouting import analyze as analyze_scouting
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,7 +69,8 @@ def local_day(iso: str) -> str:
 
 def parse_event(event: dict) -> dict | None:
     try:
-        comps = event['competitions'][0]['competitors']
+        competition = event['competitions'][0]
+        comps = competition['competitors']
         home = next(c for c in comps if c.get('homeAway') == 'home')
         away = next(c for c in comps if c.get('homeAway') == 'away')
         e_date = event['date']
@@ -82,6 +83,8 @@ def parse_event(event: dict) -> dict | None:
                     'name': t.get('displayName') or t.get('shortDisplayName') or t.get('name', 'Equipo')}
         return {
             'id': str(event['id']), 'date': NBA_OFFICIAL_DATE_OVERRIDES.get(str(event['id']), local_day(e_date)), 'datetime': e_date,
+            'neutral_site': competition.get('neutralSite') is True or is_cup_championship(event['id']),
+            'venue': (competition.get('venue') or {}).get('fullName') or None,
             'home': team(home), 'away': team(away), 'status': status,
             'home_score': int(float(home.get('score') or 0)) if status == 'post' else None,
             'away_score': int(float(away.get('score') or 0)) if status == 'post' else None,
@@ -392,7 +395,7 @@ def recent_meetings(game: dict, finished: list[dict], limit: int = 5) -> list[di
 def public_history(history: dict, limit: int = 45) -> list[dict]:
     """Historial legible sin reescribir pronósticos; descarta predicciones tardías."""
     visible = []
-    for game_id, record in history.get('predictions', {}).items():
+    for game_id, record in regular_season_records(history.get('predictions', {})).items():
         try:
             started = parse_time(record['scheduled_at'])
             forecast = parse_time(record['predicted_at'])
@@ -604,6 +607,12 @@ def append_model_comparison(record: dict, prediction: dict | None,
 
 
 
+def withhold_cup_forecast(game):
+    game.update(neutral_site=True, prediction=None, revised_prediction=None,
+                elo_baseline_home_pct=None)
+    game.pop('scouting', None)
+
+
 def archived_games(all_events: dict, history: dict, day: date, days: int = 7,
                    box_cache: dict | None = None) -> list[dict]:
     """Calendario de días pasados: resultados verificados y predicciones reales guardadas.
@@ -622,8 +631,11 @@ def archived_games(all_events: dict, history: dict, day: date, days: int = 7,
         game = dict(original)
         game['historical'] = True
         record = records.get(str(game.get('id')))
-        game['prediction'] = locked_prediction(record)
-        game['revised_prediction'] = latest_pre_match_revision(record)
+        if is_cup_championship(game.get('id')):
+            withhold_cup_forecast(game)
+        else:
+            game['prediction'] = locked_prediction(record)
+            game['revised_prediction'] = latest_pre_match_revision(record)
         cached_box = (box_cache or {}).get(str(game.get('id')), {})
         player_stats = cached_box.get('player_stats') if isinstance(cached_box, dict) else None
         if isinstance(player_stats, dict) and player_stats:
@@ -647,7 +659,7 @@ def public_elo_ratings(finished, all_events, as_of):
             team = game.get(side)
             if isinstance(team, dict) and team.get('id'):
                 teams[str(team['id'])] = team
-        if game.get('status') == 'post':
+        if game.get('status') == 'post' and not is_cup_championship(game.get('id')):
             for side in ('home', 'away'):
                 team = game.get(side)
                 if isinstance(team, dict) and team.get('id'):
@@ -713,6 +725,7 @@ def refresh(today: date | None = None):
         # fabricate "no games" if source returns malformed empty payload.
         print('No NBA games on the next three dates.')
     finished = sorted([e for e in all_events.values() if e['status'] == 'post' and
+                       not is_cup_championship(e['id']) and
                        e['home_score'] is not None and e['away_score'] is not None],
                       key=lambda x: x['datetime'])
     # El híbrido combina V3 y V2. Si faltan temporadas, el proceso falla; si una
@@ -765,6 +778,9 @@ def refresh(today: date | None = None):
     injury_snapshots = capture_upcoming_injuries(schedule, now)
     model_comparisons = {}
     for game in schedule:
+        if is_cup_championship(game['id']):
+            withhold_cup_forecast(game)
+            continue
         game['head_to_head'] = recent_meetings(game, finished)
         stored = history['predictions'].get(game['id'])
         frozen = locked_prediction(stored)
