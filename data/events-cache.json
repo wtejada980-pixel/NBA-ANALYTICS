@@ -6825,12 +6825,20 @@
         "locked": true
       },
       "elo_baseline_home_pct": 51.3,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 48.6,
+        "away_pct": 51.4,
+        "predicted_at": "2026-12-10T00:33:23.069429+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 45.0
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "San Antonio Spurs",
         "opponent": "Boston Celtics",
-        "favorite_pct_original": 52.7,
+        "favorite_pct_original": 51.4,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida."

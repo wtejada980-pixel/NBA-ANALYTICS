@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T20:40:44.332168+00:00",
+  "as_of": "2026-12-10T00:33:23.069429+00:00",
   "date": "2026-12-09",
   "timezone": "America/Santo_Domingo",
   "source": "ESPN (endpoint no oficial, sin garantía de disponibilidad)",
@@ -10569,12 +10569,20 @@
         "locked": true
       },
       "elo_baseline_home_pct": 51.3,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 48.6,
+        "away_pct": 51.4,
+        "predicted_at": "2026-12-10T00:33:23.069429+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 45.0
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "San Antonio Spurs",
         "opponent": "Boston Celtics",
-        "favorite_pct_original": 52.7,
+        "favorite_pct_original": 51.4,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
@@ -19159,6 +19167,20 @@
       "feed": "FOX Sports"
     },
     {
+      "title": "BASKETBALL-NBA-MEM-SAS/",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iSDQ3M2o5NmUyOGJydEh6MEUzTkhPS25SNUtmZFJERVBtMFpUT2JERjJ3NzYzQ2Y5M2ktc25CaC1ZZjZCWUZUTEl2R0xPTE9jbWZFT05jX3g3eW9LZnJiZGkzZWFkaWtnU3JHOHZhSG9zeFZ0?oc=5",
+      "published": "Wed, 09 Dec 2026 22:10:42 GMT",
+      "source": "Arizona Daily Star",
+      "feed": "Google News"
+    },
+    {
+      "title": "Kawhi Leonard assigned to Raptors 905 as he continues recovery from knee swelling",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYXNtbmpFcmdhZ0tpSUktQlZvZUthY0hMbERudGxwWFoxUlREQUVEZ3UwLUZseEI2ZjcxZmFobEhHejh5ZkhuTlR3Y3VEeFl4NmkwRlhfcktyVUF0bTBqUEVfMU9yYTJERlFxeGtnM3BneUc2ZFZGVjZvdks1MlF2RDBfOVhKNkQxMXhzRmVfYURZXzBaTEpUOEx3?oc=5",
+      "published": "Wed, 09 Dec 2026 23:28:41 GMT",
+      "source": "CTPost",
+      "feed": "Google News"
+    },
+    {
       "title": "Mike Lupica: Still plenty of time for Knicks to avoid being our next one-hit wonder",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2tGUGJMcUh0TFRIN0VlbkhCODlEZkhHR0RxLTA1a2UtczF0QkxvamtNZWpwOVU3OGFIRklxd1JMRjlabV85LVNMTTF5eldkSkdUUjBsV05PM0JCSWNGOUVQME9HMzhkRC1NdmJLWmY3bmxpSEx3eTFuZ3ZFTEliQlZnRzJQLWxQTllCMzFldy1mT0VhZ3NKV1BHdXBVREhuTGRCUXJiNVI5cmpvdmRPazAtdlY?oc=5",
       "published": "Wed, 09 Dec 2026 18:08:40 GMT",
@@ -19187,24 +19209,10 @@
       "feed": "Google News"
     },
     {
-      "title": "Kawhi Leonard assigned to Raptors 905 as he continues recovery from knee swelling",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWJycThYZk1LQ0diU0cyUE0zRFR1MlBNeW03amVVdmNfVDlZOGI3WUhBZUpRVm1ITFBtZWFxUDhndmt0SGMyalNrakwzQVA5VU1RU2E0cmpFZVFydjNGUXNGZE4tRkhTcVFuVjUzV09NcTRFTEozamxWVHk5WVhfa2t3SnRnS0V6Uzd4TzRxN0RXVzJLdUtNMktyc2xXdF80cGQ3S0Fn?oc=5",
-      "published": "Wed, 09 Dec 2026 19:38:49 GMT",
-      "source": "Penticton Herald",
-      "feed": "Google News"
-    },
-    {
       "title": "Tatum makes season-high 7 3s as the Celtics beat the Hawks 111-97 to reach the NBA Cup final",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnpPLVZ5LU9qNTlfbXZpM1FVTXN1X3gyYU9PTWRlYkgtdEZvV0UxWjhKa3FfcVBsclR3RUUxcFpXc3JaNjIydFdWbmFYUG5kTXBYaTBUdDMzZy1RSTZadEk2d3RTMlY3V241Wm5VSDdKekZScnZHZTZYbFR2RnY2SUlDMXI0bzkzZnB1TzNkYUFEUmtxNkE?oc=5",
       "published": "Wed, 09 Dec 2026 02:57:00 GMT",
       "source": "Audacy",
-      "feed": "Google News"
-    },
-    {
-      "title": "FIBA presses ahead with Basketball World Cup in Qatar despite U.S. travel warning",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYUZfZ2tsY1hwYk9FVDl6WGd3ekpFSnRncUM0UDFvMWs5WGJnZWZLeVV6Y2xneEp2WUxlWmRIck9kQnE0LWhTNlFQS1V1aHAxY3V1Q1VYVzBxMjcwNEVmOUM1bllQcWtKMk9PS0NtckxEV3YtSjI4LVhVTVVKQ2lJRkU3ZWN3M0JFbXpNQks2YW4wZDZTR1dqVHFTVVhQbndpTkVsd2JDaFJjaVZYbmw5ZjlfN2xOTFlXR2R5N3NnZWVzVGM?oc=5",
-      "published": "Wed, 09 Dec 2026 14:53:00 GMT",
-      "source": "Sportsnet.ca",
       "feed": "Google News"
     },
     {
@@ -19213,24 +19221,10 @@
       "published": "Wed, 09 Dec 2026 05:23:00 GMT",
       "source": "The Journal Gazette",
       "feed": "Google News"
-    },
-    {
-      "title": "Michael Jordan donates $20M to NBA Player Legacy Fund",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZmRFeWNRcWVwbmo1b3drN0NFbGFjNUprMUNrNmtmQUcwb09LX3RYOHVFUDg1d1dxbDFnNGVja2I4OUpfamZvT0RFNTJlOEVoNGRMZ0RYa1lIampLdkpKNFRPMFRHUQ?oc=5",
-      "published": "Mon, 07 Dec 2026 17:02:00 GMT",
-      "source": "Sacramento Bee",
-      "feed": "Google News"
-    },
-    {
-      "title": "Michael Jordan donates $20M to support retired NBA players | Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkdIemYtZnYyNDg5cXZZZEdqMHJoeWt5dUh5Q0ZVQ2JBNjBITXpEbDhGTmx4aFhtN2JVMDRldVFSRmNsOEFuS2kwbm9OQm1XLUVxTWNsTkxjVWIycmdmUEdnemdEVnBCY2MtRFVZeHcxbGxtbklFdjJnMWthbnVubzdkYzR4OEl6cDg5bVlMVElEQUh5dkg3RU9CNUpoVkpqVDNycdIBqgFBVV95cUxNbldRZFk2WEw1a3g5eFd5MlhWTUp1V1o1WndnTmlvZ1B2YXFxSFN6NHM3Q1hBR25TWHJOZlpycEVOd0tDVkktUjIyZ051bEtySTZ3ZURxRFZvaUNZejg4cUx2STd0dVdzZkRDbHk5Sk44UFg2RUdVa3pjOFZpNkRDS2lESlUtT2NvUmxwcGVuYkJOSENjckxBNkI1dTFvVEp6RVhUSk1vSkh2Zw?oc=5",
-      "published": "Tue, 08 Dec 2026 08:18:00 GMT",
-      "source": "Daily Sabah",
-      "feed": "Google News"
     }
   ],
   "news_source": "FOX Sports RSS + Google News RSS",
-  "news_updated_at": "2026-12-09T20:40:55.553322+00:00",
+  "news_updated_at": "2026-12-10T00:33:35.842346+00:00",
   "archive_days": 7,
   "validation": {
     "completed_predictions": 219,
@@ -20919,6 +20913,100 @@
           "log_loss": 0.6542
         }
       },
+      "diagnostics": {
+        "hybrid_vs_v2": {
+          "hybrid_only": 7,
+          "v2_only": 6
+        },
+        "high_confidence": {
+          "all": {
+            "n": 34,
+            "wins": 26,
+            "mean_forecast_pct": 77.5,
+            "expected_wins": 26.35
+          },
+          "home": {
+            "n": 27,
+            "wins": 22,
+            "mean_forecast_pct": 77.7,
+            "expected_wins": 20.99
+          },
+          "away": {
+            "n": 7,
+            "wins": 4,
+            "mean_forecast_pct": 76.6,
+            "expected_wins": 5.36
+          }
+        },
+        "top_misses": [
+          {
+            "scheduled_at": "2026-11-22T03:00Z",
+            "predicted_at": "2026-11-22T01:28:17.957369+00:00",
+            "home": "Sacramento Kings",
+            "away": "Boston Celtics",
+            "favorite": "away",
+            "winner": "home",
+            "confidence_pct": 83.0,
+            "home_score": 97,
+            "away_score": 96
+          },
+          {
+            "scheduled_at": "2026-12-01T01:00Z",
+            "predicted_at": "2026-11-30T18:59:37.646827+00:00",
+            "home": "Milwaukee Bucks",
+            "away": "San Antonio Spurs",
+            "favorite": "away",
+            "winner": "home",
+            "confidence_pct": 78.1,
+            "home_score": 132,
+            "away_score": 125
+          },
+          {
+            "scheduled_at": "2026-12-06T23:00Z",
+            "predicted_at": "2026-12-06T21:16:44.450167+00:00",
+            "home": "New York Knicks",
+            "away": "Washington Wizards",
+            "favorite": "home",
+            "winner": "away",
+            "confidence_pct": 77.7,
+            "home_score": 112,
+            "away_score": 115
+          },
+          {
+            "scheduled_at": "2026-12-03T01:00Z",
+            "predicted_at": "2026-12-02T21:36:47.451812+00:00",
+            "home": "Oklahoma City Thunder",
+            "away": "Brooklyn Nets",
+            "favorite": "home",
+            "winner": "away",
+            "confidence_pct": 77.1,
+            "home_score": 111,
+            "away_score": 119
+          },
+          {
+            "scheduled_at": "2026-12-03T01:00Z",
+            "predicted_at": "2026-12-02T21:36:47.451812+00:00",
+            "home": "Atlanta Hawks",
+            "away": "Indiana Pacers",
+            "favorite": "home",
+            "winner": "away",
+            "confidence_pct": 75.6,
+            "home_score": 119,
+            "away_score": 127
+          },
+          {
+            "scheduled_at": "2026-11-21T00:30Z",
+            "predicted_at": "2026-11-20T21:04:18.030008+00:00",
+            "home": "Detroit Pistons",
+            "away": "Toronto Raptors",
+            "favorite": "home",
+            "winner": "away",
+            "confidence_pct": 75.3,
+            "home_score": 102,
+            "away_score": 105
+          }
+        ]
+      },
       "selection_policy": "Última captura prepartido con V2, V3 e híbrido guardados al mismo tiempo."
     },
     "elo_comparison": {
@@ -20958,7 +21046,16 @@
       "away_pct": 52.7,
       "model": "hybrid-v2-v3-experimental",
       "result": null,
-      "elo_baseline_home_pct": 51.3
+      "elo_baseline_home_pct": 51.3,
+      "revised_prediction": {
+        "home_pct": 48.6,
+        "away_pct": 51.4,
+        "predicted_at": "2026-12-10T00:33:23.069429+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 45.0
+      }
     },
     {
       "id": "401937117",
