@@ -82,6 +82,7 @@ async function mount(snapshot, failure=false, scoreboard=null) {
   assert.match(html,/id="model-validation"/);
   assert.match(html,/id="elo-validation"/);
   assert.match(html,/id="calibration-chart"/);
+  assert.match(html,/id="paired-diagnostics"/);
   assert.match(html,/id="model-versions"/);
   assert.match(html,/id="history-filter"/);
   assert.match(html,/data-history-filter="hit"/);
@@ -176,7 +177,10 @@ async function mount(snapshot, failure=false, scoreboard=null) {
       prospective_model_comparison:{completed_paired_games:12,pending_forecasts:3,
         models:{v2:{n:12,favorite_accuracy_pct:58.3,brier:.22,log_loss:.64},
           v3:{n:12,favorite_accuracy_pct:66.7,brier:.21,log_loss:.61},
-          hybrid:{n:12,favorite_accuracy_pct:66.7,brier:.2084,log_loss:.6048}}}}});
+          hybrid:{n:12,favorite_accuracy_pct:66.7,brier:.2084,log_loss:.6048}},
+        diagnostics:{hybrid_vs_v2:{hybrid_only:2,v2_only:1},
+          high_confidence:{all:{n:3,wins:2,expected_wins:2.3},home:{n:2,wins:2,expected_wins:1.5},away:{n:1,wins:0,expected_wins:.8}},
+          top_misses:[{home:'Boston',away:'<Nueva York>',home_score:111,away_score:98,favorite:'away',winner:'home',confidence_pct:80,scheduled_at:'2026-12-05T00:00Z'}]}}}});
   assert.match(view.node('model-validation').innerHTML,/62\.5%/);
   assert.match(view.node('model-validation').innerHTML,/accuracy-bar/);
   assert.match(view.node('model-validation').innerHTML,/0\.2200/);
@@ -184,6 +188,12 @@ async function mount(snapshot, failure=false, scoreboard=null) {
   assert.match(view.node('prospective-comparison').innerHTML,/Híbrido 50\/50/);
   assert.match(view.node('prospective-comparison').innerHTML,/0\.2084/);
   assert.match(view.node('prospective-comparison').innerHTML,/12 partidos evaluados y 3 pendientes/);
+  const diagnostic = view.node('paired-diagnostics').innerHTML;
+  assert.match(diagnostic,/solo acertó el híbrido en 2/);
+  assert.match(diagnostic,/Visitantes.*0 \/ 1/);
+  assert.match(diagnostic,/2\.3 triunfos esperados/);
+  assert.match(diagnostic,/&lt;Nueva York&gt; vs\. Boston · 98–111/);
+  assert.doesNotMatch(diagnostic,/<Nueva York>/);
   assert.match(view.node('calibration-chart').innerHTML,/resultados suficientes/);
   view=await mount({as_of:new Date().toISOString(),date:today,games:[game],
     validation:{active_model:'hybrid-v2-v3-experimental',

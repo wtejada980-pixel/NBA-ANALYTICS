@@ -148,5 +148,46 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(report['models']['v2']['n'],0)
 
 
+    def test_paired_diagnostics_use_latest_valid_pregame_capture(self):
+        scheduled = "2026-11-06T20:00:00Z"
+        def capture(stamp, v2, hybrid):
+            return dict(predicted_at=stamp, scheduled_at=scheduled,
+                        v2_home_pct=v2, v3_home_pct=65, hybrid_home_pct=hybrid)
+        def game(winner, *entries):
+            return dict(scheduled_at=scheduled, home="Casa", away="Visita",
+                        result=dict(winner=winner, home_score=100, away_score=101),
+                        model_comparisons=list(entries))
+        early = "2026-11-06T18:00:00Z"
+        recent = "2026-11-06T19:00:00Z"
+        rows = {
+            "road-miss": game("home", capture(early, 48, 71), capture(recent, 60, 23),
+                              capture("2026-11-06T19:30:00Z", 60, None),
+                              capture("2026-11-06T19:40:00", 60, 2),
+                              capture(scheduled, 60, 1)),
+            "home-win": game("home", capture(early, 45, 82)),
+            "home-miss": game("away", capture(early, 68, 73)),
+            "boundary": game("away", capture(early, 45, 70)),
+            "away-boundary": game("home", capture(early, 60, 30)),
+            "after": game("home", capture("2026-11-06T20:01:00Z", 55, 99)),
+        }
+        report = validation.prospective_comparison(rows)
+        self.assertEqual(report["completed_paired_games"], 5)
+        d = report["diagnostics"]
+        self.assertEqual(d["hybrid_vs_v2"], {"hybrid_only": 1, "v2_only": 3})
+        self.assertEqual(d["high_confidence"]["all"], dict(n=3, wins=1, mean_forecast_pct=77.3, expected_wins=2.32))
+        self.assertEqual(d["high_confidence"]["away"], dict(n=1, wins=0, mean_forecast_pct=77.0, expected_wins=.77))
+        self.assertEqual([(row["favorite"], row["confidence_pct"]) for row in d["top_misses"]],
+                         [("away", 77), ("home", 73)])
+        self.assertEqual(d["top_misses"][0]["predicted_at"], recent)
+        self.assertEqual(d["top_misses"][0]["away"], "Visita")
+
+    def test_empty_paired_diagnostics_have_no_estimated_rate(self):
+        report = validation.prospective_comparison({})
+        d = report["diagnostics"]
+        self.assertEqual(d["top_misses"], [])
+        self.assertEqual(d["high_confidence"]["all"],
+                         dict(n=0, wins=0, mean_forecast_pct=None, expected_wins=None))
+
+
 if __name__ == "__main__":
     unittest.main()
