@@ -13,6 +13,7 @@ from pathlib import Path
 from model_v3 import (_form, _sigmoid, build_features, train, infer, metrics,
                       load_seasons, FEATURES)
 from v3_dataset import STORE
+from validation import is_cup_championship, regular_season_records
 
 ROOT = Path(__file__).resolve().parents[1]
 HISTORY = ROOT / "data" / "history.json"
@@ -43,7 +44,8 @@ def current_final_games(cache):
     rows = []
     for event in cache.get("events", {}).values():
         try:
-            if event["status"] != "post" or event["datetime"] < "2026-10-20":
+            if (event["status"] != "post" or event["datetime"] < "2026-10-20"
+                    or is_cup_championship(event["id"])):
                 continue
             h, a = int(event["home_score"]), int(event["away_score"])
             if h < 0 or a < 0 or h == a:
@@ -117,7 +119,7 @@ def build_report(history, cache, seasons, previous=None, now=None):
             }
         except (KeyError, TypeError):
             continue
-    records = history.get("predictions", {})
+    records = regular_season_records(history.get("predictions", {}))
     existing = (previous or {}).get("forecasts", {})
     forecast_map = dict(existing) if isinstance(existing,dict) else {}
     retro = []

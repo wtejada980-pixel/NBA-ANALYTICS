@@ -162,6 +162,24 @@ async function mount(snapshot, failure=false, scoreboard=null) {
     home_form:{games:10,wins:8,margin:6.2},
     observations:['Los equipos tienen una diferencia de rendimiento.']
   }};
+  const cup = {...scoutGame, id:'401909456', status:'post', away_score:108, home_score:112,
+    revised_prediction:revisionGame.revised_prediction};
+  const cupView = await mount({as_of:new Date().toISOString(),date:today,games:[cup],
+    history_recent:[{id:cup.id, home_pct:77, away_pct:23, home:'Boston', away:'San Antonio',
+      predicted_at:revisionGame.prediction.predicted_at, scheduled_at:future}]},false,
+    {events:[{id:cup.id,date:future,status:{type:{state:'post'}},competitions:[{neutralSite:true,
+      venue:{fullName:'Hinkle Fieldhouse'},competitors:[
+        {homeAway:'away',team:{id:'1',abbreviation:'SA'},score:108},
+        {homeAway:'home',team:{id:'2',abbreviation:'BOS'},score:112}
+      ]}]}]});
+  const cupCard = cupView.node('games').innerHTML;
+  assert.match(cupCard,/Final de la NBA Cup · Sede neutral/);
+  assert.match(cupCard,/Hinkle Fieldhouse · Indianapolis/);
+  assert.match(cupCard,/no cuenta para la temporada regular/);
+  assert.match(cupCard,/108.*MARCADOR.*112/);
+  assert.doesNotMatch(cupCard,/probability-track|ACTUALIZADO PREPARTIDO|Ventaja por localía/);
+  assert.doesNotMatch(cupView.node('history-list').innerHTML,/77\.0%/);
+  assert.doesNotMatch(cupView.node('scouting-games').innerHTML,/63\.4%/);
   const scoutView = await mount({as_of:new Date().toISOString(),date:today,games:[scoutGame]});
   assert.match(scoutView.node('scouting-games').innerHTML,/New York Knicks · 63\.4%/);
   assert.match(scoutView.node('scouting-games').innerHTML,/diagnóstico|Diagnóstico/);

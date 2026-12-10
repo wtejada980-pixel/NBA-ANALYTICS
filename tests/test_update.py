@@ -1,5 +1,8 @@
+from copy import deepcopy
+from datetime import date, datetime, timezone
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import update
@@ -14,6 +17,78 @@ def sample_event(event_id='1', state='post', hs='120', aws='108'):
             {'homeAway': 'away', 'team': {'id': '20', 'abbreviation': 'BBB', 'displayName': 'Team B'}, 'score': aws},
         ]}]
     }
+
+
+class CupFinalTests(unittest.TestCase):
+    def test_final_stays_on_calendar_but_out_of_forecasts_and_model_inputs(self):
+        final_id = '401909456'
+        day = date(2026, 12, 11)
+        before = datetime(2026, 12, 11, 23, tzinfo=timezone.utc)
+        after = datetime(2026, 12, 12, 4, tzinfo=timezone.utc)
+        tipoff = '2026-12-12T01:00Z'
+        final = sample_event(final_id, 'pre')
+        final['date'] = tipoff
+        final['competitions'][0].update(neutralSite=True, venue={'fullName': 'Hinkle Fieldhouse'})
+        ordinary = sample_event('other', 'post')
+        ordinary['date'] = '2026-12-11T00:00Z'
+        forecast = {
+            'date': day.isoformat(), 'scheduled_at': tipoff,
+            'predicted_at': before.isoformat(), 'home': 'Team A', 'away': 'Team B',
+            'home_pct': 62, 'away_pct': 38, 'model': update.ACTIVE_MODEL,
+            'result': None, 'reason': 'Ventaja de localía', 'elo_baseline_home_pct': 61,
+            'model_comparisons': [{
+                'scheduled_at': tipoff, 'predicted_at': before.isoformat(),
+                'v2_home_pct': 70, 'v3_home_pct': 54, 'hybrid_home_pct': 62,
+            }],
+        }
+        history = {'predictions': {final_id: deepcopy(forecast)}}
+        self.assertEqual(update.evaluate(history['predictions'])
+                         ['prospective_model_comparison']['pending_forecasts'], 0)
+        snapshots = {}
+
+        def get_json(endpoint, params, **_):
+            if endpoint == 'scoreboard':
+                return {'events': [ordinary, final] if params['dates'] == '20261211' else []}
+            return {}
+
+        with (patch.object(update, 'datetime', wraps=datetime) as clock,
+              patch.object(update, 'load_history', return_value=history),
+              patch.object(update, 'get_json', side_effect=get_json),
+              patch.object(update, 'fit_v3_model', return_value=({}, [])),
+              patch.object(update, 'predict_v3') as predict,
+              patch.object(update, 'collect', return_value={}),
+              patch.object(update, 'capture_upcoming_injuries', return_value={}),
+              patch.object(update, 'load_cache', return_value={}),
+              patch.object(update, 'write_json_atomic',
+                           side_effect=lambda path, data: snapshots.__setitem__(path, deepcopy(data)))):
+            clock.now.return_value = before
+            update.refresh(day)
+            pre = next(g for g in snapshots[update.OUT]['games'] if g['id'] == final_id)
+            self.assertTrue(pre['neutral_site'])
+            self.assertEqual(pre['venue'], 'Hinkle Fieldhouse')
+            self.assertIsNone(pre['prediction'])
+            self.assertIsNone(pre['revised_prediction'])
+            self.assertEqual(history['predictions'][final_id], forecast)
+            final['status']['type']['state'] = 'post'
+            clock.now.return_value = after
+            update.refresh(date(2026, 12, 12))
+            predict.assert_not_called()
+
+        snapshot = snapshots[update.OUT]
+        archived = next(g for g in snapshot['games'] if g['id'] == final_id)
+        self.assertTrue(archived['historical'])
+        self.assertEqual((archived['away_score'], archived['home_score']), (108, 120))
+        self.assertIsNone(archived['prediction'])
+        self.assertFalse(snapshot['history_recent'])
+        self.assertEqual(snapshot['validation']['completed_predictions'], 0)
+        self.assertEqual(snapshot['validation']['prospective_model_comparison']
+                         ['completed_paired_games'], 0)
+        self.assertEqual({r['games'] for r in snapshot['elo_ratings']}, {1})
+        self.assertEqual([r['id'] for r in update.v3_current_rows(
+            snapshots[update.EVENT_CACHE]['events'])], ['other'])
+        raw = history['predictions'][final_id]
+        self.assertEqual({**raw, 'result': None}, forecast)
+        self.assertEqual(raw['result']['winner'], 'home')
 
 
 class ParseTests(unittest.TestCase):
