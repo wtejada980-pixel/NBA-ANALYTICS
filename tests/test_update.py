@@ -266,7 +266,7 @@ class ParseTests(unittest.TestCase):
 
     def test_archived_games_include_cached_player_boxscore(self):
         from datetime import date
-        game=update.parse_event(sample_event(event_id='box',state='post'))
+        game=update.parse_event(sample_event(event_id='box',state='post',hs='22',aws='18'))
         box={'player_stats':{'10':[{'id':'h1','name':'Local','pts':22,'reb':9,'ast':4}],
                              '20':[{'id':'a1','name':'Visitante','pts':18,'reb':5,'ast':7}]}}
         rows=update.archived_games({'box':game},{'predictions':{}},date(2026,11,9),
@@ -276,7 +276,7 @@ class ParseTests(unittest.TestCase):
     def test_archive_boxscore_backfill_caches_verified_espn_stats(self):
         from datetime import date
         from unittest.mock import patch
-        game=update.parse_event(sample_event(event_id='box',state='post'))
+        game=update.parse_event(sample_event(event_id='box',state='post',hs='22',aws='18'))
         game['date']='2026-11-04'
         payload={'boxscore':{'players':[
             {'team':{'id':'10'},'statistics':[{'labels':['PTS','REB','AST'],
@@ -289,6 +289,31 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(count,1)
         self.assertEqual(fetch.call_count,1)
         self.assertEqual(update.game_box_record(payload,game)['player_stats']['10'][0]['reb'],9)
+
+    def test_reconcile_retries_lookback_and_hides_unverified_finals(self):
+        game = update.parse_event(sample_event('older', hs='22', aws='18'))
+        game['date'] = '2026-11-04'
+        valid = {'player_stats': {'10':[{'id':'h','pts':22}], '20':[{'id':'a','pts':18}]}}
+        partial = {'player_stats': {'10':[{'id':'h','pts':4}], '20':[{'id':'a','pts':3}]}}
+        cache = {'older': partial}
+        mid = date(2026, 11, 8)
+        row = update.archived_games({'older': game}, {}, mid, box_cache=cache)[0]
+        self.assertEqual(row['home_score'], 22)
+        self.assertNotIn('player_stats', row)
+        later = date(2026, 11, 18)
+        with patch.object(update, 'get_json', return_value={}) as fetch:
+            self.assertEqual(update.cache_archive_boxscores([game], cache, later, lookback=[game]), 0)
+            self.assertNotIn('older', cache)
+            fetch.assert_called_once()
+        with patch.object(update, 'get_json') as fetch, patch.object(
+                update, 'stat_line', side_effect=lambda _,tid: valid['player_stats'][tid]):
+            self.assertEqual(update.cache_archive_boxscores([game], cache, later, lookback=[game]), 1)
+            self.assertEqual(cache['older'], valid)
+            self.assertEqual(update.cache_archive_boxscores([game], cache, later, lookback=[game]), 0)
+            fetch.assert_called_once()
+        self.assertFalse(update.verified_final_box(valid, {**game, 'status':'in'}))
+        self.assertFalse(update.verified_final_box({'player_stats': {
+            '10':[{'id':'a','pts':11},{'id':'a','pts':11}], '20':[{'id':'b','pts':18}]}}, game))
 
     def test_archived_games_only_last_seven_days(self):
         from datetime import date

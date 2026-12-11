@@ -10,8 +10,8 @@ Crear un análisis diario reproducible para cada partido NBA. Publicarlo en el d
 
 ## Operación
 1. Consultar el calendario del día en República Dominicana y los siguientes dos días, con identificador de cada partido.
-2. Recopilar hasta diez encuentros anteriores de cada equipo y hasta cinco box scores recientes por jugador. No usar resultados que hayan ocurrido después del momento de la predicción.
-3. Calcular probabilidades separadas de cada equipo mediante `scripts/model_v2.py` (invocado por `scripts/update.py`). Exigir cuatro partidos previos como mínimo por equipo; en caso contrario mostrar "sin datos".
+2. Recopilar hasta diez encuentros anteriores de cada equipo y hasta cinco box scores recientes por jugador. Usar solo box scores finales cuyos puntos individuales suman el marcador de ambos equipos. No usar resultados que hayan ocurrido después del momento de la predicción.
+3. Calcular probabilidades separadas de cada equipo mediante el híbrido experimental 50% V2 / 50% V3 (`scripts/v3_production.py`, invocado por `scripts/update.py`). Si una rama carece de datos suficientes o el modelo no aplica (final de la NBA Cup en sede neutral), mostrar "sin pronóstico".
 4. Recuperar bajas como **reportes no confirmados**, con fecha y procedencia; cotejar con el informe oficial NBA antes del inicio si es posible.
 5. Extraer titulares recientes de noticias públicas. Separar hechos de especulaciones.
 6. Consultar publicaciones de r/nba solamente con acceso Reddit OAuth autorizado; sin permiso, mostrar el enlace al foro y un indicador de "No conectado".
@@ -23,12 +23,12 @@ Crear un análisis diario reproducible para cada partido NBA. Publicarlo en el d
 ## Fuentes
 - ESPN (calendarios y box scores, endpoint no oficial y sujeto a cambios).
 - NBA oficial (informe de lesiones): https://official.nba.com/nba-injury-report-2026-27-season/
-- Google News RSS (titulares públicos, como contexto).
+- FOX Sports RSS (titulares públicos, como contexto).
 - Reddit r/nba OAuth opcional y política de retención restringida.
 - Sin datos de Betcris ni uso de cuotas para estimar victorias.
 
 ## Horarios
-GitHub Actions en America/Santo_Domingo: 09:15, 17:30 y 20:00, sujeto a disponibilidad del servicio. Una ejecución manual se puede iniciar desde Actions.
+GitHub Actions en America/Santo_Domingo: 02:10, 09:15, 17:30 y 20:17, sujeto a disponibilidad del servicio. Una ejecución manual se puede iniciar desde Actions.
 
 ## Calidad y precauciones
 - Datos comprobables y enlaces visibles.
@@ -39,7 +39,7 @@ GitHub Actions en America/Santo_Domingo: 09:15, 17:30 y 20:00, sujeto a disponib
 - No automatizar apuestas reales ni ofrecer certezas.
 
 ## Modelo vigente
-- v2: Elo temporal a partir de partidos previos, forma de hasta diez juegos, puntos anotados/recibidos por partido, descanso, localía y tendencia de jugadores.
+- Híbrido experimental 50% V2 / 50% V3. V2 usa Elo, forma, descanso, localía y tendencia de jugadores; V3 aplica un modelo logístico. Comparar ambos en los mismos partidos con pronósticos prepartido.
 - Nunca modificar predicciones históricas después de saber los resultados.
 - Nunca equiparar puntos por partido con `OffRtg`/`DefRtg`; esos ratings requieren posesiones.
 - Verificar `python -m unittest discover -s tests -v` y `node --check assets/app.js` antes de publicar.

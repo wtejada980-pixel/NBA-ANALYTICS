@@ -78,7 +78,7 @@ async function mount(snapshot, failure=false, scoreboard=null) {
   assert.match(style,/\.team-leaders/);
   assert.match(style,/\.possible-starter-badge/);
   assert.match(source,/function teamLeadersPanel/);
-  assert.match(source,/game\.player_stats\?\.\[tid\]/);
+  assert.match(source,/verifiedPlayerSides/);
   assert.match(html,/id="model-validation"/);
   assert.match(html,/id="elo-validation"/);
   assert.match(html,/id="calibration-chart"/);
@@ -128,7 +128,7 @@ async function mount(snapshot, failure=false, scoreboard=null) {
   assert.match(contextView.node('news-list').innerHTML,/FOX Sports/);
   const pastDate = new Date(Date.now()-86400000).toISOString().slice(0,10);
   const archiveGame={...game,id:'past',date:pastDate,status:'post',historical:true,
-    home_score:112,away_score:108,player_stats:{
+    home_score:24,away_score:27,player_stats:{
       '1':[{id:'bos-1',name:'Jugador Boston',pts:27,reb:6,ast:8,min:'34:10',starter:true}],
       '2':[{id:'ny-1',name:'Jugador Nueva York',pts:24,reb:11,ast:3,min:'36:02',starter:true}]
     }};
@@ -145,6 +145,27 @@ async function mount(snapshot, failure=false, scoreboard=null) {
   assert.match(boxArchiveView.node('games').innerHTML,/36:02/);
   assert.match(boxArchiveView.node('games').innerHTML,/Team Leaders/);
   assert.match(boxArchiveView.node('games').innerHTML,/Jugador Nueva York/);
+  const partialView = await mount({as_of:new Date().toISOString(),
+      games:[{...archiveGame,home_score:112,away_score:108}]});
+  assert.match(partialView.node('games').innerHTML,/108.*MARCADOR.*112/);
+  assert.doesNotMatch(partialView.node('games').innerHTML,/Jugador Boston/);
+  const franchiseOptions = view.node('team-filter').innerHTML;
+  assert.equal((franchiseOptions.match(/<option /g) || []).length,31);
+  assert.match(franchiseOptions,/value="6">Dallas Mavericks/);
+  assert.match(franchiseOptions,/value="13">Los Angeles Lakers/);
+  const csvContext = {document:{getElementById:()=>({textContent:'{"games":[]}'})},Intl,Date};
+  vm.runInNewContext(source.slice(0,source.indexOf("  function renderLive()")) +
+    'globalThis.testCsv = historyCsv;})();',csvContext);
+  const history = {predictions:{
+    '123':{home:'Team, "A"',away:'Team B',home_pct:62,away_pct:38,
+      model:'hybrid-v2-v3-experimental', result:{winner:'away',away_score:112,home_score:100}},
+    '401909456':{home:'Boston',away:'San Antonio'}
+  }};
+  const csv = csvContext.testCsv(history);
+  assert.match(csv,/"model","prediction_result"/);
+  assert.match(csv,/"123","","","Team B","Team, ""A""","38","62","away","112","100","hybrid-v2-v3-experimental","fallo"/);
+  assert.doesNotMatch(csv,/401909456/);
+
   const revisionGame = {...game,
     prediction:{...game.prediction,predicted_at:new Date(Date.now()-3600_000).toISOString()},
     revised_prediction:{home_pct:57.2,away_pct:42.8,

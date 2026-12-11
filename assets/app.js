@@ -139,12 +139,25 @@
     return result;
   }
 
+  function verifiedPlayerSides(game, sides) {
+    return ['away', 'home'].every(side => {
+      const rows = sides?.[side];
+      const points = p => p.game_pts ?? p.pts;
+      return Array.isArray(rows) && rows.length > 0 &&
+        new Set(rows.map(p => p?.id)).size === rows.length &&
+        rows.every(p => p?.id && Number.isInteger(points(p)) && points(p) >= 0) &&
+        Number.isInteger(game[side + '_score']) && game[side + '_score'] > 0 &&
+        rows.reduce((sum, p) => sum + points(p), 0) === game[side + '_score'];
+    });
+  }
   function playersForSide(game, side) {
     const tid = String(game[side]?.id || '');
     const recent = Array.isArray(data.teams?.[tid]?.players) ? data.teams[tid].players : [];
     const confirmed = livePlayerDetails.get(String(game.id)) || game.lineups || {};
-    const archivedStats = game.historical ? game.player_stats?.[tid] : null;
-    const boxscore = Array.isArray(archivedStats) ? archivedStats :
+    const saved = {away:game.player_stats?.[game.away?.id], home:game.player_stats?.[game.home?.id]};
+    const final = game.status === 'post';
+    const boxscore = final ? (verifiedPlayerSides(game, saved) ? saved[side] :
+      verifiedPlayerSides(game, confirmed) ? confirmed[side] : []) :
       Array.isArray(confirmed[side]) ? confirmed[side] : [];
     const map = new Map();
     const key = p => p.id ? 'id:' + String(p.id) : 'name:' + normalizedName(p.name);
@@ -347,6 +360,7 @@
       if (!response.ok) return;
       const result=parseGameSummary(await response.json(),game);
       if (!result.away.length && !result.home.length) return;
+      if (game.status === 'post' && !verifiedPlayerSides(game, result)) return;
       livePlayerDetails.set(id,result);
       if (expandedGameId === id) render();
     } catch (error) {
@@ -780,10 +794,74 @@
   }
   function readFavorites(){try{return new Set(JSON.parse(localStorage.getItem('nba-favorite-teams')||'[]').map(String));}catch(_){return new Set();}}
   let favoriteTeams=readFavorites(), favoritesOnly=false, selectedTeam='';
-  function renderTeamFilter(){const el=$('team-filter');if(!el)return;const teams=Object.entries(data.teams||{}).map(([id,t])=>[id,t.name||t.abbr||id]).sort((x,y)=>x[1].localeCompare(y[1]));const prev=selectedTeam;el.innerHTML='<option value="">Todos los equipos</option>'+teams.map(([id,n])=>'<option value="'+escapeHtml(id)+'">'+escapeHtml(n)+'</option>').join('');el.value=teams.some(([id])=>id===prev)?prev:'';}
+  // ESPN NBA franchise IDs, independent of the teams playing in the current window.
+  const franchiseNames = {
+    1: 'Atlanta Hawks', 2: 'Boston Celtics', 3: 'New Orleans Pelicans',
+    4: 'Chicago Bulls', 5: 'Cleveland Cavaliers', 6: 'Dallas Mavericks',
+    7: 'Denver Nuggets', 8: 'Detroit Pistons', 9: 'Golden State Warriors',
+    10: 'Houston Rockets', 11: 'Indiana Pacers', 12: 'LA Clippers',
+    13: 'Los Angeles Lakers', 14: 'Miami Heat', 15: 'Milwaukee Bucks',
+    16: 'Minnesota Timberwolves', 17: 'Brooklyn Nets', 18: 'New York Knicks',
+    19: 'Orlando Magic', 20: 'Philadelphia 76ers', 21: 'Phoenix Suns',
+    22: 'Portland Trail Blazers', 23: 'Sacramento Kings', 24: 'San Antonio Spurs',
+    25: 'Oklahoma City Thunder', 26: 'Utah Jazz', 27: 'Washington Wizards',
+    28: 'Toronto Raptors', 29: 'Memphis Grizzlies', 30: 'Charlotte Hornets'
+  };
+  function renderTeamFilter() {
+    const el = $('team-filter');
+    if (!el) return;
+    const names = {...franchiseNames};
+    for (const [id, team] of Object.entries(data.teams || {})) {
+      if (team.name) names[id] = team.name;
+    }
+    const ordered = Object.entries(names).sort((a,b) => a[1].localeCompare(b[1]));
+    el.innerHTML = '<option value="">Todos los equipos</option>' + ordered.map(([id,name]) =>
+      '<option value="' + escapeHtml(id) + '">' + escapeHtml(name) + '</option>').join('');
+    el.value = Object.hasOwn(names,selectedTeam) ? selectedTeam : '';
+  }
   function restLabel(teamId,gameDate){const recent=data.teams?.[String(teamId)]?.form?.recent;if(!Array.isArray(recent))return '';const prior=recent.map(x=>String(x.date||'')).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x)&&x<gameDate).sort().pop();if(!prior)return '';const days=Math.round((Date.parse(gameDate+'T12:00:00Z')-Date.parse(prior+'T12:00:00Z'))/86400000)-1;return days===0?'B2B':days>0?days+(days===1?' día de descanso':' días de descanso'):'';}
   function renderAnalytics(){const rows=Array.isArray(data.elo_ratings)?data.elo_ratings:[];$('elo-ratings').innerHTML=rows.length?'<table><thead><tr><th>Equipo</th><th>Elo</th><th>Partidos</th></tr></thead><tbody>'+rows.slice().sort((x,y)=>y.rating-x.rating).map(x=>'<tr><td>'+escapeHtml(x.name||x.abbr)+'</td><td>'+Math.round(x.rating)+'</td><td>'+Number(x.games||0)+'</td></tr>').join('')+'</tbody></table>':'<p>Ratings Elo todavía no publicados.</p>';const activeModel=data.validation?.active_model;const history=(data.validation?.history_by_model?.[activeModel]||[]).filter(x=>x&&['home','away'].includes(x.winner)&&Number.isFinite(Number(x.home_pct))).sort((x,y)=>Date.parse(x.scheduled_at)-Date.parse(y.scheduled_at));if(!history.length){$('brier-chart').textContent='Aún no hay resultados evaluados de V3.';return;}let sum=0;const pts=history.map((r,i)=>{sum+=(Number(r.home_pct)/100-(r.winner==='home'?1:0))**2;return {i:i+1,v:sum/(i+1)};});const w=480,h=150,p=22,max=Math.max(.25,...pts.map(x=>x.v))*1.08;const coords=pts.map((x,i)=>(p+i*(w-2*p)/Math.max(1,pts.length-1))+','+(h-p-x.v/max*(h-2*p))).join(' ');$('brier-chart').innerHTML='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Brier acumulado; menor es mejor"><polyline points="'+coords+'" class="brier-line"/><text x="12" y="15">Brier acumulado · menor es mejor · n='+pts.length+'</text></svg>';}
-  async function downloadHistoryCsv(){const btn=$('download-history');if(btn)btn.disabled=true;try{const r=await fetch('data/history.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const raw=await r.json(),list=Array.isArray(raw)?raw:Object.entries(raw?.predictions||{}).filter(([id])=>!isCupChampionship(id)).map(([,x])=>x);if(!list.length)throw Error();const cols=['game_id','scheduled_at','predicted_at','away_team','home_team','away_pct','home_pct','winner','away_score','home_score'];const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv='\uFEFF'+[cols,...list.map(x=>[x.game_id||x.id,x.scheduled_at||x.datetime,x.predicted_at,x.away?.name||x.away_team,x.home?.name||x.home_team,x.away_pct,x.home_pct,x.result?.winner||x.winner,x.result?.away_score||x.away_score,x.result?.home_score||x.home_score])].map(row=>row.map(q).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download='nba-analytics-historial.csv';link.click();URL.revokeObjectURL(url);}catch(_){if(btn)btn.textContent='CSV no disponible ahora';}finally{if(btn)btn.disabled=false;}}
+  function historyCsv(raw) {
+    const list = Array.isArray(raw) ? raw.map(row => [row?.game_id || row?.id, row]) :
+      Object.entries(raw?.predictions || {});
+    const columns = ['game_id','scheduled_at','predicted_at','away_team','home_team',
+      'away_pct','home_pct','winner','away_score','home_score','model','prediction_result'];
+    const teamName = (team, alternate) => (typeof team === 'string' ? team : team?.name) || alternate;
+    const rows = list.filter(([id,row]) => id && row && !isCupChampionship(id)).map(([id,row]) => {
+      const winner = row.result?.winner || row.winner;
+      const home = Number(row.home_pct), away = Number(row.away_pct);
+      const pick = home > away ? 'home' : home < away ? 'away' : '';
+      const result = !['home','away'].includes(winner) ? 'pendiente' :
+        !pick ? 'sin_favorito' : pick === winner ? 'acierto' : 'fallo';
+      return [id,row.scheduled_at || row.datetime,row.predicted_at,
+        teamName(row.away,row.away_team),teamName(row.home,row.home_team),
+        row.away_pct,row.home_pct,winner,row.result?.away_score ?? row.away_score,
+        row.result?.home_score ?? row.home_score,row.model,result];
+    });
+    if (!rows.length) throw new Error('Historial vacío');
+    const q = v => '"' + String(v ?? '').replace(/"/g,'""') + '"';
+    return '\uFEFF' + [columns,...rows].map(row => row.map(q).join(',')).join('\r\n');
+  }
+  async function downloadHistoryCsv() {
+    const btn = $('download-history');
+    if (btn) btn.disabled = true;
+    try {
+      const r = await fetch('data/history.json?ts=' + Date.now(),{cache:'no-store'});
+      if (!r.ok) throw new Error('Historial no disponible');
+      const csv = historyCsv(await r.json());
+      const url = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'nba-analytics-historial.csv';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url),1000);
+      if (btn) btn.textContent = 'Descargar historial CSV';
+    } catch (_) {
+      if (btn) btn.textContent = 'CSV no disponible ahora';
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
 
   function renderLive() {
     const games = Array.isArray(data.games) ? data.games : [];

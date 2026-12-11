@@ -1,5 +1,5 @@
-const CACHE='nba-analytics-v6';
-const CORE=['./','./index.html','./assets/style.css?v=20261210-neutral-cup','./assets/app.js?v=20261210-neutral-cup','./manifest.webmanifest','./assets/favicon.svg','./assets/pwa-icon.svg','./assets/og-image.png','./assets/og-image.svg'];
+const CACHE='nba-analytics-v7';
+const CORE=['./','./index.html','./assets/style.css?v=20261211-verified-box','./assets/app.js?v=20261211-verified-box','./manifest.webmanifest','./assets/favicon.svg','./assets/pwa-icon.svg','./assets/og-image.png','./assets/og-image.svg'];
 const LATEST=new URL('./data/latest.json',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
