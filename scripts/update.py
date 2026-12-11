@@ -161,42 +161,64 @@ def stat_line(summary: dict, team_id: str) -> list[dict]:
     return found
 
 
+def verified_final_box(record: dict, game: dict) -> bool:
+    """Reject live, missing, duplicated or incomplete player rows for a final."""
+    if game.get('status') != 'post' or not isinstance(record, dict):
+        return False
+    stats = record.get('player_stats')
+    if not isinstance(stats, dict):
+        return False
+    for side in ('away', 'home'):
+        score = game.get(side + '_score')
+        players = stats.get(str(game[side]['id']))
+        if type(score) is not int or score <= 0 or not isinstance(players, list) or not players:
+            return False
+        if any(not isinstance(p, dict) or not isinstance(p.get('id'), str)
+               or not p['id'] or type(p.get('pts')) not in (int, float)
+               or not math.isfinite(p['pts']) or p['pts'] < 0
+               or p['pts'] != int(p['pts']) for p in players):
+            return False
+        if len({p['id'] for p in players}) != len(players) or sum(p['pts'] for p in players) != score:
+            return False
+    return True
+
+
 def game_box_record(summary: dict, game: dict) -> dict:
-    """Compact, verified player box score keyed by the game's team IDs."""
-    stats = {str(game[side]['id']): stat_line(summary, game[side]['id'])
-             for side in ('away', 'home')}
-    if not any(stats.values()):
-        return {}
-    return {'player_stats': stats}
+    """Compact final player box keyed by both team IDs, or an empty result."""
+    record = {'player_stats': {str(game[side]['id']): stat_line(summary, game[side]['id'])
+                               for side in ('away', 'home')}}
+    return record if verified_final_box(record, game) else {}
 
 
-def cache_archive_boxscores(all_events, box_cache: dict, day: date, days: int = 7) -> int:
-    """Fetch missing ESPN box scores for the same completed games shown in the archive."""
+def cache_archive_boxscores(all_events, box_cache: dict, day: date, days: int = 7,
+                            lookback=()) -> int:
+    """Reconcile the visible archive and model lookbacks before using player stats."""
     begin = (day - timedelta(days=days)).isoformat()
     end = day.isoformat()
-    candidates = [g for g in all_events if isinstance(g, dict) and g.get('status') == 'post'
-                  and begin <= str(g.get('date', '')) < end and g.get('id')]
+    wanted = {str(g['id']): g for g in all_events if isinstance(g, dict)
+              and g.get('status') == 'post'
+              and begin <= str(g.get('date', '')) <= end and g.get('id')}
+    wanted.update((str(g['id']), g) for g in lookback if g.get('status') == 'post')
     missing = []
-    for game in candidates:
-        cached = box_cache.get(str(game['id']), {})
-        saved = cached.get('player_stats', {}) if isinstance(cached, dict) else {}
-        team_ids = [str(game[side]['id']) for side in ('away', 'home')]
-        if not all(isinstance(saved.get(tid), list) and saved[tid] for tid in team_ids):
+    for gid, game in wanted.items():
+        if not verified_final_box(box_cache.get(gid), game):
+            box_cache.pop(gid, None)
             missing.append(game)
-    fetched = 0
+
     def retrieve(game):
+        gid = str(game['id'])
         try:
-            summary = get_json('summary', {'event': str(game['id'])}, tries=1)
-            return str(game['id']), game_box_record(summary, game)
-        except RuntimeError:
-            return str(game['id']), {}
-    # The cache makes this one-time backfill. Four workers keep the request rate modest.
+            return gid, game_box_record(get_json('summary', {'event': gid}, tries=1), game)
+        except (RuntimeError, TypeError, ValueError, AttributeError, OverflowError):
+            return gid, {}
+
+    fetched = 0
+    if not missing:
+        return fetched
     with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = [pool.submit(retrieve, game) for game in missing]
-        for future in as_completed(futures):
-            game_id, record = future.result()
+        for gid, record in pool.map(retrieve, missing):
             if record:
-                box_cache[game_id] = record
+                box_cache[gid] = record
                 fetched += 1
     return fetched
 
@@ -637,9 +659,9 @@ def archived_games(all_events: dict, history: dict, day: date, days: int = 7,
             game['prediction'] = locked_prediction(record)
             game['revised_prediction'] = latest_pre_match_revision(record)
         cached_box = (box_cache or {}).get(str(game.get('id')), {})
-        player_stats = cached_box.get('player_stats') if isinstance(cached_box, dict) else None
-        if isinstance(player_stats, dict) and player_stats:
-            game['player_stats'] = player_stats
+        game.pop('player_stats', None)
+        if verified_final_box(cached_box, game):
+            game['player_stats'] = cached_box['player_stats']
         # No inventar marcador final si no lo ha confirmado la fuente.
         if game.get('status') != 'post':
             game['home_score'] = None
@@ -745,22 +767,11 @@ def refresh(today: date | None = None):
         for item in recent[:5]:
             need_summaries[item['id']] = item
     box_cache = load_cache(BOX_CACHE, 'games')
-    summaries = {}
-    for gid, item in need_summaries.items():
-        cached = box_cache.get(gid)
-        if isinstance(cached, dict) and isinstance(cached.get('player_stats'), dict):
-            summaries[gid] = cached
-            continue
-        try:
-            raw = get_json('summary', {'event': gid}, tries=2)
-            summary = game_box_record(raw, item)
-            if not summary:
-                summary = {'player_stats': {item['home']['id']: [], item['away']['id']: []}}
-            summaries[gid] = summary
-            box_cache[gid] = summary
-        except RuntimeError:
-            # No inventar jugadores cuando ESPN falle.
-            pass
+    repaired = cache_archive_boxscores(all_events.values(), box_cache, day,
+                                       lookback=need_summaries.values())
+    if repaired:
+        print(f'Fetched {repaired} verified final NBA player box scores.')
+    summaries = {gid: box_cache[gid] for gid in need_summaries if gid in box_cache}
     teams = {}
     for tid, info in involved_teams.items():
         hist = team_histories[tid]
@@ -816,6 +827,11 @@ def refresh(today: date | None = None):
     for game in schedule:
         if game['date'] != day.isoformat():
             continue
+        if game['status'] == 'post':
+            final_box = box_cache.get(game['id'])
+            if verified_final_box(final_box, game):
+                game['player_stats'] = final_box['player_stats']
+            continue
         try:
             actual = get_json('summary', {'event': game['id']}, tries=1)
         except RuntimeError:
@@ -833,9 +849,6 @@ def refresh(today: date | None = None):
                 })
         if lineups['home'] or lineups['away']:
             game['lineups'] = lineups
-            box_cache[game['id']] = {'player_stats': {
-                game['home']['id']: stat_line(actual, game['home']['id']),
-                game['away']['id']: stat_line(actual, game['away']['id'])}}
     # Las noticias siguen como contexto cualitativo; no alteran las probabilidades.
     news_items = daily_context.get('news', []) if isinstance(daily_context, dict) else []
     news_updated_at = daily_context.get('news_updated_at') if isinstance(daily_context, dict) else None
@@ -883,9 +896,6 @@ def refresh(today: date | None = None):
         ACTIVE_MODEL, {'n': 0, 'model_brier': None, 'elo_brier': None})
     # Siete fechas previas y agenda actual; registros viejos sin pronóstico
     # muestran solo el resultado real, nunca un porcentaje retrocalculado.
-    archived_boxscores = cache_archive_boxscores(all_events.values(), box_cache, day, days=7)
-    if archived_boxscores:
-        print(f'Fetched {archived_boxscores} archived ESPN player box scores.')
     archived = archived_games(all_events, history, day, days=7, box_cache=box_cache)
     snapshot = {
         'as_of': now.isoformat(), 'date': day.isoformat(), 'timezone': 'America/Santo_Domingo',
