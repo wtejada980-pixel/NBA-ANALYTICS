@@ -342,82 +342,6 @@
       "away_score": 112,
       "source": "https://www.espn.com/nba/game/_/gameId/401909304"
     },
-    "401909903": {
-      "id": "401909903",
-      "date": "2026-11-01",
-      "datetime": "2026-11-01T20:30Z",
-      "home": {
-        "id": "19",
-        "abbr": "ORL",
-        "name": "Orlando Magic"
-      },
-      "away": {
-        "id": "2",
-        "abbr": "BOS",
-        "name": "Boston Celtics"
-      },
-      "status": "post",
-      "home_score": 97,
-      "away_score": 108,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909903"
-    },
-    "401909904": {
-      "id": "401909904",
-      "date": "2026-11-01",
-      "datetime": "2026-11-01T22:00Z",
-      "home": {
-        "id": "11",
-        "abbr": "IND",
-        "name": "Indiana Pacers"
-      },
-      "away": {
-        "id": "17",
-        "abbr": "BKN",
-        "name": "Brooklyn Nets"
-      },
-      "status": "post",
-      "home_score": 90,
-      "away_score": 98,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909904"
-    },
-    "401909905": {
-      "id": "401909905",
-      "date": "2026-11-01",
-      "datetime": "2026-11-02T01:30Z",
-      "home": {
-        "id": "9",
-        "abbr": "GS",
-        "name": "Golden State Warriors"
-      },
-      "away": {
-        "id": "12",
-        "abbr": "LAC",
-        "name": "LA Clippers"
-      },
-      "status": "post",
-      "home_score": 124,
-      "away_score": 112,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909905"
-    },
-    "401909906": {
-      "id": "401909906",
-      "date": "2026-11-01",
-      "datetime": "2026-11-02T02:00Z",
-      "home": {
-        "id": "13",
-        "abbr": "LAL",
-        "name": "Los Angeles Lakers"
-      },
-      "away": {
-        "id": "28",
-        "abbr": "TOR",
-        "name": "Toronto Raptors"
-      },
-      "status": "post",
-      "home_score": 131,
-      "away_score": 125,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909906"
-    },
     "401909907": {
       "id": "401909907",
       "date": "2026-11-02",
@@ -5715,333 +5639,7 @@
       "status": "post",
       "home_score": 111,
       "away_score": 120,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910116",
-      "head_to_head": [
-        {
-          "date": "2026-11-02",
-          "home": "DEN",
-          "away": "POR",
-          "home_score": 110,
-          "away_score": 118
-        }
-      ],
-      "prediction": {
-        "home_pct": 54.5,
-        "away_pct": 45.5,
-        "reason": "Híbrido V2/V3: Ventaja V3 por defensa reciente y margen reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 58.7,
-      "revised_prediction": {
-        "home_pct": 55.0,
-        "away_pct": 45.0,
-        "predicted_at": "2026-12-15T10:47:20.879420+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por defensa reciente y margen reciente. Señales V2: Ventaja por ventaja de localía y mejor rendimiento ante sus rivales.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 52.7
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Portland Trail Blazers",
-        "opponent": "Denver Nuggets",
-        "favorite_pct_original": 55.0,
-        "classification": "Partido muy cerrado",
-        "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": -4.5,
-          "for": 106.8,
-          "against": 112.7,
-          "rest": 4
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": -4.0,
-          "for": 116.4,
-          "against": 120.4,
-          "rest": 4
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "player_stats": {
-        "7": [
-          {
-            "id": "3064290",
-            "name": "Aaron Gordon",
-            "pts": 8.0,
-            "reb": 8.0,
-            "ast": 2.0,
-            "min": "27",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": true
-          },
-          {
-            "id": "3138196",
-            "name": "Cameron Johnson",
-            "pts": 9.0,
-            "reb": 3.0,
-            "ast": 2.0,
-            "min": "26",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": true
-          },
-          {
-            "id": "3112335",
-            "name": "Nikola Jokic",
-            "pts": 30.0,
-            "reb": 5.0,
-            "ast": 6.0,
-            "min": "34",
-            "stl": 1.0,
-            "blk": 0.0,
-            "tov": 2.0,
-            "starter": true
-          },
-          {
-            "id": "3936299",
-            "name": "Jamal Murray",
-            "pts": 20.0,
-            "reb": 2.0,
-            "ast": 2.0,
-            "min": "33",
-            "stl": 1.0,
-            "blk": 1.0,
-            "tov": 3.0,
-            "starter": true
-          },
-          {
-            "id": "4431767",
-            "name": "Christian Braun",
-            "pts": 9.0,
-            "reb": 7.0,
-            "ast": 1.0,
-            "min": "32",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 3.0,
-            "starter": true
-          },
-          {
-            "id": "4277848",
-            "name": "Marvin Bagley III",
-            "pts": 10.0,
-            "reb": 1.0,
-            "ast": 2.0,
-            "min": "14",
-            "stl": 1.0,
-            "blk": 1.0,
-            "tov": 0.0,
-            "starter": false
-          },
-          {
-            "id": "4698719",
-            "name": "Trevon Brazile",
-            "pts": 2.0,
-            "reb": 5.0,
-            "ast": 0.0,
-            "min": "21",
-            "stl": 1.0,
-            "blk": 0.0,
-            "tov": 1.0,
-            "starter": false
-          },
-          {
-            "id": "3978",
-            "name": "DeMar DeRozan",
-            "pts": 17.0,
-            "reb": 4.0,
-            "ast": 1.0,
-            "min": "22",
-            "stl": 1.0,
-            "blk": 0.0,
-            "tov": 3.0,
-            "starter": false
-          },
-          {
-            "id": "4432181",
-            "name": "Julian Strawther",
-            "pts": 10.0,
-            "reb": 1.0,
-            "ast": 4.0,
-            "min": "16",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 3.0,
-            "starter": false
-          },
-          {
-            "id": "4433629",
-            "name": "Ryan Nembhard",
-            "pts": 5.0,
-            "reb": 2.0,
-            "ast": 3.0,
-            "min": "15",
-            "stl": 1.0,
-            "blk": 0.0,
-            "tov": 1.0,
-            "starter": false
-          }
-        ],
-        "22": [
-          {
-            "id": "4431736",
-            "name": "Toumani Camara",
-            "pts": 13.0,
-            "reb": 4.0,
-            "ast": 2.0,
-            "min": "35",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 2.0,
-            "starter": true
-          },
-          {
-            "id": "4683021",
-            "name": "Deni Avdija",
-            "pts": 25.0,
-            "reb": 3.0,
-            "ast": 6.0,
-            "min": "37",
-            "stl": 1.0,
-            "blk": 2.0,
-            "tov": 5.0,
-            "starter": true
-          },
-          {
-            "id": "5105565",
-            "name": "Donovan Clingan",
-            "pts": 13.0,
-            "reb": 8.0,
-            "ast": 3.0,
-            "min": "27",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": true
-          },
-          {
-            "id": "4279888",
-            "name": "Ja Morant",
-            "pts": 21.0,
-            "reb": 7.0,
-            "ast": 4.0,
-            "min": "34",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 4.0,
-            "starter": true
-          },
-          {
-            "id": "4703889",
-            "name": "Jayson Kent",
-            "pts": 10.0,
-            "reb": 5.0,
-            "ast": 1.0,
-            "min": "26",
-            "stl": 1.0,
-            "blk": 0.0,
-            "tov": 1.0,
-            "starter": true
-          },
-          {
-            "id": "4593043",
-            "name": "John Tonje",
-            "pts": 3.0,
-            "reb": 1.0,
-            "ast": 0.0,
-            "min": "1",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": false
-          },
-          {
-            "id": "4066211",
-            "name": "Robert Williams III",
-            "pts": 0.0,
-            "reb": 7.0,
-            "ast": 0.0,
-            "min": "15",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 2.0,
-            "starter": false
-          },
-          {
-            "id": "4066399",
-            "name": "Micah Potter",
-            "pts": 0.0,
-            "reb": 0.0,
-            "ast": 0.0,
-            "min": "1",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": false
-          },
-          {
-            "id": "4592435",
-            "name": "Branden Carlson",
-            "pts": 3.0,
-            "reb": 1.0,
-            "ast": 1.0,
-            "min": "8",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": false
-          },
-          {
-            "id": "4683678",
-            "name": "Scoot Henderson",
-            "pts": 11.0,
-            "reb": 4.0,
-            "ast": 2.0,
-            "min": "29",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 3.0,
-            "starter": false
-          },
-          {
-            "id": "4706557",
-            "name": "Chris Youngblood",
-            "pts": 3.0,
-            "reb": 0.0,
-            "ast": 1.0,
-            "min": "1",
-            "stl": 0.0,
-            "blk": 0.0,
-            "tov": 0.0,
-            "starter": false
-          },
-          {
-            "id": "5081727",
-            "name": "Sidy Cissoko",
-            "pts": 9.0,
-            "reb": 5.0,
-            "ast": 0.0,
-            "min": "24",
-            "stl": 2.0,
-            "blk": 0.0,
-            "tov": 1.0,
-            "starter": false
-          }
-        ]
-      }
+      "source": "https://www.espn.com/nba/game/_/gameId/401910116"
     },
     "401910117": {
       "id": "401910117",
@@ -6059,268 +5657,10 @@
         "abbr": "WSH",
         "name": "Washington Wizards"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910117",
-      "head_to_head": [
-        {
-          "date": "2026-12-14",
-          "home": "BOS",
-          "away": "WSH",
-          "home_score": 134,
-          "away_score": 103
-        },
-        {
-          "date": "2026-11-24",
-          "home": "WSH",
-          "away": "BOS",
-          "home_score": 116,
-          "away_score": 131
-        }
-      ],
-      "prediction": {
-        "home_pct": 81.4,
-        "away_pct": 18.6,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 77.1,
-      "revised_prediction": {
-        "home_pct": 85.7,
-        "away_pct": 14.3,
-        "predicted_at": "2026-12-16T02:12:34.633021+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 92.1
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Boston Celtics",
-        "opponent": "Washington Wizards",
-        "favorite_pct_original": 85.7,
-        "classification": "Favorito estadístico",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 7,
-          "margin": 11.8,
-          "for": 115.7,
-          "against": 102.8,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 4,
-          "margin": -8.4,
-          "for": 105.0,
-          "against": 114.5,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4065648",
-            "name": "Jayson Tatum",
-            "starter": true,
-            "game_pts": 18.0,
-            "game_reb": 3.0,
-            "game_ast": 3.0,
-            "game_min": "23"
-          },
-          {
-            "id": "4065804",
-            "name": "Sam Hauser",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "18"
-          },
-          {
-            "id": "4397424",
-            "name": "Neemias Queta",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 5.0,
-            "game_ast": 5.0,
-            "game_min": "18"
-          },
-          {
-            "id": "4433188",
-            "name": "Devin Carter",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "3"
-          },
-          {
-            "id": "4683689",
-            "name": "Jordan Walsh",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "16"
-          },
-          {
-            "id": "4351852",
-            "name": "Mitchell Robinson",
-            "starter": false,
-            "game_pts": 7.0,
-            "game_reb": 2.0,
-            "game_ast": 2.0,
-            "game_min": "9"
-          },
-          {
-            "id": "3195",
-            "name": "Mike Conley",
-            "starter": false,
-            "game_pts": 8.0,
-            "game_reb": 3.0,
-            "game_ast": 5.0,
-            "game_min": "15"
-          },
-          {
-            "id": "4397251",
-            "name": "Ron Harper Jr.",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4593841",
-            "name": "Baylor Scheierman",
-            "starter": false,
-            "game_pts": 8.0,
-            "game_reb": 5.0,
-            "game_ast": 0.0,
-            "game_min": "14"
-          },
-          {
-            "id": "5175647",
-            "name": "Hugo Gonzalez",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          }
-        ],
-        "away": [
-          {
-            "id": "6583",
-            "name": "Anthony Davis",
-            "starter": true,
-            "game_pts": 16.0,
-            "game_reb": 6.0,
-            "game_ast": 2.0,
-            "game_min": "22"
-          },
-          {
-            "id": "5142718",
-            "name": "AJ Dybantsa",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 3.0,
-            "game_ast": 1.0,
-            "game_min": "21"
-          },
-          {
-            "id": "5174563",
-            "name": "Kyshawn George",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "18"
-          },
-          {
-            "id": "5160992",
-            "name": "Alex Sarr",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 4.0,
-            "game_ast": 1.0,
-            "game_min": "13"
-          },
-          {
-            "id": "4277905",
-            "name": "Trae Young",
-            "starter": true,
-            "game_pts": 14.0,
-            "game_reb": 1.0,
-            "game_ast": 5.0,
-            "game_min": "19"
-          },
-          {
-            "id": "6609",
-            "name": "Khris Middleton",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "5106708",
-            "name": "John Ukomadu",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "-"
-          },
-          {
-            "id": "4845374",
-            "name": "Bub Carrington",
-            "starter": false,
-            "game_pts": 9.0,
-            "game_reb": 4.0,
-            "game_ast": 1.0,
-            "game_min": "9"
-          },
-          {
-            "id": "5104155",
-            "name": "Bilal Coulibaly",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "5144126",
-            "name": "Will Riley",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "5238230",
-            "name": "Tre Johnson",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 119,
+      "away_score": 114,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910117"
     },
     "401910118": {
       "id": "401910118",
@@ -6338,261 +5678,10 @@
         "abbr": "LAC",
         "name": "LA Clippers"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910118",
-      "head_to_head": [
-        {
-          "date": "2026-11-15",
-          "home": "LAC",
-          "away": "CHA",
-          "home_score": 113,
-          "away_score": 105
-        }
-      ],
-      "prediction": {
-        "home_pct": 53.7,
-        "away_pct": 46.3,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y defensa reciente. Señales V2: Ventaja por ventaja de localía.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 56.6,
-      "revised_prediction": {
-        "home_pct": 58.4,
-        "away_pct": 41.6,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 60.4
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Charlotte Hornets",
-        "opponent": "LA Clippers",
-        "favorite_pct_original": 58.4,
-        "classification": "Ventaja moderada",
-        "observations": [
-          "El favorito llega con menos días de descanso registrado."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 3,
-          "margin": 0.3,
-          "for": 106.0,
-          "against": 105.7,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 1,
-          "margin": -4.4,
-          "for": 107.6,
-          "against": 111.9,
-          "rest": 3
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4433249",
-            "name": "Moussa Diabate",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 10.0,
-            "game_ast": 0.0,
-            "game_min": "22"
-          },
-          {
-            "id": "4433287",
-            "name": "Brandon Miller",
-            "starter": true,
-            "game_pts": 23.0,
-            "game_reb": 12.0,
-            "game_ast": 5.0,
-            "game_min": "29"
-          },
-          {
-            "id": "4396971",
-            "name": "Naz Reid",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 5.0,
-            "game_ast": 1.0,
-            "game_min": "28"
-          },
-          {
-            "id": "3135045",
-            "name": "Grayson Allen",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 3.0,
-            "game_ast": 4.0,
-            "game_min": "22"
-          },
-          {
-            "id": "4395651",
-            "name": "Coby White",
-            "starter": true,
-            "game_pts": 19.0,
-            "game_reb": 5.0,
-            "game_ast": 1.0,
-            "game_min": "23"
-          },
-          {
-            "id": "4066218",
-            "name": "Grant Williams",
-            "starter": false,
-            "game_pts": 6.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "18"
-          },
-          {
-            "id": "5211176",
-            "name": "Tidjane Salaun",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4576060",
-            "name": "Ryan Kalkbrenner",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 7.0,
-            "game_ast": 0.0,
-            "game_min": "13"
-          },
-          {
-            "id": "3032979",
-            "name": "Dennis Schroder",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 2.0,
-            "game_min": "13"
-          },
-          {
-            "id": "5060701",
-            "name": "Christian Anderson",
-            "starter": false,
-            "game_pts": 12.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "14"
-          }
-        ],
-        "away": [
-          {
-            "id": "3913176",
-            "name": "Brandon Ingram",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 4.0,
-            "game_ast": 1.0,
-            "game_min": "26"
-          },
-          {
-            "id": "3936099",
-            "name": "Derrick Jones Jr.",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "20"
-          },
-          {
-            "id": "4066648",
-            "name": "Rui Hachimura",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 6.0,
-            "game_ast": 0.0,
-            "game_min": "19"
-          },
-          {
-            "id": "3448",
-            "name": "Brook Lopez",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "22"
-          },
-          {
-            "id": "4396907",
-            "name": "Darius Garland",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 1.0,
-            "game_ast": 6.0,
-            "game_min": "23"
-          },
-          {
-            "id": "4432170",
-            "name": "Isaiah Jackson",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 5.0,
-            "game_ast": 1.0,
-            "game_min": "9"
-          },
-          {
-            "id": "5075626",
-            "name": "Baba Miller",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "2991139",
-            "name": "Kris Dunn",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 2.0,
-            "game_ast": 3.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4065778",
-            "name": "Max Strus",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "18"
-          },
-          {
-            "id": "4702352",
-            "name": "Kobe Sanders",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "13"
-          },
-          {
-            "id": "5254165",
-            "name": "Keaton Wagler",
-            "starter": false,
-            "game_pts": 11.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "16"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 109,
+      "away_score": 86,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910118"
     },
     "401910119": {
       "id": "401910119",
@@ -6610,235 +5699,10 @@
         "abbr": "PHX",
         "name": "Phoenix Suns"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910119",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 68.5,
-        "away_pct": 31.5,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 68.8,
-      "revised_prediction": {
-        "home_pct": 64.0,
-        "away_pct": 36.0,
-        "predicted_at": "2026-12-16T02:12:34.633021+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por ventaja de localía y mejor rendimiento ante sus rivales.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 70.1
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Detroit Pistons",
-        "opponent": "Phoenix Suns",
-        "favorite_pct_original": 64.0,
-        "classification": "Ventaja moderada",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": 0.9,
-          "for": 105.9,
-          "against": 105.0,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 3,
-          "margin": -3.2,
-          "for": 111.9,
-          "against": 115.2,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "3157465",
-            "name": "Duncan Robinson",
-            "starter": true,
-            "game_pts": 15.0,
-            "game_reb": 3.0,
-            "game_ast": 4.0,
-            "game_min": "25"
-          },
-          {
-            "id": "3908845",
-            "name": "John Collins",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 3.0,
-            "game_ast": 1.0,
-            "game_min": "21"
-          },
-          {
-            "id": "4433621",
-            "name": "Jalen Duren",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 6.0,
-            "game_ast": 3.0,
-            "game_min": "17"
-          },
-          {
-            "id": "4684742",
-            "name": "Ausar Thompson",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 9.0,
-            "game_ast": 5.0,
-            "game_min": "20"
-          },
-          {
-            "id": "5107199",
-            "name": "Daniss Jenkins",
-            "starter": true,
-            "game_pts": 14.0,
-            "game_reb": 5.0,
-            "game_ast": 3.0,
-            "game_min": "23"
-          },
-          {
-            "id": "4397882",
-            "name": "Tolu Smith",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4683771",
-            "name": "Ronald Holland II",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4066372",
-            "name": "Kevin Huerter",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4700852",
-            "name": "Chaz Lanier",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "14"
-          },
-          {
-            "id": "5258459",
-            "name": "Ebuka Okorie",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 2.0,
-            "game_min": "12"
-          }
-        ],
-        "away": [
-          {
-            "id": "3155526",
-            "name": "Dillon Brooks",
-            "starter": true,
-            "game_pts": 16.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "23"
-          },
-          {
-            "id": "4066383",
-            "name": "Miles Bridges",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 4.0,
-            "game_ast": 2.0,
-            "game_min": "19"
-          },
-          {
-            "id": "5203685",
-            "name": "Khaman Maluach",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 7.0,
-            "game_ast": 1.0,
-            "game_min": "18"
-          },
-          {
-            "id": "3136193",
-            "name": "Devin Booker",
-            "starter": true,
-            "game_pts": 38.0,
-            "game_reb": 3.0,
-            "game_ast": 3.0,
-            "game_min": "27"
-          },
-          {
-            "id": "3907497",
-            "name": "Dejounte Murray",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 4.0,
-            "game_ast": 1.0,
-            "game_min": "21"
-          },
-          {
-            "id": "4601023",
-            "name": "Oso Ighodaro",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 2.0,
-            "game_ast": 3.0,
-            "game_min": "15"
-          },
-          {
-            "id": "4888725",
-            "name": "Ryan Dunn",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 4.0,
-            "game_ast": 2.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4278402",
-            "name": "Jordan Goodwin",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 5.0,
-            "game_ast": 6.0,
-            "game_min": "18"
-          },
-          {
-            "id": "4280245",
-            "name": "Jamaree Bouyea",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 3.0,
-            "game_ast": 2.0,
-            "game_min": "12"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 108,
+      "away_score": 120,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910119"
     },
     "401910120": {
       "id": "401910120",
@@ -6856,262 +5720,10 @@
         "abbr": "GS",
         "name": "Golden State Warriors"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910120",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 51.3,
-        "away_pct": 48.7,
-        "reason": "Híbrido V2/V3: Ventaja V3 por anotación reciente y margen reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 52.0,
-      "revised_prediction": {
-        "home_pct": 56.6,
-        "away_pct": 43.4,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y margen reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 46.5
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Indiana Pacers",
-        "opponent": "Golden State Warriors",
-        "favorite_pct_original": 56.6,
-        "classification": "Partido muy cerrado",
-        "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": 6.9,
-          "for": 118.0,
-          "against": 110.7,
-          "rest": 3
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 6,
-          "margin": 3.1,
-          "for": 118.8,
-          "against": 115.7,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "3149673",
-            "name": "Pascal Siakam",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 2.0,
-            "game_ast": 2.0,
-            "game_min": "22"
-          },
-          {
-            "id": "4017837",
-            "name": "Ivica Zubac",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 8.0,
-            "game_ast": 1.0,
-            "game_min": "22"
-          },
-          {
-            "id": "4395712",
-            "name": "Andrew Nembhard",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 5.0,
-            "game_min": "23"
-          },
-          {
-            "id": "4396909",
-            "name": "Aaron Nesmith",
-            "starter": true,
-            "game_pts": 13.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "20"
-          },
-          {
-            "id": "4396993",
-            "name": "Tyrese Haliburton",
-            "starter": true,
-            "game_pts": 13.0,
-            "game_reb": 1.0,
-            "game_ast": 6.0,
-            "game_min": "19"
-          },
-          {
-            "id": "2580365",
-            "name": "Larry Nance Jr.",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4278355",
-            "name": "Obi Toppin",
-            "starter": false,
-            "game_pts": 8.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4398207",
-            "name": "Jalen Slawson",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 5.0,
-            "game_ast": 2.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4065731",
-            "name": "Jay Huff",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 4.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "2530530",
-            "name": "T.J. McConnell",
-            "starter": false,
-            "game_pts": 6.0,
-            "game_reb": 3.0,
-            "game_ast": 7.0,
-            "game_min": "14"
-          },
-          {
-            "id": "3133603",
-            "name": "Kelly Oubre Jr.",
-            "starter": false,
-            "game_pts": 30.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "20"
-          }
-        ],
-        "away": [
-          {
-            "id": "6589",
-            "name": "Draymond Green",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 4.0,
-            "game_min": "21"
-          },
-          {
-            "id": "4997536",
-            "name": "Gui Santos",
-            "starter": true,
-            "game_pts": 16.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "19"
-          },
-          {
-            "id": "5175737",
-            "name": "Yaxel Lendeborg",
-            "starter": true,
-            "game_pts": 13.0,
-            "game_reb": 5.0,
-            "game_ast": 3.0,
-            "game_min": "25"
-          },
-          {
-            "id": "4397886",
-            "name": "Charles Bassey",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 6.0,
-            "game_ast": 2.0,
-            "game_min": "16"
-          },
-          {
-            "id": "4709138",
-            "name": "Brandin Podziemski",
-            "starter": true,
-            "game_pts": 14.0,
-            "game_reb": 4.0,
-            "game_ast": 3.0,
-            "game_min": "26"
-          },
-          {
-            "id": "2990969",
-            "name": "Georges Niang",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "14"
-          },
-          {
-            "id": "3213",
-            "name": "Al Horford",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "14"
-          },
-          {
-            "id": "3134903",
-            "name": "Gary Payton II",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4397040",
-            "name": "Brandon Williams",
-            "starter": false,
-            "game_pts": 9.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4433149",
-            "name": "LJ Cryer",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "7"
-          },
-          {
-            "id": "4897262",
-            "name": "Will Richard",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "13"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 129,
+      "away_score": 106,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910120"
     },
     "401910121": {
       "id": "401910121",
@@ -7129,234 +5741,10 @@
         "abbr": "CLE",
         "name": "Cleveland Cavaliers"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910121",
-      "head_to_head": [
-        {
-          "date": "2026-12-06",
-          "home": "CLE",
-          "away": "ORL",
-          "home_score": 105,
-          "away_score": 118
-        }
-      ],
-      "prediction": {
-        "home_pct": 70.3,
-        "away_pct": 29.7,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y Elo previo. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 71.9,
-      "revised_prediction": {
-        "home_pct": 71.7,
-        "away_pct": 28.3,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y Elo previo. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 65.1
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Orlando Magic",
-        "opponent": "Cleveland Cavaliers",
-        "favorite_pct_original": 71.7,
-        "classification": "Favorito estadístico",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 7,
-          "margin": 10.1,
-          "for": 113.0,
-          "against": 101.7,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 2,
-          "margin": -9.6,
-          "for": 107.1,
-          "against": 120.3,
-          "rest": 1
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4702382",
-            "name": "Tristan da Silva",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "18"
-          },
-          {
-            "id": "4277847",
-            "name": "Wendell Carter Jr.",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 7.0,
-            "game_ast": 0.0,
-            "game_min": "20"
-          },
-          {
-            "id": "4348700",
-            "name": "Goga Bitadze",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 7.0,
-            "game_ast": 0.0,
-            "game_min": "26"
-          },
-          {
-            "id": "4066320",
-            "name": "Desmond Bane",
-            "starter": true,
-            "game_pts": 19.0,
-            "game_reb": 3.0,
-            "game_ast": 3.0,
-            "game_min": "25"
-          },
-          {
-            "id": "4432165",
-            "name": "Jalen Suggs",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 3.0,
-            "game_ast": 7.0,
-            "game_min": "22"
-          },
-          {
-            "id": "6478",
-            "name": "Nikola Vucevic",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "3"
-          },
-          {
-            "id": "3133635",
-            "name": "Jevon Carter",
-            "starter": false,
-            "game_pts": 1.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4397140",
-            "name": "Kevin Porter Jr.",
-            "starter": false,
-            "game_pts": 10.0,
-            "game_reb": 3.0,
-            "game_ast": 4.0,
-            "game_min": "16"
-          },
-          {
-            "id": "4712849",
-            "name": "Anthony Black",
-            "starter": false,
-            "game_pts": 7.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "25"
-          }
-        ],
-        "away": [
-          {
-            "id": "4066328",
-            "name": "Jarrett Allen",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 6.0,
-            "game_ast": 2.0,
-            "game_min": "24"
-          },
-          {
-            "id": "4432158",
-            "name": "Evan Mobley",
-            "starter": true,
-            "game_pts": 16.0,
-            "game_reb": 6.0,
-            "game_ast": 2.0,
-            "game_min": "25"
-          },
-          {
-            "id": "3992",
-            "name": "James Harden",
-            "starter": true,
-            "game_pts": 24.0,
-            "game_reb": 2.0,
-            "game_ast": 7.0,
-            "game_min": "26"
-          },
-          {
-            "id": "3908809",
-            "name": "Donovan Mitchell",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 2.0,
-            "game_ast": 5.0,
-            "game_min": "24"
-          },
-          {
-            "id": "4066757",
-            "name": "Sam Merrill",
-            "starter": true,
-            "game_pts": 9.0,
-            "game_reb": 3.0,
-            "game_ast": 2.0,
-            "game_min": "24"
-          },
-          {
-            "id": "3934723",
-            "name": "Thomas Bryant",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4576087",
-            "name": "Peyton Watson",
-            "starter": false,
-            "game_pts": 7.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4701233",
-            "name": "Craig Porter Jr.",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "7"
-          },
-          {
-            "id": "5041951",
-            "name": "Meleek Thomas",
-            "starter": false,
-            "game_pts": 8.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "12"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 112,
+      "away_score": 130,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910121"
     },
     "401910122": {
       "id": "401910122",
@@ -7374,252 +5762,10 @@
         "abbr": "DAL",
         "name": "Dallas Mavericks"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910122",
-      "head_to_head": [
-        {
-          "date": "2026-11-08",
-          "home": "DAL",
-          "away": "BKN",
-          "home_score": 130,
-          "away_score": 93
-        }
-      ],
-      "prediction": {
-        "home_pct": 43.2,
-        "away_pct": 56.8,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mayor descanso.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 50.2,
-      "revised_prediction": {
-        "home_pct": 46.7,
-        "away_pct": 53.3,
-        "predicted_at": "2026-12-16T02:12:34.633021+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 48.2
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Dallas Mavericks",
-        "opponent": "Brooklyn Nets",
-        "favorite_pct_original": 53.3,
-        "classification": "Partido muy cerrado",
-        "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 6,
-          "margin": 1.4,
-          "for": 111.5,
-          "against": 109.9,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 7,
-          "margin": 4.8,
-          "for": 115.2,
-          "against": 108.9,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "3064514",
-            "name": "Julius Randle",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "17"
-          },
-          {
-            "id": "4397688",
-            "name": "Trey Murphy III",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 3.0,
-            "game_ast": 2.0,
-            "game_min": "15"
-          },
-          {
-            "id": "5107173",
-            "name": "Danny Wolf",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 3.0,
-            "game_ast": 1.0,
-            "game_min": "15"
-          },
-          {
-            "id": "4432194",
-            "name": "Day'Ron Sharpe",
-            "starter": true,
-            "game_pts": 9.0,
-            "game_reb": 8.0,
-            "game_ast": 3.0,
-            "game_min": "17"
-          },
-          {
-            "id": "5101761",
-            "name": "Mikel Brown Jr.",
-            "starter": true,
-            "game_pts": 15.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "17"
-          },
-          {
-            "id": "4702670",
-            "name": "Grant Nelson",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 4.0,
-            "game_ast": 3.0,
-            "game_min": "7"
-          },
-          {
-            "id": "4712896",
-            "name": "Noah Clowney",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "4277956",
-            "name": "Jordan Poole",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4702177",
-            "name": "Keon Ellis",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "5175643",
-            "name": "Egor Demin",
-            "starter": false,
-            "game_pts": 11.0,
-            "game_reb": 0.0,
-            "game_ast": 2.0,
-            "game_min": "12"
-          }
-        ],
-        "away": [
-          {
-            "id": "3138160",
-            "name": "Caleb Martin",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "16"
-          },
-          {
-            "id": "4278049",
-            "name": "Daniel Gafford",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 4.0,
-            "game_ast": 3.0,
-            "game_min": "18"
-          },
-          {
-            "id": "4873153",
-            "name": "Morez Johnson Jr.",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 5.0,
-            "game_ast": 0.0,
-            "game_min": "14"
-          },
-          {
-            "id": "5041939",
-            "name": "Cooper Flagg",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 6.0,
-            "game_ast": 10.0,
-            "game_min": "20"
-          },
-          {
-            "id": "6442",
-            "name": "Kyrie Irving",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 2.0,
-            "game_ast": 3.0,
-            "game_min": "17"
-          },
-          {
-            "id": "4278594",
-            "name": "Naji Marshall",
-            "starter": false,
-            "game_pts": 10.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4593125",
-            "name": "Santi Aldama",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "7"
-          },
-          {
-            "id": "5211175",
-            "name": "Zaccharie Risacher",
-            "starter": false,
-            "game_pts": 7.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4432582",
-            "name": "Max Christie",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "4896372",
-            "name": "Walter Clayton Jr.",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "2"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 118,
+      "away_score": 124,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910122"
     },
     "401910123": {
       "id": "401910123",
@@ -7637,252 +5783,10 @@
         "abbr": "SA",
         "name": "San Antonio Spurs"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910123",
-      "head_to_head": [
-        {
-          "date": "2026-12-02",
-          "home": "SA",
-          "away": "TOR",
-          "home_score": 120,
-          "away_score": 109
-        }
-      ],
-      "prediction": {
-        "home_pct": 26.3,
-        "away_pct": 73.7,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mayor descanso.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 33.1,
-      "revised_prediction": {
-        "home_pct": 30.4,
-        "away_pct": 69.6,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 25.2
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "San Antonio Spurs",
-        "opponent": "Toronto Raptors",
-        "favorite_pct_original": 69.6,
-        "classification": "Favorito estadístico",
-        "observations": [
-          "El favorito llega con menos días de descanso registrado."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": -0.1,
-          "for": 113.3,
-          "against": 113.5,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 8,
-          "margin": 7.4,
-          "for": 117.0,
-          "against": 109.6,
-          "rest": 1
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4395625",
-            "name": "RJ Barrett",
-            "starter": true,
-            "game_pts": 9.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "16"
-          },
-          {
-            "id": "4433134",
-            "name": "Scottie Barnes",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 3.0,
-            "game_ast": 3.0,
-            "game_min": "19"
-          },
-          {
-            "id": "5149115",
-            "name": "Allen Graves",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 5.0,
-            "game_ast": 0.0,
-            "game_min": "15"
-          },
-          {
-            "id": "3134908",
-            "name": "Jakob Poeltl",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "15"
-          },
-          {
-            "id": "4395724",
-            "name": "Immanuel Quickley",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 4.0,
-            "game_ast": 4.0,
-            "game_min": "16"
-          },
-          {
-            "id": "4432586",
-            "name": "Nate Bittle",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "2"
-          },
-          {
-            "id": "4397784",
-            "name": "Malachi Smith",
-            "starter": false,
-            "game_pts": 1.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "4432241",
-            "name": "Jamal Shead",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 2.0,
-            "game_ast": 5.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4684272",
-            "name": "Ja'Kobe Walter",
-            "starter": false,
-            "game_pts": 12.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4702656",
-            "name": "Alijah Martin",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          }
-        ],
-        "away": [
-          {
-            "id": "4592479",
-            "name": "Julian Champagnie",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 4.0,
-            "game_ast": 2.0,
-            "game_min": "17"
-          },
-          {
-            "id": "5104157",
-            "name": "Victor Wembanyama",
-            "starter": true,
-            "game_pts": 15.0,
-            "game_reb": 11.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4395630",
-            "name": "Devin Vassell",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "13"
-          },
-          {
-            "id": "4845367",
-            "name": "Stephon Castle",
-            "starter": true,
-            "game_pts": 17.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "16"
-          },
-          {
-            "id": "5037871",
-            "name": "Dylan Harper",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 3.0,
-            "game_ast": 4.0,
-            "game_min": "17"
-          },
-          {
-            "id": "6578",
-            "name": "Harrison Barnes",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "5061568",
-            "name": "Carter Bryant",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "13"
-          },
-          {
-            "id": "5105809",
-            "name": "Tarris Reed Jr.",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 5.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "3134916",
-            "name": "Jordan McLaughlin",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 4.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "5107968",
-            "name": "Ja'Kobi Gillespie",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "2"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 93,
+      "away_score": 106,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910123"
     },
     "401910124": {
       "id": "401910124",
@@ -7900,244 +5804,10 @@
         "abbr": "UTAH",
         "name": "Utah Jazz"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910124",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 61.3,
-        "away_pct": 38.7,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 65.1,
-      "revised_prediction": {
-        "home_pct": 61.9,
-        "away_pct": 38.1,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 71.3
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Chicago Bulls",
-        "opponent": "Utah Jazz",
-        "favorite_pct_original": 61.9,
-        "classification": "Ventaja moderada",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 6,
-          "margin": -2.2,
-          "for": 110.9,
-          "against": 113.4,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 4,
-          "margin": -1.1,
-          "for": 117.5,
-          "against": 118.4,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4397189",
-            "name": "Jalen Smith",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 3.0,
-            "game_ast": 1.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4432822",
-            "name": "Isaac Okoro",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4711294",
-            "name": "Matas Buzelis",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 0.0,
-            "game_ast": 2.0,
-            "game_min": "12"
-          },
-          {
-            "id": "2595516",
-            "name": "Norman Powell",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4871145",
-            "name": "Josh Giddey",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 6.0,
-            "game_ast": 3.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4431687",
-            "name": "Patrick Williams",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "5242496",
-            "name": "Noa Essengue",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4278067",
-            "name": "Nic Claxton",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "2990984",
-            "name": "Buddy Hield",
-            "starter": false,
-            "game_pts": 8.0,
-            "game_reb": 4.0,
-            "game_ast": 3.0,
-            "game_min": "7"
-          },
-          {
-            "id": "4395626",
-            "name": "Tre Jones",
-            "starter": false,
-            "game_pts": 7.0,
-            "game_reb": 0.0,
-            "game_ast": 3.0,
-            "game_min": "6"
-          }
-        ],
-        "away": [
-          {
-            "id": "4066336",
-            "name": "Lauri Markkanen",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "13"
-          },
-          {
-            "id": "3102530",
-            "name": "Jusuf Nurkic",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "6"
-          },
-          {
-            "id": "3133602",
-            "name": "Svi Mykhailiuk",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4433627",
-            "name": "Keyonte George",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4873138",
-            "name": "Ace Bailey",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4277961",
-            "name": "Jaren Jackson Jr.",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "8"
-          },
-          {
-            "id": "5105839",
-            "name": "Brice Sensabaugh",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 4.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4397077",
-            "name": "Jaxson Hayes",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4065663",
-            "name": "Josh Okogie",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4432174",
-            "name": "Cam Thomas",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 3.0,
-            "game_min": "6"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 131,
+      "away_score": 96,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910124"
     },
     "401910125": {
       "id": "401910125",
@@ -8155,253 +5825,10 @@
         "abbr": "MIA",
         "name": "Miami Heat"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910125",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 44.8,
-        "away_pct": 55.2,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y más victorias recientes.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 49.6,
-      "revised_prediction": {
-        "home_pct": 43.8,
-        "away_pct": 56.2,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y más victorias recientes.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 32.1
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Miami Heat",
-        "opponent": "Memphis Grizzlies",
-        "favorite_pct_original": 56.2,
-        "classification": "Partido muy cerrado",
-        "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 6,
-          "margin": 3.4,
-          "for": 111.0,
-          "against": 106.3,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 8,
-          "margin": 3.7,
-          "for": 118.1,
-          "against": 111.1,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4594326",
-            "name": "Kris Murray",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4903027",
-            "name": "Cedric Coward",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 2.0,
-            "game_min": "10"
-          },
-          {
-            "id": "5112087",
-            "name": "Jaylen Wells",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "7"
-          },
-          {
-            "id": "4600663",
-            "name": "Zach Edey",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4433083",
-            "name": "Cam Spencer",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 2.0,
-            "game_ast": 3.0,
-            "game_min": "12"
-          },
-          {
-            "id": "2991070",
-            "name": "Jerami Grant",
-            "starter": false,
-            "game_pts": 11.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4684806",
-            "name": "Taylor Hendricks",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "4432810",
-            "name": "Isaiah Stewart",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4431785",
-            "name": "Scotty Pippen Jr.",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 3.0,
-            "game_ast": 2.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4683934",
-            "name": "Jahmai Mashack",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "4781746",
-            "name": "Javon Small",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "4"
-          }
-        ],
-        "away": [
-          {
-            "id": "3032977",
-            "name": "Giannis Antetokounmpo",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 5.0,
-            "game_ast": 1.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4066261",
-            "name": "Bam Adebayo",
-            "starter": true,
-            "game_pts": 10.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "13"
-          },
-          {
-            "id": "6475",
-            "name": "Klay Thompson",
-            "starter": true,
-            "game_pts": 11.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4278053",
-            "name": "Davion Mitchell",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 3.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4601025",
-            "name": "Pelle Larsson",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "7"
-          },
-          {
-            "id": "3059319",
-            "name": "Andrew Wiggins",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "3064482",
-            "name": "Bobby Portis",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "7"
-          },
-          {
-            "id": "4997528",
-            "name": "Nikola Jovic",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "2"
-          },
-          {
-            "id": "4066993",
-            "name": "Dru Smith",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 4.0,
-            "game_min": "6"
-          },
-          {
-            "id": "5107157",
-            "name": "Ryan Conwell",
-            "starter": false,
-            "game_pts": 8.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "9"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 113,
+      "away_score": 106,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910125"
     },
     "401910126": {
       "id": "401910126",
@@ -8419,244 +5846,10 @@
         "abbr": "NY",
         "name": "New York Knicks"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910126",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 39.2,
-        "away_pct": 60.8,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 45.7,
-      "revised_prediction": {
-        "home_pct": 35.9,
-        "away_pct": 64.1,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 18.2
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "New York Knicks",
-        "opponent": "New Orleans Pelicans",
-        "favorite_pct_original": 64.1,
-        "classification": "Ventaja moderada",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 3,
-          "margin": -1.0,
-          "for": 114.0,
-          "against": 115.0,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 4,
-          "margin": -1.5,
-          "for": 109.3,
-          "against": 110.8,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4278104",
-            "name": "Michael Porter Jr.",
-            "starter": true,
-            "game_pts": 9.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4395628",
-            "name": "Zion Williamson",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "13"
-          },
-          {
-            "id": "5061589",
-            "name": "Yves Missi",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4437244",
-            "name": "Jalen Green",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 1.0,
-            "game_ast": 3.0,
-            "game_min": "11"
-          },
-          {
-            "id": "5144091",
-            "name": "Jeremiah Fears",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 4.0,
-            "game_ast": 2.0,
-            "game_min": "13"
-          },
-          {
-            "id": "4277813",
-            "name": "Herbert Jones",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "7"
-          },
-          {
-            "id": "4397136",
-            "name": "Saddiq Bey",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4431675",
-            "name": "Trendon Watford",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4869780",
-            "name": "Derik Queen",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4576086",
-            "name": "Bryce McGowens",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "6"
-          }
-        ],
-        "away": [
-          {
-            "id": "3934719",
-            "name": "OG Anunoby",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 5.0,
-            "game_ast": 2.0,
-            "game_min": "14"
-          },
-          {
-            "id": "3136195",
-            "name": "Karl-Anthony Towns",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 7.0,
-            "game_ast": 1.0,
-            "game_min": "14"
-          },
-          {
-            "id": "3062679",
-            "name": "Josh Hart",
-            "starter": true,
-            "game_pts": 12.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "11"
-          },
-          {
-            "id": "3147657",
-            "name": "Mikal Bridges",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 2.0,
-            "game_min": "14"
-          },
-          {
-            "id": "3934672",
-            "name": "Jalen Brunson",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 1.0,
-            "game_ast": 4.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4897943",
-            "name": "Dalton Knecht",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4432808",
-            "name": "James Wiseman",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "3914044",
-            "name": "Landry Shamet",
-            "starter": false,
-            "game_pts": 9.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4277869",
-            "name": "Jose Alvarado",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          },
-          {
-            "id": "4433225",
-            "name": "Tyler Kolek",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 2.0,
-            "game_min": "4"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 113,
+      "away_score": 114,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910126"
     },
     "401910127": {
       "id": "401910127",
@@ -8674,252 +5867,10 @@
         "abbr": "SAC",
         "name": "Sacramento Kings"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910127",
-      "head_to_head": [
-        {
-          "date": "2026-11-15",
-          "home": "SAC",
-          "away": "OKC",
-          "home_score": 103,
-          "away_score": 125
-        }
-      ],
-      "prediction": {
-        "home_pct": 77.1,
-        "away_pct": 22.9,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 70.9,
-      "revised_prediction": {
-        "home_pct": 79.4,
-        "away_pct": 20.6,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 89.9
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Oklahoma City Thunder",
-        "opponent": "Sacramento Kings",
-        "favorite_pct_original": 79.4,
-        "classification": "Favorito estadístico",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 4,
-          "margin": 1.7,
-          "for": 114.4,
-          "against": 112.7,
-          "rest": 3
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 2,
-          "margin": -10.2,
-          "for": 105.1,
-          "against": 115.4,
-          "rest": 3
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "5174983",
-            "name": "Aday Mara",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "13"
-          },
-          {
-            "id": "2991350",
-            "name": "Alex Caruso",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 3.0,
-            "game_ast": 1.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4278073",
-            "name": "Shai Gilgeous-Alexander",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4683778",
-            "name": "Jared McCain",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "13"
-          },
-          {
-            "id": "4900671",
-            "name": "Ajay Mitchell",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 3.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4432823",
-            "name": "Jaylin Williams",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "3133626",
-            "name": "Kenrich Williams",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4702384",
-            "name": "Nique Clifford",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "6"
-          },
-          {
-            "id": "5159925",
-            "name": "Nikola Topic",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "7"
-          },
-          {
-            "id": "5241364",
-            "name": "Bennett Stirtz",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "6"
-          }
-        ],
-        "away": [
-          {
-            "id": "3155942",
-            "name": "Domantas Sabonis",
-            "starter": true,
-            "game_pts": 8.0,
-            "game_reb": 5.0,
-            "game_ast": 2.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4065732",
-            "name": "De'Andre Hunter",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4594327",
-            "name": "Keegan Murray",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "3064440",
-            "name": "Zach LaVine",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "7"
-          },
-          {
-            "id": "5142620",
-            "name": "Darius Acuff Jr.",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 2.0,
-            "game_ast": 4.0,
-            "game_min": "13"
-          },
-          {
-            "id": "4431679",
-            "name": "Precious Achiuwa",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 4.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          },
-          {
-            "id": "4898371",
-            "name": "Maxime Raynaud",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "3137259",
-            "name": "Gabe Vincent",
-            "starter": false,
-            "game_pts": 1.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4066262",
-            "name": "Malik Monk",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "8"
-          },
-          {
-            "id": "5106058",
-            "name": "Emanuel Sharp",
-            "starter": false,
-            "game_pts": 5.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 113,
+      "away_score": 102,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910127"
     },
     "401910128": {
       "id": "401910128",
@@ -8937,159 +5888,15 @@
         "abbr": "MIL",
         "name": "Milwaukee Bucks"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910128",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 80.0,
-        "away_pct": 20.0,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 80.0,
-      "revised_prediction": {
-        "home_pct": 80.5,
-        "away_pct": 19.5,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 85.1
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Houston Rockets",
-        "opponent": "Milwaukee Bucks",
-        "favorite_pct_original": 80.5,
-        "classification": "Favorito estadístico",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 7,
-          "margin": 4.8,
-          "for": 116.1,
-          "against": 110.4,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 4,
-          "margin": -10.2,
-          "for": 111.0,
-          "against": 122.7,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "3202",
-            "name": "Kevin Durant",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "5"
-          },
-          {
-            "id": "4432639",
-            "name": "Jabari Smith Jr.",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "4871144",
-            "name": "Alperen Sengun",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 2.0,
-            "game_ast": 2.0,
-            "game_min": "5"
-          },
-          {
-            "id": "2991230",
-            "name": "Fred VanVleet",
-            "starter": true,
-            "game_pts": 3.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "5"
-          },
-          {
-            "id": "4684740",
-            "name": "Amen Thompson",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "5"
-          }
-        ],
-        "away": [
-          {
-            "id": "4397233",
-            "name": "Pete Nance",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "5105623",
-            "name": "Kel'el Ware",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "2991043",
-            "name": "Caris LeVert",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "4395725",
-            "name": "Tyler Herro",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "5"
-          },
-          {
-            "id": "4591725",
-            "name": "Ryan Rollins",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "5"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 122,
+      "away_score": 111,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910128"
     },
     "401910129": {
       "id": "401910129",
       "date": "2026-12-16",
-      "datetime": "2026-12-17T02:30Z",
+      "datetime": "2026-12-17T02:47Z",
       "neutral_site": false,
       "venue": "Target Center",
       "home": {
@@ -9102,113 +5909,10 @@
         "abbr": "LAL",
         "name": "Los Angeles Lakers"
       },
-      "status": "pre",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910129",
-      "context": {
-        "injuries": {
-          "home": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          },
-          "away": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          }
-        },
-        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
-        "news": [
-          {
-            "title": "Los Angeles Lakers vs Minnesota Timberwolves Dec 16, 2026 Box Scores",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UY3dOSFBEQnJqU3VpSnZ5b21IR0hBMlY3RnZtaE5tTU1RdGEwOHJxMV9Ybmk5X1ltbHVJR3Zha0NsR0llVDlRLXFXZ1J2SkppUm9QZktkV0g?oc=5",
-            "published": "Thu, 17 Dec 2026 01:39:51 GMT",
-            "source": "NBA.com",
-            "feed": "Google News"
-          },
-          {
-            "title": "Los Angeles Lakers @ Minnesota Timberwolves: Live game updates, stats, play-by-play",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeXpreENVZ2s4TUZ2bmNTRXJvX2JDMl9zSnNqVEJCYWxENU92MzlURGc2ZHdHVTVHZkJRUGdSRFltNElKcGQ0RlhTNjdpYkp0Z0ZJUllFRDRuazdWU2djMlVzNjY0U3dwUEM2czZtNlQxYTdmb3RVV3BGRmxaMGM5Q3ViNnk2LXFDcXc?oc=5",
-            "published": "Thu, 17 Dec 2026 00:40:02 GMT",
-            "source": "Yahoo Sports",
-            "feed": "Google News"
-          },
-          {
-            "title": "Los Angeles Lakers @ Minnesota Timberwolves Odds",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkxuMTdaR01QWnFjNnRVc0s1WVBVaE5xLXZGa2I5dHowRmdia3hIX1Z6UzRuWlktdXFDczAtN1FPN0xkN3FoUFUxY1RPSjdlSGNYNWFJSmM0OEFMTS14WENZdjRUMzZZOGlQOG5WX2VTQ0prbWM3NG03Q2w3OWIxcW9ibERORVJiaUlFQVI2U2xEdEhSMXRReFZrektBZVE?oc=5",
-            "published": "Thu, 17 Dec 2026 00:03:54 GMT",
-            "source": "FanDuel Sportsbook",
-            "feed": "Google News"
-          },
-          {
-            "title": "Lakers vs. Timberwolves prediction, odds, time: 2026 NBA picks for Wednesday, Dec. 16 from advanced model",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZGZPWnZoMFA0ZWM4MmhoQzlQUndSUml3dERUbndQTEJHMy1BYjZONDY1ckFLSVdmOUZha1pCS0tlb0ZpdkZiZkdrRmd3QnlOQlFqUDVGWjJZTlowXzZnQ1gtay1Jc25EN0dOclZ0MGFZUGp5SlplRGdrb2wyRzFnQjFlQlZKLTlpcElnT3NMc2RIX1VRNWFOM2tyUXB4dWFxNVdaeHJLNnl4QWJmQVJSTkdFT3RJZ3ZHSjN6SkxTbUpnRXQwUnc?oc=5",
-            "published": "Wed, 16 Dec 2026 21:02:36 GMT",
-            "source": "CBS Sports",
-            "feed": "Google News"
-          }
-        ],
-        "forum": {
-          "status": "No conectado",
-          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Lakers+Timberwolves&restrict_sr=1&sort=new&t=day",
-          "posts": [],
-          "count": 0
-        },
-        "analysis_notes": [
-          "Noticias y foros son contexto, no una encuesta representativa.",
-          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
-          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
-        ],
-        "context_updated_at": "2026-12-17T01:51:30.094447+00:00"
-      },
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 56.3,
-        "away_pct": 43.7,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-14T04:23:16.646263+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 59.7,
-      "revised_prediction": {
-        "home_pct": 57.6,
-        "away_pct": 42.4,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por anotación reciente y margen reciente. Señales V2: Ventaja por ventaja de localía.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 57.4
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Minnesota Timberwolves",
-        "opponent": "Los Angeles Lakers",
-        "favorite_pct_original": 57.6,
-        "classification": "Partido muy cerrado",
-        "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 8,
-          "margin": 5.2,
-          "for": 116.7,
-          "against": 111.5,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 6,
-          "margin": 3.3,
-          "for": 112.5,
-          "against": 109.2,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      }
+      "status": "post",
+      "home_score": 118,
+      "away_score": 121,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910129"
     },
     "401910130": {
       "id": "401910130",
@@ -9230,6 +5934,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910130",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Golden State Warriors vs Indiana Pacers Dec 16, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53M3p5eXhLUXNVMXRSUW04aWxnTkZRR2pUQ0lsSDI0VTZlYVdPN0RoZHlXcHRqY1JKR0d0Y3duaXJYaWRLM0lJUkFHNnZQYjd6NC1ibnFNRVJlZw?oc=5",
+            "published": "Wed, 16 Dec 2026 23:39:16 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Indiana Pacers vs Portland Trail Blazers: previous stats | NBA 2026/2027",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTFxQi1maHlRU0ZybGZSbUZrRERmNGdYVURNcXAwekVRX0IwTldqX0NpVlNtU1NuVnVCRmRCeTUteUphSGFycHdNZWk2dDdNbElZbndpOWh5YWdwREhjWUE4T0ZyX0Nua2p2QjVfUUNxY3V6RWtfU094bW5VV1FEQ1JuMWsxRk1YbVdwT0ZPRWIyRnhraEE?oc=5",
+            "published": "Thu, 17 Dec 2026 05:35:03 GMT",
+            "source": "Diario AS",
+            "feed": "Google News"
+          },
+          {
+            "title": "Trail Blazers vs. Pacers - Live Score - December 17, 2026",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzBMSUh2MlZBSFZtcEhEejVJXzFmb0NGZzZ6b3ZiYVpzREtqeWR3czRtYUpuSUs4cTFyNFAyUjJDVzhrWFVnTnFkem5HLWI0bGdET2s0QjlxUWVQZG5JTlpncnhwM0ctd2ZyYjdrRG1vZ0M3aGI1dTBoZmxxRVUyWlMyLVcwSVNKN3ZnY3p4ZU9iZHZOdVM0SERYdDRJNEh3MDRGaTNR?oc=5",
+            "published": "Wed, 16 Dec 2026 17:55:24 GMT",
+            "source": "FOX Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Portland Trail Blazers @ Indiana Pacers: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkVaYXFCVUQzencxLWtIU0lCRzJ3ZDlxNE56blpXUnI1S0w5NnZvT1ZQTmxWV19ROFNHU0Q0aWFlYXRFVERXVDlnMnFWWHhEY2RLcjRLQlFMdFVOdHdTcHAzX3hFUzl3cWRUdWRveWFUMmVueTJEM1dUY0ZnSC15a2c1dkk?oc=5",
+            "published": "Wed, 16 Dec 2026 03:01:27 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Blazers+Pacers&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-17T05:55:12.407540+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 52.0,
@@ -9243,39 +6002,38 @@
       },
       "elo_baseline_home_pct": 53.5,
       "revised_prediction": {
-        "home_pct": 57.7,
-        "away_pct": 42.3,
-        "predicted_at": "2026-12-17T01:51:16.413424+00:00",
+        "home_pct": 61.1,
+        "away_pct": 38.9,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por descanso y margen reciente. Señales V2: Ventaja por mejor margen de puntos reciente y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 37.7
+        "elo_baseline_home_pct": 39.1
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Indiana Pacers",
         "opponent": "Portland Trail Blazers",
-        "favorite_pct_original": 57.7,
-        "classification": "Partido muy cerrado",
+        "favorite_pct_original": 61.1,
+        "classification": "Ventaja moderada",
         "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
-          "El favorito llega con menos días de descanso registrado."
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 5,
-          "margin": 6.9,
-          "for": 118.0,
-          "against": 110.7,
-          "rest": 3
+          "wins": 6,
+          "margin": 10.6,
+          "for": 120.4,
+          "against": 109.4,
+          "rest": 1
         },
         "away_form": {
           "games": 10,
           "wins": 5,
-          "margin": -4.5,
-          "for": 106.8,
-          "against": 112.7,
-          "rest": 4
+          "margin": -6.1,
+          "for": 107.2,
+          "against": 114.6,
+          "rest": 1
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -9300,6 +6058,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910131",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Dallas Mavericks @ Philadelphia 76ers: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDNRTk51cTRDV2JqeUhRXzFSV3pmMnVmSFJwb3ZRV3lmb1NMTHVsSVNvUFpIUGc3c2ZmQlBQZV9STXplS2JzMGZaSVA0RXJzUlVFdmczSUFSNkY5Q0RDMnJNd19OMHJPNzc0WEdKZHNoYkF4WlliUzlqekNjRWM0dVN3?oc=5",
+            "published": "Wed, 16 Dec 2026 20:39:38 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch Philadelphia 76ers vs Dallas Mavericks NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeW5TY21KMTY1V1ZZYWR4WVZJU01ZdFpPZjlLcHBad19iek4wZ194b05TWEV3ZHd6cWc5WVp2SWR0dmVhRHlwQjloRTRRZlU4ZTZpeHQyeVZ2NGhUVmtQUXFBejlpNkd6RWVHakNSV1dWWDFUWWZHd1hVM1FsN2QzamlsUlNiVDNkWXBDLVVBM2swTEVldkM0ZzJlNEtSckNEV3lIVldjREhjampGN1lTOTBfejRpR0M5RTh4OUtrX3ZjMi1s?oc=5",
+            "published": "Thu, 17 Dec 2026 01:41:08 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Dallas Mavericks vs Philadelphia 76ers Dec 17, 2026 Game Details",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXBjV196MUFLQ2JRc1hqX1B0ZjZJbEFnYkJyX2sybXdOV3hxUm8zVEpzcTFzbE4tS0dxbHlqSDBTWExXVVQydWFRdnJ1d01Zcm5RUnRBdVhvVXJCcFU3a1ZMTWlsNHVlTFB2SkxqTm1uXzVOdHVqaHVzR3FvR0s0bHNvY3RYMmo3T3pjcWJYcjU?oc=5",
+            "published": "Tue, 15 Dec 2026 21:28:11 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Dallas Mavericks vs Philadelphia 76ers Preview & Start Time — December 17, 2026 | SI",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91TFMwLW1kUGdyYlk0by1tMVhsSU1pUGZYS1pkZ1RqbmE1ZUNXYlZRUUhpcUR5M2V2YWR4dml6cnVLS2FVdDlTWHB2U0w4NXpMU2JKc2ptSEVxc3BiQ1Z1bTdJaDFndW1GN0FOamNaUHF2YV9Cc2JV?oc=5",
+            "published": "Thu, 17 Dec 2026 05:03:47 GMT",
+            "source": "Sports Illustrated",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Mavericks+76ers&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-17T05:55:14.033224+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 52.7,
@@ -9313,19 +6126,19 @@
       },
       "elo_baseline_home_pct": 58.3,
       "revised_prediction": {
-        "home_pct": 51.2,
-        "away_pct": 48.8,
-        "predicted_at": "2026-12-16T06:32:57.083678+00:00",
+        "home_pct": 52.7,
+        "away_pct": 47.3,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y victorias recientes. Señales V2: Ventaja por mejor margen de puntos reciente y mejor balance de anotación.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 71.9
+        "elo_baseline_home_pct": 72.0
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Philadelphia 76ers",
         "opponent": "Dallas Mavericks",
-        "favorite_pct_original": 51.2,
+        "favorite_pct_original": 52.7,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
@@ -9344,9 +6157,9 @@
           "games": 10,
           "wins": 7,
           "margin": 4.8,
-          "for": 115.2,
-          "against": 108.9,
-          "rest": 2
+          "for": 116.9,
+          "against": 110.8,
+          "rest": 1
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -9371,6 +6184,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910132",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Atlanta Hawks vs Denver Nuggets Dec 17, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1OUhfS0NCcmJKLWt4cHBsT3NJMGF0elgxVHA3dGcxYTdRSGxuZkw3TWdGU081eEtGdjAzUVZRbXNYSmxFWDNTZXFQc1p6WDhNSXZyNVl2T3NGdw?oc=5",
+            "published": "Wed, 16 Dec 2026 22:44:52 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Atlanta Hawks @ Denver Nuggets: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XM2JwVGw1TkZyUTNyVG43MVByQjlqNS0tZHN6THlWTHk1RjhGTUdFdHRESkt2cEJTak5JZHhHSEtNTUQtWmprUG1qZ0R2bkNSVkpCWEZoRDlyelJsRTI4dTRSS282enZVak9vcjFHaXRlZm4wOWc3Ng?oc=5",
+            "published": "Thu, 17 Dec 2026 01:34:48 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Hawks vs. Nuggets (18 Dec, 2026) Live Score",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ENzdjaGtUeV9paXhhMXZZbW1iRUVjSEdaajRTWUNzOENvem1scVM2aVIwd19NZ2NZVS1nYWNtRGc1WDhaeUJpOF85aC12TWl6ZUplZVJiU0dGY25adXdSMS1EYnBYbFlHc2pkdkdDUllJelE?oc=5",
+            "published": "Wed, 16 Dec 2026 19:44:22 GMT",
+            "source": "ESPN",
+            "feed": "Google News"
+          },
+          {
+            "title": "Hawks vs. Nuggets - Live Score - December 17, 2026",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDhWTTNaaTY3ZWNQNHB6eHFaeGNWbVp3Yk02bXlGeXlITzM4Z29rMkhIbmN5dVgteHZ5OV82TTloeTVBM292SmpBcEhLZEtaOGtPdTQ0UU1ZekRyWWZCMThqMEhKQlpEVUdCVzc1emlHamNQNDFwNUxzamtfVURzTXZyMGJ5U3R3WFd2blNST29jSDg5M05BaUV3?oc=5",
+            "published": "Thu, 17 Dec 2026 04:39:20 GMT",
+            "source": "FOX Sports",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Hawks+Nuggets&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-17T05:55:14.762147+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 51.4,
@@ -9399,15 +6267,16 @@
         "favorite_pct_original": 51.5,
         "classification": "Partido muy cerrado",
         "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
+          "El favorito llega con menos días de descanso registrado."
         ],
         "home_form": {
           "games": 10,
           "wins": 5,
-          "margin": -4.0,
-          "for": 116.4,
-          "against": 120.4,
-          "rest": 4
+          "margin": -1.8,
+          "for": 116.7,
+          "against": 118.5,
+          "rest": 1
         },
         "away_form": {
           "games": 10,
@@ -9452,31 +6321,39 @@
         "locked": true
       },
       "elo_baseline_home_pct": 47.9,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 41.4,
+        "away_pct": 58.6,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 32.8
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Oklahoma City Thunder",
         "opponent": "Charlotte Hornets",
-        "favorite_pct_original": 60.0,
+        "favorite_pct_original": 58.6,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 3,
-          "margin": 0.3,
-          "for": 106.0,
-          "against": 105.7,
+          "wins": 4,
+          "margin": 4.8,
+          "for": 106.5,
+          "against": 101.7,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 4,
-          "margin": 1.7,
-          "for": 114.4,
-          "against": 112.7,
-          "rest": 3
+          "margin": 3.8,
+          "for": 114.1,
+          "against": 110.3,
+          "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -9521,30 +6398,38 @@
         "locked": true
       },
       "elo_baseline_home_pct": 43.2,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 29.1,
+        "away_pct": 70.9,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 12.3
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "New York Knicks",
         "opponent": "Washington Wizards",
-        "favorite_pct_original": 70.6,
+        "favorite_pct_original": 70.9,
         "classification": "Favorito estadístico",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 4,
-          "margin": -8.4,
-          "for": 105.0,
-          "against": 114.5,
+          "wins": 3,
+          "margin": -8.2,
+          "for": 106.5,
+          "against": 115.7,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 4,
-          "margin": -1.5,
-          "for": 109.3,
-          "against": 110.8,
+          "margin": -1.1,
+          "for": 110.0,
+          "against": 111.1,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -9582,30 +6467,38 @@
         "locked": true
       },
       "elo_baseline_home_pct": 48.4,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 55.2,
+        "away_pct": 44.8,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 61.6
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Toronto Raptors",
         "opponent": "Golden State Warriors",
-        "favorite_pct_original": 52.9,
+        "favorite_pct_original": 55.2,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
         ],
         "home_form": {
           "games": 10,
-          "wins": 5,
-          "margin": -0.1,
-          "for": 113.3,
-          "against": 113.5,
+          "wins": 4,
+          "margin": -2.9,
+          "for": 109.6,
+          "against": 112.4,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 6,
-          "margin": 3.1,
-          "for": 118.8,
-          "against": 115.7,
+          "margin": -1.1,
+          "for": 117.5,
+          "against": 118.6,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -9643,30 +6536,38 @@
         "locked": true
       },
       "elo_baseline_home_pct": 76.3,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 82.5,
+        "away_pct": 17.5,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 89.5
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Boston Celtics",
         "opponent": "Utah Jazz",
-        "favorite_pct_original": 81.1,
+        "favorite_pct_original": 82.5,
         "classification": "Favorito estadístico",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 7,
-          "margin": 11.8,
-          "for": 115.7,
-          "against": 102.8,
+          "wins": 8,
+          "margin": 11.2,
+          "for": 117.1,
+          "against": 104.9,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 4,
-          "margin": -1.1,
-          "for": 117.5,
-          "against": 118.4,
+          "margin": -5.3,
+          "for": 114.2,
+          "against": 121.1,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -9712,12 +6613,20 @@
         "locked": true
       },
       "elo_baseline_home_pct": 49.0,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 38.1,
+        "away_pct": 61.9,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 29.5
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Orlando Magic",
         "opponent": "Brooklyn Nets",
-        "favorite_pct_original": 61.5,
+        "favorite_pct_original": 61.9,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -9725,17 +6634,17 @@
         "home_form": {
           "games": 10,
           "wins": 6,
-          "margin": 1.4,
-          "for": 111.5,
-          "against": 109.9,
+          "margin": 0.7,
+          "for": 112.8,
+          "against": 111.9,
           "rest": 2
         },
         "away_form": {
           "games": 10,
-          "wins": 7,
-          "margin": 10.1,
-          "for": 113.0,
-          "against": 101.7,
+          "wins": 6,
+          "margin": 5.8,
+          "for": 113.5,
+          "against": 106.6,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -9774,11 +6683,11 @@
       },
       "elo_baseline_home_pct": 69.5,
       "revised_prediction": {
-        "home_pct": 71.9,
-        "away_pct": 28.1,
-        "predicted_at": "2026-12-17T01:51:16.413424+00:00",
+        "home_pct": 66.7,
+        "away_pct": 33.3,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
         "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
         "elo_baseline_home_pct": 68.9
       },
@@ -9786,26 +6695,26 @@
         "version": "contexto-v1",
         "favorite": "Detroit Pistons",
         "opponent": "Cleveland Cavaliers",
-        "favorite_pct_original": 71.9,
-        "classification": "Favorito estadístico",
+        "favorite_pct_original": 66.7,
+        "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
           "wins": 5,
-          "margin": 0.9,
-          "for": 105.9,
-          "against": 105.0,
+          "margin": -1.8,
+          "for": 106.4,
+          "against": 108.1,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 2,
-          "margin": -9.6,
-          "for": 107.1,
-          "against": 120.3,
-          "rest": 1
+          "margin": -4.8,
+          "for": 110.8,
+          "against": 118.8,
+          "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -9850,31 +6759,39 @@
         "locked": true
       },
       "elo_baseline_home_pct": 80.7,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 74.3,
+        "away_pct": 25.7,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 77.4
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Miami Heat",
         "opponent": "LA Clippers",
-        "favorite_pct_original": 74.7,
+        "favorite_pct_original": 74.3,
         "classification": "Favorito estadístico",
         "observations": [
-          "El favorito llega con menos días de descanso registrado."
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 8,
-          "margin": 3.7,
-          "for": 118.1,
-          "against": 111.1,
+          "wins": 7,
+          "margin": 1.9,
+          "for": 116.1,
+          "against": 111.4,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 1,
-          "margin": -4.4,
-          "for": 107.6,
-          "against": 111.9,
-          "rest": 3
+          "margin": -7.5,
+          "for": 104.0,
+          "against": 111.5,
+          "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -9911,12 +6828,20 @@
         "locked": true
       },
       "elo_baseline_home_pct": 55.1,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 44.8,
+        "away_pct": 55.2,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor tendencia de jugadores.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 32.2
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Houston Rockets",
         "opponent": "Memphis Grizzlies",
-        "favorite_pct_original": 55.5,
+        "favorite_pct_original": 55.2,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
@@ -9924,17 +6849,17 @@
         "home_form": {
           "games": 10,
           "wins": 6,
-          "margin": 3.4,
-          "for": 111.0,
-          "against": 106.3,
+          "margin": 4.0,
+          "for": 111.7,
+          "against": 106.5,
           "rest": 2
         },
         "away_form": {
           "games": 10,
-          "wins": 7,
-          "margin": 4.8,
-          "for": 116.1,
-          "against": 110.4,
+          "wins": 8,
+          "margin": 5.7,
+          "for": 116.9,
+          "against": 110.5,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -9972,30 +6897,38 @@
         "locked": true
       },
       "elo_baseline_home_pct": 46.2,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 39.0,
+        "away_pct": 61.0,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 40.0
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Phoenix Suns",
         "opponent": "Milwaukee Bucks",
-        "favorite_pct_original": 58.3,
+        "favorite_pct_original": 61.0,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 4,
-          "margin": -10.2,
+          "wins": 3,
+          "margin": -10.9,
           "for": 111.0,
-          "against": 122.7,
+          "against": 123.3,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 3,
-          "margin": -3.2,
-          "for": 111.9,
-          "against": 115.2,
+          "margin": -0.3,
+          "for": 113.6,
+          "against": 114.0,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -10021,7 +6954,15 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910142",
-      "head_to_head": [],
+      "head_to_head": [
+        {
+          "date": "2026-12-16",
+          "home": "MIN",
+          "away": "LAL",
+          "home_score": 118,
+          "away_score": 121
+        }
+      ],
       "prediction": {
         "home_pct": 57.6,
         "away_pct": 42.4,
@@ -10033,30 +6974,38 @@
         "locked": true
       },
       "elo_baseline_home_pct": 59.1,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 56.4,
+        "away_pct": 43.6,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por anotación reciente y margen reciente. Señales V2: Ventaja por ventaja de localía.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 58.1
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Minnesota Timberwolves",
         "opponent": "Los Angeles Lakers",
-        "favorite_pct_original": 57.6,
+        "favorite_pct_original": 56.4,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
         ],
         "home_form": {
           "games": 10,
-          "wins": 8,
-          "margin": 5.2,
-          "for": 116.7,
-          "against": 111.5,
+          "wins": 7,
+          "margin": 3.4,
+          "for": 116.8,
+          "against": 113.4,
           "rest": 2
         },
         "away_form": {
           "games": 10,
-          "wins": 6,
-          "margin": 3.3,
-          "for": 112.5,
-          "against": 109.2,
+          "wins": 7,
+          "margin": 3.4,
+          "for": 114.6,
+          "against": 111.2,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
@@ -10109,31 +7058,39 @@
         "locked": true
       },
       "elo_baseline_home_pct": 64.1,
-      "revised_prediction": null,
+      "revised_prediction": {
+        "home_pct": 63.7,
+        "away_pct": 36.3,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
+        "model": "hybrid-v2-v3-experimental",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
+        "source": "Recalculado con resultados disponibles antes del inicio",
+        "elo_baseline_home_pct": 62.7
+      },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "New Orleans Pelicans",
         "opponent": "Sacramento Kings",
-        "favorite_pct_original": 62.7,
+        "favorite_pct_original": 63.7,
         "classification": "Ventaja moderada",
         "observations": [
-          "El favorito llega con menos días de descanso registrado."
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
           "wins": 3,
-          "margin": -1.0,
-          "for": 114.0,
-          "against": 115.0,
+          "margin": -0.7,
+          "for": 114.2,
+          "against": 114.9,
           "rest": 2
         },
         "away_form": {
           "games": 10,
           "wins": 2,
-          "margin": -10.2,
-          "for": 105.1,
-          "against": 115.4,
-          "rest": 3
+          "margin": -10.4,
+          "for": 104.7,
+          "against": 115.2,
+          "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -10179,9 +7136,9 @@
       },
       "elo_baseline_home_pct": 75.3,
       "revised_prediction": {
-        "home_pct": 77.5,
-        "away_pct": 22.5,
-        "predicted_at": "2026-12-17T01:51:16.413424+00:00",
+        "home_pct": 76.9,
+        "away_pct": 23.1,
+        "predicted_at": "2026-12-17T05:54:58.203560+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
@@ -10191,25 +7148,362 @@
         "version": "contexto-v1",
         "favorite": "San Antonio Spurs",
         "opponent": "Chicago Bulls",
-        "favorite_pct_original": 77.5,
+        "favorite_pct_original": 76.9,
         "classification": "Favorito estadístico",
+        "observations": [
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 8,
+          "margin": 8.4,
+          "for": 115.0,
+          "against": 106.5,
+          "rest": 2
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 7,
+          "margin": 2.5,
+          "for": 114.0,
+          "against": 109.9,
+          "rest": 2
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401910145": {
+      "id": "401910145",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T23:00Z",
+      "neutral_site": false,
+      "venue": "Spectrum Center",
+      "home": {
+        "id": "30",
+        "abbr": "CHA",
+        "name": "Charlotte Hornets"
+      },
+      "away": {
+        "id": "22",
+        "abbr": "POR",
+        "name": "Portland Trail Blazers"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910145",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 56.4,
+        "away_pct": 43.6,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y victorias recientes. Señales V2: Ventaja por mejor margen de puntos reciente y ventaja de localía.",
+        "elo_baseline_home_pct": 47.7,
+        "factors": {
+          "elo_difference": -0.7069,
+          "margin_difference": -0.01,
+          "win_rate_difference": -0.2,
+          "scoring_difference": -0.39,
+          "defense_difference": 0.38,
+          "rest_difference": 0.25
+        },
+        "hybrid": {
+          "v3_home_pct": 54.2,
+          "v2_home_pct": 58.6,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": -3.28,
+            "recent_margin_component": 2.41,
+            "recent_wins_component": 0.66,
+            "scoring_component": 0.73,
+            "rest_component": 1.4,
+            "player_component": 0.04
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 47.4,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Charlotte Hornets",
+        "opponent": "Portland Trail Blazers",
+        "favorite_pct_original": 56.4,
+        "classification": "Partido muy cerrado",
+        "observations": [
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 4,
+          "margin": 4.8,
+          "for": 106.5,
+          "against": 101.7,
+          "rest": 2
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 5,
+          "margin": -6.1,
+          "for": 107.2,
+          "against": 114.6,
+          "rest": 1
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401910146": {
+      "id": "401910146",
+      "date": "2026-12-19",
+      "datetime": "2026-12-20T00:00Z",
+      "neutral_site": false,
+      "venue": "State Farm Arena",
+      "home": {
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Hawks"
+      },
+      "away": {
+        "id": "19",
+        "abbr": "ORL",
+        "name": "Orlando Magic"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910146",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 53.8,
+        "away_pct": 46.2,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y victorias recientes. Señales V2: Encuentro equilibrado; sin favorito claro.",
+        "elo_baseline_home_pct": 61.6,
+        "factors": {
+          "elo_difference": 0.2698,
+          "margin_difference": -0.42,
+          "win_rate_difference": -0.1,
+          "scoring_difference": -0.06,
+          "defense_difference": -0.36,
+          "rest_difference": 0.0
+        },
+        "hybrid": {
+          "v3_home_pct": 57.6,
+          "v2_home_pct": 50.0,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": 0.7,
+            "recent_margin_component": -1.7,
+            "recent_wins_component": -0.39,
+            "scoring_component": -0.53,
+            "rest_component": 0.0,
+            "player_component": -0.26
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 60.0,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Atlanta Hawks",
+        "opponent": "Orlando Magic",
+        "favorite_pct_original": 53.8,
+        "classification": "Partido muy cerrado",
+        "observations": [
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
+          "Alerta: el rival tiene un mejor margen de puntos reciente."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 6,
+          "margin": -1.9,
+          "for": 109.1,
+          "against": 111.1,
+          "rest": 3
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 6,
+          "margin": 5.8,
+          "for": 113.5,
+          "against": 106.6,
+          "rest": 2
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401910147": {
+      "id": "401910147",
+      "date": "2026-12-19",
+      "datetime": "2026-12-20T01:00Z",
+      "neutral_site": false,
+      "venue": "American Airlines Center",
+      "home": {
+        "id": "6",
+        "abbr": "DAL",
+        "name": "Dallas Mavericks"
+      },
+      "away": {
+        "id": "4",
+        "abbr": "CHI",
+        "name": "Chicago Bulls"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910147",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 58.8,
+        "away_pct": 41.2,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y defensa reciente. Señales V2: Ventaja por ventaja de localía y mejor rendimiento ante sus rivales.",
+        "elo_baseline_home_pct": 58.9,
+        "factors": {
+          "elo_difference": 0.0723,
+          "margin_difference": 0.81,
+          "win_rate_difference": 0.1,
+          "scoring_difference": 0.01,
+          "defense_difference": 0.8,
+          "rest_difference": 0.0
+        },
+        "hybrid": {
+          "v3_home_pct": 62.5,
+          "v2_home_pct": 55.1,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": 1.37,
+            "recent_margin_component": 0.5,
+            "recent_wins_component": 0.09,
+            "scoring_component": 0.12,
+            "rest_component": -1.4,
+            "player_component": -0.41
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 62.1,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Dallas Mavericks",
+        "opponent": "Chicago Bulls",
+        "favorite_pct_original": 58.8,
+        "classification": "Ventaja moderada",
         "observations": [
           "El favorito llega con menos días de descanso registrado."
         ],
         "home_form": {
           "games": 10,
-          "wins": 8,
-          "margin": 7.4,
-          "for": 117.0,
-          "against": 109.6,
+          "wins": 7,
+          "margin": 4.8,
+          "for": 116.9,
+          "against": 110.8,
           "rest": 1
         },
         "away_form": {
           "games": 10,
-          "wins": 6,
-          "margin": -2.2,
-          "for": 110.9,
-          "against": 113.4,
+          "wins": 7,
+          "margin": 2.5,
+          "for": 114.0,
+          "against": 109.9,
+          "rest": 2
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401910148": {
+      "id": "401910148",
+      "date": "2026-12-19",
+      "datetime": "2026-12-20T02:00Z",
+      "neutral_site": false,
+      "venue": "Ball Arena",
+      "home": {
+        "id": "7",
+        "abbr": "DEN",
+        "name": "Denver Nuggets"
+      },
+      "away": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910148",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 43.9,
+        "away_pct": 56.1,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mayor descanso.",
+        "elo_baseline_home_pct": 50.5,
+        "factors": {
+          "elo_difference": -0.5123,
+          "margin_difference": -0.53,
+          "win_rate_difference": -0.1,
+          "scoring_difference": 0.76,
+          "defense_difference": -1.29,
+          "rest_difference": -0.25
+        },
+        "hybrid": {
+          "v3_home_pct": 47.0,
+          "v2_home_pct": 40.8,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": -3.25,
+            "recent_margin_component": -1.15,
+            "recent_wins_component": -0.39,
+            "scoring_component": -0.31,
+            "rest_component": -1.4,
+            "player_component": -0.16
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 47.5,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Los Angeles Lakers",
+        "opponent": "Denver Nuggets",
+        "favorite_pct_original": 56.1,
+        "classification": "Partido muy cerrado",
+        "observations": [
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 5,
+          "margin": -1.8,
+          "for": 116.7,
+          "against": 118.5,
+          "rest": 1
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 7,
+          "margin": 3.4,
+          "for": 114.6,
+          "against": 111.2,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
