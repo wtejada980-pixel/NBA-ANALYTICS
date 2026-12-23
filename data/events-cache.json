@@ -171,139 +171,6 @@
       "away_score": 112,
       "source": "https://www.espn.com/nba/game/_/gameId/401909304"
     },
-    "401909938": {
-      "id": "401909938",
-      "date": "2026-11-07",
-      "datetime": "2026-11-07T22:00Z",
-      "home": {
-        "id": "11",
-        "abbr": "IND",
-        "name": "Indiana Pacers"
-      },
-      "away": {
-        "id": "7",
-        "abbr": "DEN",
-        "name": "Denver Nuggets"
-      },
-      "status": "post",
-      "home_score": 102,
-      "away_score": 114,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909938"
-    },
-    "401909939": {
-      "id": "401909939",
-      "date": "2026-11-07",
-      "datetime": "2026-11-08T00:30Z",
-      "home": {
-        "id": "1",
-        "abbr": "ATL",
-        "name": "Atlanta Hawks"
-      },
-      "away": {
-        "id": "17",
-        "abbr": "BKN",
-        "name": "Brooklyn Nets"
-      },
-      "status": "post",
-      "home_score": 124,
-      "away_score": 121,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909939"
-    },
-    "401909940": {
-      "id": "401909940",
-      "date": "2026-11-07",
-      "datetime": "2026-11-08T01:00Z",
-      "home": {
-        "id": "5",
-        "abbr": "CLE",
-        "name": "Cleveland Cavaliers"
-      },
-      "away": {
-        "id": "18",
-        "abbr": "NY",
-        "name": "New York Knicks"
-      },
-      "status": "post",
-      "home_score": 97,
-      "away_score": 109,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909940"
-    },
-    "401909941": {
-      "id": "401909941",
-      "date": "2026-11-07",
-      "datetime": "2026-11-08T01:00Z",
-      "home": {
-        "id": "25",
-        "abbr": "OKC",
-        "name": "Oklahoma City Thunder"
-      },
-      "away": {
-        "id": "27",
-        "abbr": "WSH",
-        "name": "Washington Wizards"
-      },
-      "status": "post",
-      "home_score": 114,
-      "away_score": 75,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909941"
-    },
-    "401909942": {
-      "id": "401909942",
-      "date": "2026-11-07",
-      "datetime": "2026-11-08T01:30Z",
-      "home": {
-        "id": "9",
-        "abbr": "GS",
-        "name": "Golden State Warriors"
-      },
-      "away": {
-        "id": "19",
-        "abbr": "ORL",
-        "name": "Orlando Magic"
-      },
-      "status": "post",
-      "home_score": 126,
-      "away_score": 119,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909942"
-    },
-    "401909943": {
-      "id": "401909943",
-      "date": "2026-11-07",
-      "datetime": "2026-11-08T02:00Z",
-      "home": {
-        "id": "21",
-        "abbr": "PHX",
-        "name": "Phoenix Suns"
-      },
-      "away": {
-        "id": "10",
-        "abbr": "HOU",
-        "name": "Houston Rockets"
-      },
-      "status": "post",
-      "home_score": 102,
-      "away_score": 99,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909943"
-    },
-    "401909944": {
-      "id": "401909944",
-      "date": "2026-11-07",
-      "datetime": "2026-11-08T03:00Z",
-      "home": {
-        "id": "22",
-        "abbr": "POR",
-        "name": "Portland Trail Blazers"
-      },
-      "away": {
-        "id": "24",
-        "abbr": "SA",
-        "name": "San Antonio Spurs"
-      },
-      "status": "post",
-      "home_score": 103,
-      "away_score": 125,
-      "source": "https://www.espn.com/nba/game/_/gameId/401909944"
-    },
     "401909945": {
       "id": "401909945",
       "date": "2026-11-08",
@@ -5989,252 +5856,10 @@
         "abbr": "TOR",
         "name": "Toronto Raptors"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910169",
-      "head_to_head": [
-        {
-          "date": "2026-11-18",
-          "home": "TOR",
-          "away": "WSH",
-          "home_score": 99,
-          "away_score": 103
-        }
-      ],
-      "prediction": {
-        "home_pct": 40.5,
-        "away_pct": 59.5,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por ventaja de localía.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-20T05:04:38.865543+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 54.9,
-      "revised_prediction": {
-        "home_pct": 39.7,
-        "away_pct": 60.3,
-        "predicted_at": "2026-12-22T06:45:59.452281+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 27.7
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Toronto Raptors",
-        "opponent": "Washington Wizards",
-        "favorite_pct_original": 60.3,
-        "classification": "Ventaja moderada",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 3,
-          "margin": -5.4,
-          "for": 105.7,
-          "against": 111.9,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": -2.2,
-          "for": 109.1,
-          "against": 111.3,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "6583",
-            "name": "Anthony Davis",
-            "starter": true,
-            "game_pts": 13.0,
-            "game_reb": 8.0,
-            "game_ast": 1.0,
-            "game_min": "17"
-          },
-          {
-            "id": "5142718",
-            "name": "AJ Dybantsa",
-            "starter": true,
-            "game_pts": 13.0,
-            "game_reb": 3.0,
-            "game_ast": 3.0,
-            "game_min": "18"
-          },
-          {
-            "id": "5174563",
-            "name": "Kyshawn George",
-            "starter": true,
-            "game_pts": 9.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "18"
-          },
-          {
-            "id": "5160992",
-            "name": "Alex Sarr",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4277905",
-            "name": "Trae Young",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 2.0,
-            "game_ast": 7.0,
-            "game_min": "17"
-          },
-          {
-            "id": "6609",
-            "name": "Khris Middleton",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "6"
-          },
-          {
-            "id": "4845374",
-            "name": "Bub Carrington",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "5104155",
-            "name": "Bilal Coulibaly",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "9"
-          },
-          {
-            "id": "5144126",
-            "name": "Will Riley",
-            "starter": false,
-            "game_pts": 4.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "12"
-          },
-          {
-            "id": "5238230",
-            "name": "Tre Johnson",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "7"
-          }
-        ],
-        "away": [
-          {
-            "id": "4395625",
-            "name": "RJ Barrett",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "15"
-          },
-          {
-            "id": "5093267",
-            "name": "Collin Murray-Boyles",
-            "starter": true,
-            "game_pts": 15.0,
-            "game_reb": 4.0,
-            "game_ast": 1.0,
-            "game_min": "17"
-          },
-          {
-            "id": "5149115",
-            "name": "Allen Graves",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "12"
-          },
-          {
-            "id": "4395724",
-            "name": "Immanuel Quickley",
-            "starter": true,
-            "game_pts": 15.0,
-            "game_reb": 2.0,
-            "game_ast": 5.0,
-            "game_min": "17"
-          },
-          {
-            "id": "4432241",
-            "name": "Jamal Shead",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 3.0,
-            "game_ast": 3.0,
-            "game_min": "15"
-          },
-          {
-            "id": "4431893",
-            "name": "Jamison Battle",
-            "starter": false,
-            "game_pts": 11.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "11"
-          },
-          {
-            "id": "4432586",
-            "name": "Nate Bittle",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 3.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "4397784",
-            "name": "Malachi Smith",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "4"
-          },
-          {
-            "id": "4684272",
-            "name": "Ja'Kobe Walter",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 2.0,
-            "game_ast": 1.0,
-            "game_min": "14"
-          },
-          {
-            "id": "4702656",
-            "name": "Alijah Martin",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 2.0,
-            "game_ast": 0.0,
-            "game_min": "10"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 109,
+      "away_score": 102,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910169"
     },
     "401910170": {
       "id": "401910170",
@@ -6252,226 +5877,10 @@
         "abbr": "DET",
         "name": "Detroit Pistons"
       },
-      "status": "in",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910170",
-      "head_to_head": [],
-      "prediction": {
-        "home_pct": 57.5,
-        "away_pct": 42.5,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-20T05:04:38.865543+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 53.2,
-      "revised_prediction": {
-        "home_pct": 60.6,
-        "away_pct": 39.4,
-        "predicted_at": "2026-12-22T06:45:59.452281+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 66.5
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Oklahoma City Thunder",
-        "opponent": "Detroit Pistons",
-        "favorite_pct_original": 60.6,
-        "classification": "Ventaja moderada",
-        "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": 3.4,
-          "for": 114.5,
-          "against": 111.2,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 4,
-          "margin": -1.3,
-          "for": 109.9,
-          "against": 111.2,
-          "rest": 2
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      },
-      "lineups": {
-        "home": [
-          {
-            "id": "4222252",
-            "name": "Isaiah Hartenstein",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 6.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "3133626",
-            "name": "Kenrich Williams",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4278073",
-            "name": "Shai Gilgeous-Alexander",
-            "starter": true,
-            "game_pts": 9.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4683778",
-            "name": "Jared McCain",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 1.0,
-            "game_min": "5"
-          },
-          {
-            "id": "5241364",
-            "name": "Bennett Stirtz",
-            "starter": true,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4684208",
-            "name": "Brooks Barnhizer",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          },
-          {
-            "id": "5174983",
-            "name": "Aday Mara",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          },
-          {
-            "id": "4702384",
-            "name": "Nique Clifford",
-            "starter": false,
-            "game_pts": 3.0,
-            "game_reb": 0.0,
-            "game_ast": 2.0,
-            "game_min": "4"
-          },
-          {
-            "id": "5159925",
-            "name": "Nikola Topic",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          }
-        ],
-        "away": [
-          {
-            "id": "3157465",
-            "name": "Duncan Robinson",
-            "starter": true,
-            "game_pts": 7.0,
-            "game_reb": 1.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "3908845",
-            "name": "John Collins",
-            "starter": true,
-            "game_pts": 2.0,
-            "game_reb": 1.0,
-            "game_ast": 1.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4395702",
-            "name": "Isaiah Joe",
-            "starter": true,
-            "game_pts": 6.0,
-            "game_reb": 0.0,
-            "game_ast": 2.0,
-            "game_min": "9"
-          },
-          {
-            "id": "4684742",
-            "name": "Ausar Thompson",
-            "starter": true,
-            "game_pts": 4.0,
-            "game_reb": 2.0,
-            "game_ast": 4.0,
-            "game_min": "9"
-          },
-          {
-            "id": "5107199",
-            "name": "Daniss Jenkins",
-            "starter": true,
-            "game_pts": 5.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "8"
-          },
-          {
-            "id": "4278562",
-            "name": "Paul Reed",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          },
-          {
-            "id": "4683771",
-            "name": "Ronald Holland II",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "--"
-          },
-          {
-            "id": "4066372",
-            "name": "Kevin Huerter",
-            "starter": false,
-            "game_pts": 0.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          },
-          {
-            "id": "5258459",
-            "name": "Ebuka Okorie",
-            "starter": false,
-            "game_pts": 2.0,
-            "game_reb": 0.0,
-            "game_ast": 0.0,
-            "game_min": "1"
-          }
-        ]
-      }
+      "status": "post",
+      "home_score": 117,
+      "away_score": 127,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910170"
     },
     "401910171": {
       "id": "401910171",
@@ -6489,121 +5898,10 @@
         "abbr": "DAL",
         "name": "Dallas Mavericks"
       },
-      "status": "pre",
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.espn.com/nba/game/_/gameId/401910171",
-      "context": {
-        "injuries": {
-          "home": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          },
-          "away": {
-            "items": [],
-            "source": "ESPN (consulta complementaria)"
-          }
-        },
-        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
-        "news": [
-          {
-            "title": "Dallas Mavericks vs Golden State Warriors Dec 22, 2026 Game Summary",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5",
-            "published": "Tue, 22 Dec 2026 22:02:50 GMT",
-            "source": "NBA.com",
-            "feed": "Google News"
-          },
-          {
-            "title": "Warriors Get Bad News on Stephen Curry, Draymond Green Before Mavericks Game",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWlocVNVMmFreFNLaG5mcldTbDM2VkR3a09GYVFCejJGeURicmhGTUN2WTN2d01QRnBDNC12b3BCS010VDF2VGlBY0poSmpwNWhfTHJ2UmR6bk9kRTQ1R0VNM1BjVHp3QzJ6Nm5CRkE0TS1fano5eEVTNm0tNGZUUWk4VUs5V2JhdEh1WQ?oc=5",
-            "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-            "source": "Yahoo Sports",
-            "feed": "Google News"
-          },
-          {
-            "title": "Mavericks vs Warriors Prediction, Top Picks & Best Bet for Tonight’s NBA Game",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeEUwMzFwY0daWW5IaHd1SXZjbjRjdm9IaUFrcU9jY2d6clFpWHcybFhsWnFNNmJtbmZoZFNTdmduVklLaEVRcVZSTFF4VHBtazQtWV9FVGd5VktidGFSTFl0MnhUdHFTOW42Q3M0TG4wb2lzS2xlRkVMLWM5YjhfU0J5MA?oc=5",
-            "published": "Wed, 23 Dec 2026 00:06:00 GMT",
-            "source": "Covers.com",
-            "feed": "Google News"
-          },
-          {
-            "title": "Mavericks vs. Warriors prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQi04YnVJOENKaFlNR0dLYkVYWGw0YXpuUlIzR05qMGNrS09sdWtSNDk5UzgxQTJ2Y0xMcHlwVVJJVU9nT2FWNmJlSXJFSm9xcUh1aXF0MHNSU0ZRbkV1MWdIRGJFTU9fOGt0VG5BOFJucFo0VzlZM2NQaFpjczUzYWpFcG8zdEIwM0ttN1dscjNKd1NIV2hhNG5BRXpLdmZwRzNVTmp0U1BEdkJTeVV5eWRlazVsZUVKVVF0M3ZYWWxxdw?oc=5",
-            "published": "Wed, 23 Dec 2026 00:51:04 GMT",
-            "source": "CBS Sports",
-            "feed": "Google News"
-          }
-        ],
-        "forum": {
-          "status": "No conectado",
-          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Mavericks+Warriors&restrict_sr=1&sort=new&t=day",
-          "posts": [],
-          "count": 0
-        },
-        "analysis_notes": [
-          "Noticias y foros son contexto, no una encuesta representativa.",
-          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
-          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
-        ],
-        "context_updated_at": "2026-12-23T01:32:13.820753+00:00"
-      },
-      "head_to_head": [
-        {
-          "date": "2026-11-18",
-          "home": "DAL",
-          "away": "GS",
-          "home_score": 116,
-          "away_score": 94
-        }
-      ],
-      "prediction": {
-        "home_pct": 47.2,
-        "away_pct": 52.8,
-        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "model": "hybrid-v2-v3-experimental",
-        "experimental": true,
-        "calibrated": false,
-        "predicted_at": "2026-12-20T05:04:38.865543+00:00",
-        "locked": true
-      },
-      "elo_baseline_home_pct": 48.4,
-      "revised_prediction": {
-        "home_pct": 47.4,
-        "away_pct": 52.6,
-        "predicted_at": "2026-12-22T06:45:59.452281+00:00",
-        "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 56.6
-      },
-      "scouting": {
-        "version": "contexto-v1",
-        "favorite": "Dallas Mavericks",
-        "opponent": "Golden State Warriors",
-        "favorite_pct_original": 52.6,
-        "classification": "Partido muy cerrado",
-        "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
-        ],
-        "home_form": {
-          "games": 10,
-          "wins": 5,
-          "margin": 1.0,
-          "for": 117.1,
-          "against": 116.1,
-          "rest": 2
-        },
-        "away_form": {
-          "games": 10,
-          "wins": 6,
-          "margin": 6.8,
-          "for": 118.1,
-          "against": 110.3,
-          "rest": 3
-        },
-        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
-      }
+      "status": "post",
+      "home_score": 118,
+      "away_score": 128,
+      "source": "https://www.espn.com/nba/game/_/gameId/401910171"
     },
     "401910172": {
       "id": "401910172",
@@ -6625,6 +5923,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910172",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Atlanta Hawks Deal with Frustrating Injury News vs. Detroit Pistons",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGNhY0hBdWJkbXpmTi1rX3NQX3hhVG5fZFlxc20wYkpCUnZMTTlLd0EyQ3ViNE5KNXdqMXlaQTJ3Uko2WFNpcTRFRkpqTW5nRHlxZ2thQ19rNUdlVzJHZVNnOGhwamw0S1JPOWNLZTBSaWExT0w4SkZXcVg1REZ1aERJSTNBWWlKY1BaV1MxU2I5TjZp?oc=5",
+            "published": "Wed, 23 Dec 2026 02:08:00 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch Atlanta Hawks vs Detroit Pistons NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdHBWQnVfdjMzQUViZFlmNlJWRl9BMlVybkZjclgydkozU0YwSTJ1RHZLdUxpQzJkWmhLby1OR3otMzJ5STBHR213Q19meTlQTXRyMXRkc1JCX3daeGdrVGdMdk5uWDluOUptWklkd0VrSml1QVlYd0o0cTV3MndkRWdRY0ItQi0tc1hMY2ZRVjhCc2NDNV8yNjNRQ0RCMnF6Vkh2d1BkZkRmeVZ2aEwzMjMwUW1TSFp1ck42Wg?oc=5",
+            "published": "Wed, 23 Dec 2026 01:51:02 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Pistons vs. Hawks: free picks & statistics 12/24/2026",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckdpMVgyalBCbmNXUE03d0Z6V1E3MUI5R0hUMEJ0eloxUEJISGJGWkZ5NWRTbFFpYWhNUV9LemlPWlgxek9NUEh6Yk1taDJvQTZVYWtXaWVYZkQ0MHV3cnRpdnZOYW85QkpFNVY4dzRxN1ZYMHpiNmpTUlgzUkpUa1ZPQUZOLWhwZ1dRMXFlaUZUcDAtYjlrc0RialF5N05i?oc=5",
+            "published": "Wed, 23 Dec 2026 02:47:35 GMT",
+            "source": "RealGM",
+            "feed": "Google News"
+          },
+          {
+            "title": "Shai Gilgeous-Alexander, Thunder look to build momentum against Detroit Pistons",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1doWWpTdUlzQ1dUX25reWQwOUZHS01kUG9iZ2E5V3JSTmlwT01qdHJkMzZwMS1EcEw2cG9PaUdBT2drQUFXaUh2cE9UN1pVUC0wTHNnWFhWbjEwdWxhQ3dOdnBtYTVQLU9XbEU2TzZaNm1KMW1hZ2VwNFRGakw0MkhGR081UmN2Qi1MY19ad3ROMno5cmFLQkVHLW8?oc=5",
+            "published": "Tue, 22 Dec 2026 23:01:10 GMT",
+            "source": "News 9",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Pistons+Hawks&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:40.339173+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-11-22",
@@ -6646,22 +5999,22 @@
       },
       "elo_baseline_home_pct": 64.0,
       "revised_prediction": {
-        "home_pct": 58.6,
-        "away_pct": 41.4,
-        "predicted_at": "2026-12-22T06:45:59.452281+00:00",
+        "home_pct": 57.6,
+        "away_pct": 42.4,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor rendimiento ante sus rivales.",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por ventaja de localía y mayor descanso.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 60.8
+        "elo_baseline_home_pct": 60.5
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Atlanta Hawks",
         "opponent": "Detroit Pistons",
-        "favorite_pct_original": 58.6,
-        "classification": "Ventaja moderada",
+        "favorite_pct_original": 57.6,
+        "classification": "Partido muy cerrado",
         "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
         ],
         "home_form": {
           "games": 10,
@@ -6673,11 +6026,11 @@
         },
         "away_form": {
           "games": 10,
-          "wins": 4,
-          "margin": -1.3,
-          "for": 109.9,
-          "against": 111.2,
-          "rest": 2
+          "wins": 5,
+          "margin": 0.6,
+          "for": 113.4,
+          "against": 112.8,
+          "rest": 1
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -6702,6 +6055,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910173",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Charlotte Hornets vs Orlando Magic Dec 23, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85TkRnOXNQOE91VzB5cl9TM2t6NWpzSm9UWWNYRC1kTFdkT3kwcUo2VWwzOElNZHNuczFGNUxwZ0ZIaW8zeXlNbU9pQ2pGYWR6T0lmY3ppV1hXUQ?oc=5",
+            "published": "Wed, 23 Dec 2026 04:04:50 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Charlotte Hornets @ Orlando Magic: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wWTJnUVZXSGZJSjBWLUd4UkgxRDl2Qmp6bHhfMHZST0JRd3dxeXE5NEN6M25NQk9pUWw5SFFpV2UwZjVPanlmem1aZU1GZl8xalF2bVQ1NmtWYTZuczNZcS13SlRLNmZZOUp6X3lrb1VFY1g2XzJMcUdqYUM?oc=5",
+            "published": "Tue, 22 Dec 2026 20:55:39 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Injuries: Franz Wagner, Moussa Diabate and more ahead of Hornets vs. Magic",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTRmY2QyaTJrcDVIYTRYUThwYWtaYnhLNjlocXRXelNzUlJlMlJPYWNiU3pDS0NqRzd5a3h4M0FlQnNha210UGUwZktkZkp5WXpkd1g1VGNseTQ3NXJZZm5abnlDNVVvY3RiRkk5X0cxOXJySnpFYlhaU3o1VW1pWWFuYnNoVDY5aTdNS0RCMWRLU0hZa3BFLTZWTGN5YlY1cWN4M09fZFZKWjRBZXBuWThQWE1WZWtJZ0kyTjF0N1dfbHYzNGlZMlhlR0Z4TFBURXpGcE9JS18tS0lC?oc=5",
+            "published": "Tue, 22 Dec 2026 23:15:00 GMT",
+            "source": "Rookie Wire",
+            "feed": "Google News"
+          },
+          {
+            "title": "How to Watch Magic vs. Hornets, Injury Reports and More",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjZpN081blFXdzVnbVViVVBNSDhwbWhwTlF2c0w3c2FhdEt1bGdsM3J1dDhSaDd0MXlhdEVyZTd4NjZLdDZsR251WFlUWUcyZnRtRmJrQnRXZkNDS3Fid0VZaHo3MEpiczhmOWxqZ29aeC14ODA4SWpyWkYtdldUeENxRUlBQ3JEOGc?oc=5",
+            "published": "Wed, 23 Dec 2026 01:58:00 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Hornets+Magic&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:41.202718+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 63.3,
@@ -6715,19 +6123,19 @@
       },
       "elo_baseline_home_pct": 71.5,
       "revised_prediction": {
-        "home_pct": 64.3,
-        "away_pct": 35.7,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 65.0,
+        "away_pct": 35.0,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 65.6
+        "elo_baseline_home_pct": 66.7
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Orlando Magic",
         "opponent": "Charlotte Hornets",
-        "favorite_pct_original": 64.3,
+        "favorite_pct_original": 65.0,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -6771,6 +6179,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910174",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Toronto Raptors vs Washington Wizards Dec 22, 2026 Play-by-Play",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pdHhURVhZdE1tVEp1QXE3ZHVNZU5CMXlEOUpxTHh5QlZ1TWxRd1NBU1dfYk81eFFYOEpEXzFVVWltWlhzZl8xVXZsTElmSVgtX09EQ2VUS0VOcXpfM3dxMjFNbm56THpRZlVF?oc=5",
+            "published": "Wed, 23 Dec 2026 01:41:48 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch Washington Wizards vs Cleveland Cavaliers NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDRyaWV3NFVmVXhkVUtxaUZxRjBUeDZPNlkzVi1NRUNBUDFkVmhBSUhoaXVieFZEQ0dyV3pxTXo3TWJ3RWxra09wWlJycjlKQzktREo4UmdyWW01VlRFZ2k2YzlRMl9Zakp1OUNUenVudXdDY3pqbnRzTWM5dTkwWVpKdHpIaGZYek1FZEJpTmtva2FHWlM4Ti12dnRfMlRxS3ZWb1pUdWF4bkMzUVhaMEpFWXY0cTdzcG9mNkRBX3FTWHdaV1VpOQ?oc=5",
+            "published": "Wed, 23 Dec 2026 01:51:01 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Cleveland Cavaliers @ Washington Wizards: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjhLUVhyRUZQYjN4RkhKZlpxTUdkUmdRc1VtUDhwbWoyc21JbGNXZnZXZEtmYmViZXo3dlU2N0lnRFpvWmh0cVdhalBvSkNoYllmODFRb3U3QTRqLXg3azlVcUhRa1dPVGczMTZKR3JEQmRWYldqNjZ0T3VnSHVqYmtNSHZEQQ?oc=5",
+            "published": "Tue, 22 Dec 2026 03:00:43 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Cleveland Cavaliers vs Washington Wizards Preview & Start Time — December 23, 2026 | SI",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MWWZBTlhNTFd4NzVuWDJ3MkQ4dU52XzZ0Ym9pNUhhUWtGRS16eEVRS19JY3RNYVBYVGhmakc0LXZfX1BDUlRfd1YzR05yUnRsUGQ3ZThONVhNdGhIWXhCRjRaN0VrNzdzam95SnJrMTJMM0c2Umx5ak9n?oc=5",
+            "published": "Wed, 23 Dec 2026 05:02:16 GMT",
+            "source": "Sports Illustrated",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Cavaliers+Wizards&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:41.721915+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 43.3,
@@ -6784,30 +6247,30 @@
       },
       "elo_baseline_home_pct": 53.1,
       "revised_prediction": {
-        "home_pct": 42.4,
-        "away_pct": 57.6,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 41.8,
+        "away_pct": 58.2,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y anotación reciente. Señales V2: Ventaja por mayor descanso y mejor rendimiento ante sus rivales.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 24.6
+        "elo_baseline_home_pct": 24.2
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Cleveland Cavaliers",
         "opponent": "Washington Wizards",
-        "favorite_pct_original": 57.6,
-        "classification": "Partido muy cerrado",
+        "favorite_pct_original": 58.2,
+        "classification": "Ventaja moderada",
         "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
         ],
         "home_form": {
           "games": 10,
-          "wins": 3,
-          "margin": -5.4,
-          "for": 105.7,
-          "against": 111.9,
-          "rest": 2
+          "wins": 4,
+          "margin": -2.8,
+          "for": 106.4,
+          "against": 109.9,
+          "rest": 1
         },
         "away_form": {
           "games": 10,
@@ -6840,6 +6303,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910175",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Portland Trail Blazers vs Boston Celtics Dec 23, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80QldVY0xGOF9KazFRUERSbS16ZzREUVRRV2xzbTFlZlRTNEttZEc2WHU4dUd0dHJPUV9BTHhYaTNQdWpNLUp5dlRJMVNmVzZGbEhWZ3pQczZUQQ?oc=5",
+            "published": "Wed, 23 Dec 2026 03:14:03 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Portland Trail Blazers @ Boston Celtics: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWJ0enZWc1VWTWszdWhvZEJZay1WM1MtZUtYUFRQWUFJM3E1M0l1NXlGOEVRRl83emhZQkRMVWt2U0NSNEpoQ0pvbWVfOGVxS2RDVHAyZlBmY00yU3NrNEtZSU5LdTRORmZYSzcxV0ZNdnNXRU9mVnROY2k4MUtaVVItb3A?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:46 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Portland Trail Blazers @ Boston Celtics Odds",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnYwbGg0M3dfcmx5S1NvZHoteXhsai1HMTZrNGl5VUNOdFUzdnNhS01uM0h4SlFxNEx4dlRQWldJVEdxeGJWMndveEhiNkVGZkxrUlFxa2ZhbG5TaFV4NHF2dG9WLUN5TXZlRXo4S0NEMklkOE95RDM1bkczNzlvRTBGVVIzT3pPa3k2dG5HRUtfeDVFMEp2UHhR?oc=5",
+            "published": "Wed, 23 Dec 2026 00:12:31 GMT",
+            "source": "FanDuel Sportsbook",
+            "feed": "Google News"
+          },
+          {
+            "title": "Trail Blazers vs. Celtics Time, TV & Stream – Dec. 23",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNlE5QmtaUzY0Z2xsc3dIV0k4d3Q0RUYwaG1MSGtEN3JjUkNHRWpXM0tOMUFCRXNCSWtfZF9MbVhzczc4YTJVS3hEUkwzUHFIcmhBbzY1VXBKcWpWOGxoWGtTT1FfUk5SM3RScHIxYVpDaWhhT2NXNEVrMENUZUZpY3h2Xzg2VERLZWxKXzMxc0hSME5URmpBZDI2MHhwSGc?oc=5",
+            "published": "Wed, 23 Dec 2026 01:13:22 GMT",
+            "source": "Rip City Radio 620 Portland",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Blazers+Celtics&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:42.278079+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 71.8,
@@ -6853,19 +6371,19 @@
       },
       "elo_baseline_home_pct": 69.8,
       "revised_prediction": {
-        "home_pct": 75.0,
-        "away_pct": 25.0,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 74.6,
+        "away_pct": 25.4,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 73.8
+        "elo_baseline_home_pct": 73.3
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Boston Celtics",
         "opponent": "Portland Trail Blazers",
-        "favorite_pct_original": 75.0,
+        "favorite_pct_original": 74.6,
         "classification": "Favorito estadístico",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -6909,6 +6427,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910176",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "San Antonio Spurs vs Brooklyn Nets Dec 23, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pbXJqRzZkR2ZDcTFxS3RQNXY1UlJVNGhlc1c0QmZlTTlYX1M0R1RGOVQ5WWlXVDQ1ZVdYUWpKWG5BV0s1UFp3MEVtdHpuMFZwcXdEcHhSTlJ4Zw?oc=5",
+            "published": "Wed, 23 Dec 2026 02:23:55 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "San Antonio Spurs @ Brooklyn Nets Odds",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVndMN0FNaGNwanJsV2lpRy01NEZISXA0NmJkMWtOYVFBOFV5aTdmcXNUcTdUUU95UTZMSnFaN0RVMnptNkJ6WkptZ1ZzRGtYa2ROODRISDMwamRoTTZic3FLbG5JdHRERG81NS1vMUp1MmxyOWpPVjVIZHJReDRyN2hnZlFUeVFIMzdJZDN6VUswUQ?oc=5",
+            "published": "Wed, 23 Dec 2026 03:47:12 GMT",
+            "source": "FanDuel Sportsbook",
+            "feed": "Google News"
+          },
+          {
+            "title": "San Antonio Spurs @ Brooklyn Nets: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fVmVXcFprajdQSVBQMGdOUHhnTlc4NUl5TEJua01TX2RFV1hJcG1EMDd6ZmxDa0xjRDV3bGZUNzluZ1hzaHBLNHdPN25zWFNSV1pvNm45eDlnQjE5VU5Bd194Z3hLVFFlVHBEVGVXUkdCU3B4aDk4MGk5Rmo?oc=5",
+            "published": "Wed, 23 Dec 2026 00:43:29 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Spurs vs. Nets: How to watch the game, who's starting, who's out",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZwMVFuZlM2VnVDcklYQ3ZJeDNlVGMybEFzZHpJSHFkTVVHT0JTSG5OaWFjNjdIQ2U4a2syLVJyX1FkZEhYVjhLd1JOajg2ZFRidk1xVXFpaFJiWEJBdFNTUC12S1B0MmFXcFpTUnR6cHRiQmw4NkFaSnB5WWJoMHozam5vNDExYTFoQ1FvZ21rNGtfd2RiZWl1cw?oc=5",
+            "published": "Tue, 22 Dec 2026 17:31:15 GMT",
+            "source": "San Antonio Express-News",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Spurs+Nets&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:42.764524+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 27.5,
@@ -6922,19 +6495,19 @@
       },
       "elo_baseline_home_pct": 36.3,
       "revised_prediction": {
-        "home_pct": 29.4,
-        "away_pct": 70.6,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 30.2,
+        "away_pct": 69.8,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 14.0
+        "elo_baseline_home_pct": 14.5
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "San Antonio Spurs",
         "opponent": "Brooklyn Nets",
-        "favorite_pct_original": 70.6,
+        "favorite_pct_original": 69.8,
         "classification": "Favorito estadístico",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -6978,6 +6551,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910177",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Bulls’ Norman Powell still with one more opportunity to torment Heat",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa084bGJ2SlJRQzNRaXh0cUczWUhJM0NpbWJaSU1rbFM1N3p6SmVITFE3Wm1QUVhUWkZVbzhkZ2hLYWh0ZmtiV2pDLXllTVA0UjFoLVVwSHZoMWpqdDRhd2E0Zm5kX0JnVGxvOW52Nkh5bjlFSU5pV00wRDdMM2lEaC1ERWtPT1FMNDdqb0FhYThVTjhORzFJdU16WWVhRGd0OXpOS05OMWVFejZ5?oc=5",
+            "published": "Tue, 22 Dec 2026 22:34:10 GMT",
+            "source": "Sun Sentinel",
+            "feed": "Google News"
+          },
+          {
+            "title": "Bulls Change Caleb Wilson's Status Before Heat Game",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMy1Samg2VUl6dURJOGg0d0NFQ3JQMDZVZkJCWjdjWUF5RWZucjJFQTU3dUNJYnZlMmFGMWFQSGRaeElIRFNrczNSZEFkOV94dnYxQXozaExLTXBjRDZjQ09YRW1SbUZMWWtxT25XbWtPZHliaENtQmhHTTNCSmNILTZZN2tsNmRxRXVaLUtJdw?oc=5",
+            "published": "Wed, 23 Dec 2026 01:36:02 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Chicago Bulls vs. Miami Heat: Game Highlights",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSMktXZDhTUTluMkJIaWxKREQyZ2xQVk9qRzZvWWF1cGlIME5CQ1p6STJFMUZrbmtkNE12dk5PY2hiY1FLQUlCRDFzdG9NWFNHYnd3SVpaUWFhZEdqeDNaUlNGRkhZalNOdW90LXh3?oc=5",
+            "published": "Tue, 22 Dec 2026 03:25:39 GMT",
+            "source": "ESPN",
+            "feed": "Google News"
+          },
+          {
+            "title": "Miami Heat vs. Chicago Bulls - 1st Quarter Highlights",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDFCZUdjUlJoeUFlYzVIX3VtS0hJTWJydUpBTVptdmVxMFhESjNoUW9kYjRTazJpNkxuQUJyUS1jYlBoTkhLZFFKS1pJTjV6WWVSaE11dl95dFVnRm9iY3d5Z041Qld5eEc1cDh0RDA5NHU1c1pKYi11WWQ5UWVWX0twWjVXdjU3SFU1Vg?oc=5",
+            "published": "Tue, 22 Dec 2026 05:33:04 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Bulls+Heat&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:43.556663+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-12-21",
@@ -7062,6 +6690,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910178",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Utah Jazz vs New York Knicks Dec 23, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42RUZDdEhBbW5fNThBcm9GelFFaWpFSk0wOXlibnpxUkZmc0g5eHg3ckYwTF91ZE16NHZ6amhuUnZldzV1bXdJekZ1UWhuN3hrd2YyNElUd0EzQQ?oc=5",
+            "published": "Wed, 23 Dec 2026 05:02:57 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Utah Jazz @ New York Knicks: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5ZzVZeVE3RnVUTEg4QU9mSk1qUGZYbHpZd3BsYlZEODkyM054c2xpcTdaVUVNYVRWRW1GVmctbXBTOXFEV0Q4cWxPWlA5NllpeFExYnFNSDg5UVExNm9Xb1ZsTG9mS0RBQ1RQUFRWZHNYaFdy?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:44 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Utah Jazz @ New York Knicks Odds",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUl3dFVndzlRN0llRjNEeXBSWmY3cUVHdzVkSFdnbW9ocUFPZ2hpUjliTWt1NTdGdU5EdzYtVlFiYUdmRkJNSk5UOEhRSkV1eEJWRUZadEgxbVJGalI1cVhOTkRkTzJYdUFMMDg4V18yMU4tbVY2MjB3TUh4VWRoR2pTZUJHMG8?oc=5",
+            "published": "Wed, 23 Dec 2026 03:57:43 GMT",
+            "source": "FanDuel Sportsbook",
+            "feed": "Google News"
+          },
+          {
+            "title": "Utah Jazz vs New York Knicks Preview & Start Time — December 23, 2026 | SI",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zMTNETVZCczBmenB0T0E0UG91TFhVZXM4eEZhNDdNNnFXLS1xUzNSZEJzTW5TRi1EOWh4RGhFWDFRTEhhNDVUbm9sSU8wOWlsLXN3cGFzVElDLXlnaXhzay1jTnpJSVAwWnNaaUFZZU9NZw?oc=5",
+            "published": "Wed, 23 Dec 2026 05:02:18 GMT",
+            "source": "Sports Illustrated",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Jazz+Knicks&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:44.169831+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 75.8,
@@ -7075,19 +6758,19 @@
       },
       "elo_baseline_home_pct": 69.0,
       "revised_prediction": {
-        "home_pct": 72.5,
-        "away_pct": 27.5,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 72.1,
+        "away_pct": 27.9,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 89.7
+        "elo_baseline_home_pct": 89.4
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "New York Knicks",
         "opponent": "Utah Jazz",
-        "favorite_pct_original": 72.5,
+        "favorite_pct_original": 72.1,
         "classification": "Favorito estadístico",
         "observations": [
           "El favorito llega con menos días de descanso registrado."
@@ -7131,6 +6814,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910179",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Houston Rockets vs Philadelphia 76ers Dec 23, 2026 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zamxudDdwMkJpQ0hsaWVzenJRaUJDcjhRd3paWnc5ZFpLbEhKcUlEbmR1NUNnUDREUHJXN1Z1akN4eFZqQkQtLWlXOEtoTHExZ09PRnRMVDhMUQ?oc=5",
+            "published": "Wed, 23 Dec 2026 05:03:03 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Houston Rockets @ Philadelphia 76ers: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JKaEZvTDF5ZkZOT1lNSHJpYjFyeDdLdjNiVXpvRzFLdmRwM01fNkZWcFQ0ckpMZEduWHdLUEphM2NYcW5EcnNXQmJHV25TSjBIUmNFZVprR3BRbmFXa3E3Y0c4bWhnQ0pCTVg1TF9mVHlSWmVpN1F5U0R1RzB3Vw?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:39 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Houston Rockets vs Philadelphia 76ers Dec 23, 2026 Game Details",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUhyR0lQTUluQzJhQnhSdVlZdW5uUUtPUllUemt1R0ktT2VXYkNJeG1ZNElpUTBoTzBYTG95T2dqazNRd2lESlRudXl1V0xFeTJQYWNUemR0NjVWcTV0XzJHRmNNVXRDLVBjQUZhWDF5WXBUU3hkSmdwcFd3RWxXRFVFTEE3SU5sNGlqTmlTMkI?oc=5",
+            "published": "Tue, 22 Dec 2026 19:29:09 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXRrbmtOYmxLTlhxRDNMWlJWTzI5MDNqOWQ5T1F5T1Q4THRKcThITGNOU1lITkVHbGE2LXNDTEk0cmIteGtUNEhaSzBVck44YVd1a1lvcmhhZmItTURMLUNTTjlzMlgyQlNQWV9faUxVWWFkM09HZEptMFhmdGp0OFFPaDFpUk9VU0l5cE9NVzZzZw?oc=5",
+            "published": "Tue, 22 Dec 2026 22:37:21 GMT",
+            "source": "ESPN",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Rockets+76ers&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:44.752977+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-11-28",
@@ -7152,19 +6890,19 @@
       },
       "elo_baseline_home_pct": 49.8,
       "revised_prediction": {
-        "home_pct": 36.6,
-        "away_pct": 63.4,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 36.3,
+        "away_pct": 63.7,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor margen de puntos reciente y mejor rendimiento ante sus rivales.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 46.6
+        "elo_baseline_home_pct": 45.9
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Houston Rockets",
         "opponent": "Philadelphia 76ers",
-        "favorite_pct_original": 63.4,
+        "favorite_pct_original": 63.7,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -7208,6 +6946,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910180",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Toronto Raptors @ Memphis Grizzlies: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IRWtWWFNaNURaWnZjMHhnZzNLc1pwM2NuSWtGenpXcUNPWFZnVlpHWHQxRDNzazdhZU1KZHVMNk1ZalMwOFlQOFdzR2NlbHVzUUtYaVNmaWZxSzFiQ3ZVc3BUb0dkSGNfTWVpTFhNeUM0OW5saWxnZFZxTjFGT2M?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:32 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Toronto Raptors vs Washington Wizards Dec 22, 2026 Play-by-Play",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pdHhURVhZdE1tVEp1QXE3ZHVNZU5CMXlEOUpxTHh5QlZ1TWxRd1NBU1dfYk81eFFYOEpEXzFVVWltWlhzZl8xVXZsTElmSVgtX09EQ2VUS0VOcXpfM3dxMjFNbm56THpRZlVF?oc=5",
+            "published": "Wed, 23 Dec 2026 01:41:48 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Raptors vs. Grizzlies (24 Dec, 2026) Live Score",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tcEZVTHM2LU9LWk03NF9BaS1Pa1dZaXNwc0lUaVlHUUtYT1lRaVdaN2IwZERHZThlb3dieHladzdjdi1XdmxaZTREVnNzeHQydHY3RDBSVTlUNnF6M2xRdQ?oc=5",
+            "published": "Tue, 22 Dec 2026 13:51:03 GMT",
+            "source": "ESPN",
+            "feed": "Google News"
+          },
+          {
+            "title": "Toronto Raptors vs Washington Wizards Dec 22, 2026 NBA Blueprint",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjREFFV1pxdGpxUHMxb29JRnhIQzVybEZNNENnaGFzd1JQek1rUFZCaE9pVzBHdDdEcnl0OTdIalRqMVZ5YlRYaTNyU0ZSU3pqZHdzcVJCNF9ncnNlamQxSHlIWGkzUkk?oc=5",
+            "published": "Wed, 23 Dec 2026 02:55:57 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Raptors+Grizzlies&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:45.317944+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-11-09",
@@ -7229,19 +7022,19 @@
       },
       "elo_baseline_home_pct": 66.7,
       "revised_prediction": {
-        "home_pct": 54.5,
-        "away_pct": 45.5,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 56.8,
+        "away_pct": 43.2,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por defensa reciente y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 50.3
+        "elo_baseline_home_pct": 50.2
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Memphis Grizzlies",
         "opponent": "Toronto Raptors",
-        "favorite_pct_original": 54.5,
+        "favorite_pct_original": 56.8,
         "classification": "Partido muy cerrado",
         "observations": [
           "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
@@ -7256,11 +7049,11 @@
         },
         "away_form": {
           "games": 10,
-          "wins": 5,
-          "margin": -2.2,
-          "for": 109.1,
-          "against": 111.3,
-          "rest": 2
+          "wins": 4,
+          "margin": -3.3,
+          "for": 107.5,
+          "against": 110.7,
+          "rest": 1
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -7285,6 +7078,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910181",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Minnesota Timberwolves @ Milwaukee Bucks: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTc5bjh0Q3p1V2pldm85aEZFaWNKdERXZ2V3blVabTVNYzFFR2xUalVCVEFUVHRRUU9nUThNd18wdjJ4YVRiOG94VkFSaEE5Q2d5MDVzVVhQbUY0V2E0c2ZnSERrUWs3X1ZLWE1RZXpINERDcnlSNFBqYVZJSWtkTzBSUjNmQQ?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:44 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Minnesota Timberwolves @ Milwaukee Bucks Odds",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2dUbmdORWRmYU1KUl9DcXIyZXJLVmktYXNhN0NyQ1BMb25ZcXB6bU1meVhETmRoeHJJZkdkU0VsNldvYl85YjVjc3prZGR6VmFlNTdLS3ZJdnFQN2g5eVJpZi14bU5LSVU2OUk5M1pIeTdMSWRPdmlNZm9wZy01WFpLLVZiSk5VSVRnNGZ4N2p5bG9jUWlXNW12UQ?oc=5",
+            "published": "Wed, 23 Dec 2026 01:06:24 GMT",
+            "source": "FanDuel Sportsbook",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch Milwaukee Bucks vs Minnesota Timberwolves NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1VuSzNDZUc4d2l4NXpkbWJteFhwUnRUb2dIeVd0Q18ydkZRYXVLeVBTX2E1X3hvZmJ2OVZLYjZDUHUyYVhFSTlhd2JKQ29HY2luZXJZRHRjN2tYTzRsRXRDbG16TEV5TFdDZFU3V2JLMmxHajRhZjdFSmJGRzhxeVZuZWl5OHRYOHVrV3kxM2h2djNPSXpnZVVybFliZzM4SUZZQl8wUTFRNlBDTzhJTHVpZ0NIcnBNRnNENXEwUDZKWlBDaWt2Vw?oc=5",
+            "published": "Wed, 23 Dec 2026 01:51:02 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Minnesota Timberwolves vs Milwaukee Bucks Preview & Start Time — December 23, 2026 | SI",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Rb0EyTi0tNnNMWjI2TU5DODdMaFlKc09OQ2phN3ZsTXo1b21BRXZueVEyNEJtMklvSWNseGRVMEJydnRMeHFjQ0RjT1VkWFRra1NNMk5SWXNnMndMdVhIc21kYlpFdU01M2IzM1dkQlc0SzZZOTh0NXB5MA?oc=5",
+            "published": "Wed, 23 Dec 2026 05:02:17 GMT",
+            "source": "Sports Illustrated",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Timberwolves+Bucks&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:46.778606+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 28.1,
@@ -7354,6 +7202,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910182",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Oklahoma City Thunder @ New Orleans Pelicans: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0xpT1VJV2wydl9nSTlHMVllLUV0QXhPdklwUXJ1TUdvVFZDOGI3YS10SXFrbEtlOWdSbWdLc0p0OEhQSzY4VC02eWVqMk9IQ01JQTRqTGFqTEczc3czMmVGUXJfcEd3R0hQZkF3R21rd1RMYjJBRWdEMkwtbUdnM3ppcGFLc1VOeExN?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:27 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Detroit Pistons vs Oklahoma City Thunder Dec 22, 2026 NBA Blueprint",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03TnQ4TVdSNTFpNnd5ckNpNHZPVlAxT1poWmhMbEFhVkdQQmp1UFpSNUluWWszdEw4S3Awb25hVDV1T2d0SFB6TVo3dGNkTWJVWkVFQXR4UFVhTmFEOVljaFBCOTZYOWM?oc=5",
+            "published": "Wed, 23 Dec 2026 03:56:06 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Oklahoma City Thunder @ New Orleans Pelicans Odds",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFgzSms1SG5xOEZVd0xsTmlqalllMFdvZHZrcnNqbWJBdEZETm9mbXpnT3BIaU54NVlMVklqRUZ0MWEteXVGaHE5clJPNHo4cmxKbm1vUV9FU2g4bXQwbkJDUk41bG8tUnZBWU1SY0xYSVh1ZHR5T2dtREpxLXJmTTZQaDVLUHlOYWtOQ282dlNReDBHV09vXzhCcElFREpz?oc=5",
+            "published": "Wed, 23 Dec 2026 04:16:48 GMT",
+            "source": "FanDuel Sportsbook",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch New Orleans Pelicans vs Oklahoma City Thunder NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQkpTLXdVVkY0M0lBMUlDaWNhUEZ2SGVaV0daZDB6NTFZNElaQ1JmbzVvalM3RDVGNDNtMTlMbmFfc2h2TTZrSVJJNXhZZi0tQVlnZFZTOHpjNURpaXg1S1BVVi1GVzg5MFVjX3BEQkpHTXdsaGlqTW81TzhnU2ZOLVhFTFlWVHFGdE1aQzQ4X0VKaXVGUDhRN3RFUEZXWE05V2xiLUZlUEUyQkg4U25JZlFtQ0hvSEtrNlVQZHlBTEZ3b3Vhclc5QlhXc1I0UQ?oc=5",
+            "published": "Wed, 23 Dec 2026 01:51:02 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Thunder+Pelicans&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:47.417216+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-11-20",
@@ -7375,9 +7278,9 @@
       },
       "elo_baseline_home_pct": 41.6,
       "revised_prediction": {
-        "home_pct": 29.8,
-        "away_pct": 70.2,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 32.5,
+        "away_pct": 67.5,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "source": "Recalculado con resultados disponibles antes del inicio",
@@ -7387,10 +7290,10 @@
         "version": "contexto-v1",
         "favorite": "Oklahoma City Thunder",
         "opponent": "New Orleans Pelicans",
-        "favorite_pct_original": 70.2,
-        "classification": "Favorito estadístico",
+        "favorite_pct_original": 67.5,
+        "classification": "Ventaja moderada",
         "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+          "El favorito llega con menos días de descanso registrado."
         ],
         "home_form": {
           "games": 10,
@@ -7403,10 +7306,10 @@
         "away_form": {
           "games": 10,
           "wins": 5,
-          "margin": 3.4,
-          "for": 114.5,
-          "against": 111.2,
-          "rest": 2
+          "margin": 1.3,
+          "for": 115.2,
+          "against": 114.0,
+          "rest": 1
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -7431,6 +7334,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910183",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Indiana Pacers @ Phoenix Suns: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9adGpxSTA4eGVhbFpIM3RUSjR1aFRZdkJjWjl2OGdNc24td3pJcG1hMnMwZmVTSzRucmZ0SnVDNDUzbC1uY0F3emVYLXFYRTVOTWhoZmw2NVp5Wk80OEl6WnJGbkJMcF91cWR3LUFBNE1xM3NxcFVF?oc=5",
+            "published": "Wed, 23 Dec 2026 03:01:46 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Indiana Pacers @ Phoenix Suns Odds",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGFCM3JfeENibndVVEd1cmZ6VTYwQTRYckVzTnEyWm9yZG9McFpvUWhQOHRhMkdVdHFweEdtVnNvTi1hcXYyUTBvRjlTOTZuZnhuVXpfZU5MazA4a2tyVkQ3Y3d4R2JYRjh1U3JyVEtfZEFYSUhoYnBfdW82SDR3LUI1RGJSVEZHZ0pRSQ?oc=5",
+            "published": "Tue, 22 Dec 2026 23:08:02 GMT",
+            "source": "FanDuel Sportsbook",
+            "feed": "Google News"
+          },
+          {
+            "title": "Minnesota Timberwolves vs Indiana Pacers Jan 2, 2027 Game Summary",
+            "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNVm8zVXpyejAyY3BramxKZjJOeUV5NGJnVXdpbDZRaXI2SzZMYzVJNnVkMUlibDN0WXNxZ3FlZk9QWFNPSWUxaEFzaWMxRHVVVy02bGF4d3IzcjJHVDlZVUJiT1NlZ2lsMUJQNmVOQkJxMm1KNDkwUmZ5XzF1QWYyWndpRDg4RDZWenVpRThmczY0MjczTXhudVg4RUdwcDBoem8xVEhuVktBSnZtR0JBZG5fSlFwWVFkZHZCaTJDOXlFTUxLVXM1aHd2S0NjOWlSV0ZtZm9sSWloRnNIOE9LeTdDdWxzNWw1ZXdITFc3VzdxUXZMWEdIa1A4bEVBLU4weVhaVW1fM2VTMlAtYUtGMkd1OURyVkx6Szlad1hVZzJWWTBteUpXZnQzakVJSjVhbnduanFaeUdOZXZmNTU3cFdEbzFYLXhsemdpUGVvR1dzT0UtcnNhMGxZVDN2d2hVc1JfbUg5dWlqbW1pbEh3ZVFkM2RpRXUtNmtqRkxPeU9xczdlazV2MmJmdGpTMTg2c3R0MlNwMEJvUDVHUk1kODhXeXJDSzRKbzhDY3VtemNibjNQenU4UG5RUURBYk5HQ1J0cE9lczJHYXRtVUY3S0xENEd4bDVSLTVGSmlkcmxBS1djdE9TUjhhclpkdkNLeHA5Yjl2enVQTE1xUDZOSk84dERfVnlXdklpRHdBbzdpN1J1UURUZTFteVltbUJTS1MzTzcwOUFXSERnV1E?oc=5",
+            "published": "Tue, 22 Dec 2026 23:18:58 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch Phoenix Suns vs Indiana Pacers NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQkI0RTZ2NXJoamRUUk1rWVBSUThudGVWTXJMcnkyc1BlWWk1TjFwU29mcjRQczNrTHltUExhZElqWksxdlc4LU5UcWdmSklybDRBOXk3N0pyMWNHUFoxM1E0RUtQTnhHMl9xV2lZNVloVjRrNWFFNVB3ZTVUMkNXVXVkMUE5bzNEUmlKUEhsNW1XU2duX280RUdRcUJNSXk3aTZnckNzakZsc1BIMjA3a2RDWV9LRGI4bVE?oc=5",
+            "published": "Wed, 23 Dec 2026 01:51:02 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Pacers+Suns&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:48.939351+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 57.0,
@@ -7444,19 +7402,19 @@
       },
       "elo_baseline_home_pct": 60.1,
       "revised_prediction": {
-        "home_pct": 61.0,
-        "away_pct": 39.0,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 60.0,
+        "away_pct": 40.0,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo. Señales V2: Ventaja por ventaja de localía y mejor rendimiento ante sus rivales.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 74.9
+        "elo_baseline_home_pct": 73.9
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Phoenix Suns",
         "opponent": "Indiana Pacers",
-        "favorite_pct_original": 61.0,
+        "favorite_pct_original": 60.0,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -7500,6 +7458,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910184",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Nuggets play Lakers on the road",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jSnU2bFQ5OHJtZ05RRUVjRkZBQjIxT05iUUlrLTFVUGg2Q2JnV3psY3VwVFNtemFwaDFlWHlQbnRadERIU2VZNlQ4VDNoaGZySXpybDZ0dVNtX0ZHZ1l5YXZzS1hOd2dNRHhsQ2N2RFkxUQ?oc=5",
+            "published": "Wed, 23 Dec 2026 05:52:00 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Nuggets vs. Lakers Injury Report: 1 Player Ruled Out",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjhjMmJuLWo2TjZFZ2xGU2FzUTV0R1B6bjJBMldCZGpRM3J6V0NhU29TU0JkZlE2eGMwZExMYU5ra3dRU0hKc1Q1ZEQ3Sk5hR2h3dTVBMjdaSWdvNHpqd0J1OFlYS1NIZExTQVJxTTNTLVJod2VVX3JidDJOV1ZDRTEwQ3lfRVREZlp4Tw?oc=5",
+            "published": "Wed, 23 Dec 2026 01:10:00 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "Denver Nuggets at Los Angeles Lakers - NBA Game Summary - Oct 16, 2026",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUdKM2VyLTBsZUNRREt0NFQ4RGdqSVVUTGV6bjJ5NVhFZndMSW5sdHRMQTdVcXRDZWl5YTNCb3VDV1VnbWprZmRZeENJQkxmb0hOWlZ4ZE91RGFfUWdwaW9Yc1BsemVHQkR0Q1ZLR3FNLVpoMFNQbS0xa29ZZ3RXcw?oc=5",
+            "published": "Tue, 22 Dec 2026 15:45:25 GMT",
+            "source": "USA Today",
+            "feed": "Google News"
+          },
+          {
+            "title": "Lakers’ secret weapon gets intriguing injury update for Nuggets clash",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX1AwcEQ3YlFmZ0locUdJYklMNHJsVTVTTjFRT2thLV9sT202UVhmR0t2Y3htZUFmVWYtb1lpRWI1X0Jkb0VCTWlZdWxMam1haHNMTEh4WEh4M21Tb2hwcHA5SXNTN0RYVThnVThOdnY1bTROUUx4QjJCT0xMS0dwQ3BnLVJTcFhka2FReHptdzR1UmRtUGdWSU00ejhDYXdudkNtbF9kRnpnTUpEakI0ckYwdkl2UQ?oc=5",
+            "published": "Wed, 23 Dec 2026 04:19:00 GMT",
+            "source": "ClutchPoints",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Nuggets+Lakers&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:49.615627+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-12-19",
@@ -7521,19 +7534,19 @@
       },
       "elo_baseline_home_pct": 71.6,
       "revised_prediction": {
-        "home_pct": 66.1,
-        "away_pct": 33.9,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 66.5,
+        "away_pct": 33.5,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 69.4
+        "elo_baseline_home_pct": 69.7
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Los Angeles Lakers",
         "opponent": "Denver Nuggets",
-        "favorite_pct_original": 66.1,
+        "favorite_pct_original": 66.5,
         "classification": "Ventaja moderada",
         "observations": [
           "Sin alertas cuantitativas adicionales en la forma reciente disponible."
@@ -7577,6 +7590,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910185",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "Dallas Mavericks @ Sacramento Kings: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOaldpVWMwNlh0SG1UNmtjRUJVeUZMRFdwMDQxeTVBWXRKM05QYWlHSDVjM2Q4bTE3bkJORjhJUk5Icy1ZWVRxWFlwWkkxV1QzLVAxcm5MNV9uLUx1UFlmM3ZDZTdqSUdocTZydF9KeW5IWVVUR1NQUllnU1ZsMjA?oc=5",
+            "published": "Wed, 23 Dec 2026 01:45:54 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          },
+          {
+            "title": "LIVE | Mavericks 24, Warriors 22",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5",
+            "published": "Wed, 23 Dec 2026 04:02:51 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Watch Sacramento Kings vs Dallas Mavericks NBA game: Live streams and TV channels",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2F1UlJNWUFDbWV2Mzc3T2ZzcDBkeERMT1lVeVhnYldyRzJrYjVzQVl2bFF1N2FlVkVfZVBZTjVxX3ZDcXMzLUc3SUR0T1daNHVUMHVteEw4cHllT0g0SkF5VnNrSjZPNTdJZmZsT1hBWnNDNzhWejJMM2R3RmhzMkx6aXNzVWEzM0NsTWJ1TVlaNGZSRmo0c1hyaEllMC1fTlRsVGI1Z1NVOElISC1hS21UaXloMWRuSzBzYTh0TXFoZw?oc=5",
+            "published": "Wed, 23 Dec 2026 01:51:02 GMT",
+            "source": "Goal.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Mavericks’ Zach LaVine Buyout Interest Has A Roster Catch",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcl9QLWg4dWlPOS1KcGFreEJvdWMxSHJFdlRrRjY1dmhCWGFMZ3YxLTdWb0dlQl9nODVJdlJBNUJRVjZRLUQ1bmR3UksxWEcxT2drT1VEVGVPVHctczF4elprbmxJWU56Wkh1b1c4UHIxdkF1ME15Mng1bnFlODdHdg?oc=5",
+            "published": "Tue, 22 Dec 2026 18:41:07 GMT",
+            "source": "Dallas Hoops Journal",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Mavericks+Kings&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:50.224152+00:00"
+      },
       "head_to_head": [],
       "prediction": {
         "home_pct": 31.7,
@@ -7605,7 +7673,7 @@
         "favorite_pct_original": 70.3,
         "classification": "Favorito estadístico",
         "observations": [
-          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+          "El favorito llega con menos días de descanso registrado."
         ],
         "home_form": {
           "games": 10,
@@ -7618,10 +7686,10 @@
         "away_form": {
           "games": 10,
           "wins": 6,
-          "margin": 6.8,
-          "for": 118.1,
-          "against": 110.3,
-          "rest": 3
+          "margin": 7.8,
+          "for": 120.3,
+          "against": 111.7,
+          "rest": 1
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
       }
@@ -7646,6 +7714,61 @@
       "home_score": null,
       "away_score": null,
       "source": "https://www.espn.com/nba/game/_/gameId/401910186",
+      "context": {
+        "injuries": {
+          "home": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          },
+          "away": {
+            "items": [],
+            "source": "ESPN (consulta complementaria)"
+          }
+        },
+        "official_injury_report": "https://official.nba.com/nba-injury-report-2026-27-season/",
+        "news": [
+          {
+            "title": "LIVE | Mavericks 24, Warriors 22",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5",
+            "published": "Wed, 23 Dec 2026 04:02:51 GMT",
+            "source": "NBA.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Warriors vs Clippers Game Overview, Stats, Injuries, Records - NBA Game on December 23, 2026",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqUjNZYUFOUnNmOVNhTmhualRNQklsbVZrU0c5NHd1cnZteFJzdE1QQmpUWHp5cURhaXFRX1Q4ZEFlRm1STTExdHp2dVlNZXFfUGdhNFo3S21zV05zYVVWNmw4cjRIeGs4LXc?oc=5",
+            "published": "Wed, 23 Dec 2026 04:36:05 GMT",
+            "source": "Covers.com",
+            "feed": "Google News"
+          },
+          {
+            "title": "Warriors to sit Stephen Curry, Draymond Green, Al Horford vs. Mavericks",
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9nMlM0WDdjbzAtX3l4WUVRNS01cFduMzBRdzJJdnhaLUMwbzVtNFk0Q0ptRDNNdktRNGdESXZ6djA?oc=5",
+            "published": "Tue, 22 Dec 2026 21:52:24 GMT",
+            "source": "ABC30 Fresno",
+            "feed": "Google News"
+          },
+          {
+            "title": "Golden State Warriors @ Los Angeles Clippers: Live game updates, stats, play-by-play",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWVoyZmluTnJ3c25UWGVyUEpwTVFFV3BlQktINUtJRG9Kb1NVdzUxSjZ5TzRLZVBvWTd2cHFtV1V5VkxZNEhwMlBWdmtUR3doUkIzMXFfSGlEMHpMQjNnQ3ZyNndpaG5TcUJZQUpTX3dzSndWTWphZzlzOHRiZEk?oc=5",
+            "published": "Mon, 21 Dec 2026 19:50:09 GMT",
+            "source": "Yahoo Sports",
+            "feed": "Google News"
+          }
+        ],
+        "forum": {
+          "status": "No conectado",
+          "discussion_url": "https://www.reddit.com/r/nba/search/?q=Warriors+Clippers&restrict_sr=1&sort=new&t=day",
+          "posts": [],
+          "count": 0
+        },
+        "analysis_notes": [
+          "Noticias y foros son contexto, no una encuesta representativa.",
+          "Las lesiones se muestran como reportes; deben confirmarse cerca del salto inicial.",
+          "El modelo numérico aún NO ajusta por lesiones ni opiniones, para evitar certeza falsa."
+        ],
+        "context_updated_at": "2026-12-23T06:03:51.024417+00:00"
+      },
       "head_to_head": [
         {
           "date": "2026-11-29",
@@ -7667,22 +7790,23 @@
       },
       "elo_baseline_home_pct": 45.6,
       "revised_prediction": {
-        "home_pct": 43.5,
-        "away_pct": 56.5,
-        "predicted_at": "2026-12-23T01:31:57.584009+00:00",
+        "home_pct": 45.5,
+        "away_pct": 54.5,
+        "predicted_at": "2026-12-23T06:03:26.856365+00:00",
         "model": "hybrid-v2-v3-experimental",
         "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y anotación reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "source": "Recalculado con resultados disponibles antes del inicio",
-        "elo_baseline_home_pct": 56.7
+        "elo_baseline_home_pct": 57.7
       },
       "scouting": {
         "version": "contexto-v1",
         "favorite": "Golden State Warriors",
         "opponent": "LA Clippers",
-        "favorite_pct_original": 56.5,
+        "favorite_pct_original": 54.5,
         "classification": "Partido muy cerrado",
         "observations": [
-          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida.",
+          "El favorito llega con menos días de descanso registrado."
         ],
         "home_form": {
           "games": 10,
@@ -7695,9 +7819,445 @@
         "away_form": {
           "games": 10,
           "wins": 5,
-          "margin": 1.0,
+          "margin": -0.7,
+          "for": 117.6,
+          "against": 118.3,
+          "rest": 1
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401909097": {
+      "id": "401909097",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T17:00Z",
+      "neutral_site": false,
+      "venue": "Madison Square Garden",
+      "home": {
+        "id": "18",
+        "abbr": "NY",
+        "name": "New York Knicks"
+      },
+      "away": {
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401909097",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 40.5,
+        "away_pct": 59.5,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "elo_baseline_home_pct": 46.0,
+        "factors": {
+          "elo_difference": -0.8256,
+          "margin_difference": -1.17,
+          "win_rate_difference": -0.5,
+          "scoring_difference": -0.67,
+          "defense_difference": -0.5,
+          "rest_difference": 0.0
+        },
+        "hybrid": {
+          "v3_home_pct": 44.8,
+          "v2_home_pct": 36.1,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": -5.21,
+            "recent_margin_component": -2.37,
+            "recent_wins_component": -1.13,
+            "scoring_component": -0.64,
+            "rest_component": 0.0,
+            "player_component": 0.31
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 41.3,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "San Antonio Spurs",
+        "opponent": "New York Knicks",
+        "favorite_pct_original": 59.5,
+        "classification": "Ventaja moderada",
+        "observations": [
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 3,
+          "margin": -2.0,
+          "for": 107.4,
+          "against": 109.3,
+          "rest": 2
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 8,
+          "margin": 8.8,
+          "for": 112.8,
+          "against": 104.0,
+          "rest": 2
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401909098": {
+      "id": "401909098",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T19:30Z",
+      "neutral_site": false,
+      "venue": "TD Garden",
+      "home": {
+        "id": "2",
+        "abbr": "BOS",
+        "name": "Boston Celtics"
+      },
+      "away": {
+        "id": "14",
+        "abbr": "MIA",
+        "name": "Miami Heat"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401909098",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 60.0,
+        "away_pct": 40.0,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
+        "elo_baseline_home_pct": 62.9,
+        "factors": {
+          "elo_difference": 0.3661,
+          "margin_difference": 0.37,
+          "win_rate_difference": 0.1,
+          "scoring_difference": 0.15,
+          "defense_difference": 0.22,
+          "rest_difference": 0.25
+        },
+        "hybrid": {
+          "v3_home_pct": 64.6,
+          "v2_home_pct": 55.3,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": -0.85,
+            "recent_margin_component": 1.22,
+            "recent_wins_component": 0.39,
+            "scoring_component": 0.28,
+            "rest_component": 0.0,
+            "player_component": -0.71
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 55.2,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Boston Celtics",
+        "opponent": "Miami Heat",
+        "favorite_pct_original": 60.0,
+        "classification": "Ventaja moderada",
+        "observations": [
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 9,
+          "margin": 11.1,
+          "for": 122.7,
+          "against": 110.8,
+          "rest": 3
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 8,
+          "margin": 5.5,
+          "for": 118.9,
+          "against": 111.7,
+          "rest": 2
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401909099": {
+      "id": "401909099",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T22:00Z",
+      "neutral_site": false,
+      "venue": "crypto.com Arena",
+      "home": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers"
+      },
+      "away": {
+        "id": "20",
+        "abbr": "PHI",
+        "name": "Philadelphia 76ers"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401909099",
+      "head_to_head": [],
+      "prediction": {
+        "home_pct": 73.2,
+        "away_pct": 26.8,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
+        "elo_baseline_home_pct": 75.3,
+        "factors": {
+          "elo_difference": 1.3894,
+          "margin_difference": 1.23,
+          "win_rate_difference": 0.4,
+          "scoring_difference": 1.34,
+          "defense_difference": -0.11,
+          "rest_difference": 0.0
+        },
+        "hybrid": {
+          "v3_home_pct": 74.7,
+          "v2_home_pct": 71.6,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": 4.43,
+            "recent_margin_component": 3.19,
+            "recent_wins_component": 1.35,
+            "scoring_component": 0.95,
+            "rest_component": 0.0,
+            "player_component": -1.02
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 70.7,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Los Angeles Lakers",
+        "opponent": "Philadelphia 76ers",
+        "favorite_pct_original": 73.2,
+        "classification": "Favorito estadístico",
+        "observations": [
+          "Sin alertas cuantitativas adicionales en la forma reciente disponible."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 8,
+          "margin": 5.4,
           "for": 117.1,
-          "against": 116.1,
+          "against": 111.7,
+          "rest": 2
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 4,
+          "margin": -9.1,
+          "for": 101.8,
+          "against": 112.3,
+          "rest": 2
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401909100": {
+      "id": "401909100",
+      "date": "2026-12-25",
+      "datetime": "2026-12-26T01:00Z",
+      "neutral_site": false,
+      "venue": "Target Center",
+      "home": {
+        "id": "16",
+        "abbr": "MIN",
+        "name": "Minnesota Timberwolves"
+      },
+      "away": {
+        "id": "25",
+        "abbr": "OKC",
+        "name": "Oklahoma City Thunder"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401909100",
+      "head_to_head": [
+        {
+          "date": "2026-11-25",
+          "home": "OKC",
+          "away": "MIN",
+          "home_score": 106,
+          "away_score": 113
+        }
+      ],
+      "prediction": {
+        "home_pct": 55.8,
+        "away_pct": 44.2,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por anotación reciente y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
+        "elo_baseline_home_pct": 52.2,
+        "factors": {
+          "elo_difference": -0.3964,
+          "margin_difference": 0.04,
+          "win_rate_difference": 0.1,
+          "scoring_difference": 0.3,
+          "defense_difference": -0.26,
+          "rest_difference": -0.25
+        },
+        "hybrid": {
+          "v3_home_pct": 49.9,
+          "v2_home_pct": 61.8,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": 3.48,
+            "recent_margin_component": -0.63,
+            "recent_wins_component": -0.26,
+            "scoring_component": -0.17,
+            "rest_component": 1.4,
+            "player_component": -0.23
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 68.2,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Minnesota Timberwolves",
+        "opponent": "Oklahoma City Thunder",
+        "favorite_pct_original": 55.8,
+        "classification": "Partido muy cerrado",
+        "observations": [
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 6,
+          "margin": -1.6,
+          "for": 116.4,
+          "against": 118.0,
+          "rest": 2
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 5,
+          "margin": 1.3,
+          "for": 115.2,
+          "against": 114.0,
+          "rest": 1
+        },
+        "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
+      }
+    },
+    "401909101": {
+      "id": "401909101",
+      "date": "2026-12-25",
+      "datetime": "2026-12-26T03:30Z",
+      "neutral_site": false,
+      "venue": "Chase Center",
+      "home": {
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors"
+      },
+      "away": {
+        "id": "7",
+        "abbr": "DEN",
+        "name": "Denver Nuggets"
+      },
+      "status": "pre",
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.espn.com/nba/game/_/gameId/401909101",
+      "head_to_head": [
+        {
+          "date": "2026-12-10",
+          "home": "GS",
+          "away": "DEN",
+          "home_score": 142,
+          "away_score": 117
+        }
+      ],
+      "prediction": {
+        "home_pct": 45.9,
+        "away_pct": 54.1,
+        "model": "hybrid-v2-v3-experimental",
+        "experimental": true,
+        "calibrated": false,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y victorias recientes. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mayor descanso.",
+        "elo_baseline_home_pct": 37.0,
+        "factors": {
+          "elo_difference": -1.4771,
+          "margin_difference": 0.03,
+          "win_rate_difference": 0.1,
+          "scoring_difference": 0.07,
+          "defense_difference": -0.04,
+          "rest_difference": 0.25
+        },
+        "hybrid": {
+          "v3_home_pct": 43.7,
+          "v2_home_pct": 48.2,
+          "v3_weight_pct": 50,
+          "v2_weight_pct": 50,
+          "v2_factors": {
+            "home_advantage_points": 2.2,
+            "elo_component": -1.75,
+            "recent_margin_component": -0.59,
+            "recent_wins_component": -0.22,
+            "scoring_component": -0.3,
+            "rest_component": -1.4,
+            "player_component": 1.2
+          }
+        },
+        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+      },
+      "elo_baseline_home_pct": 52.3,
+      "revised_prediction": null,
+      "scouting": {
+        "version": "contexto-v1",
+        "favorite": "Denver Nuggets",
+        "opponent": "Golden State Warriors",
+        "favorite_pct_original": 54.1,
+        "classification": "Partido muy cerrado",
+        "observations": [
+          "Diferencia de probabilidades pequeña: no hay una ventaja sólida."
+        ],
+        "home_form": {
+          "games": 10,
+          "wins": 5,
+          "margin": -0.7,
+          "for": 117.6,
+          "against": 118.3,
+          "rest": 1
+        },
+        "away_form": {
+          "games": 10,
+          "wins": 4,
+          "margin": 2.0,
+          "for": 117.3,
+          "against": 113.0,
           "rest": 2
         },
         "scope": "Análisis descriptivo, no una nueva probabilidad ni un pronóstico de hándicap."
