@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T06:09:12.569221+00:00",
+  "as_of": "2026-12-24T13:41:45.233249+00:00",
   "date": "2026-12-24",
   "timezone": "America/Santo_Domingo",
   "source": "ESPN (endpoint no oficial, sin garantía de disponibilidad)",
@@ -17686,35 +17686,12 @@
       "prediction": {
         "home_pct": 41.1,
         "away_pct": 58.9,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
-        "elo_baseline_home_pct": 26.2,
-        "factors": {
-          "elo_difference": -2.3457,
-          "margin_difference": 0.12,
-          "win_rate_difference": 0.0,
-          "scoring_difference": 0.07,
-          "defense_difference": 0.05,
-          "rest_difference": -0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 32.3,
-          "v2_home_pct": 49.9,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -3.16,
-            "recent_margin_component": 0.07,
-            "recent_wins_component": 0.18,
-            "scoring_component": 0.02,
-            "rest_component": 0.0,
-            "player_component": 0.66
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 47.8,
       "revised_prediction": null,
@@ -17778,35 +17755,12 @@
       "prediction": {
         "home_pct": 60.8,
         "away_pct": 39.2,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "elo_baseline_home_pct": 68.5,
-        "factors": {
-          "elo_difference": 0.7975,
-          "margin_difference": -0.41,
-          "win_rate_difference": -0.1,
-          "scoring_difference": 0.34,
-          "defense_difference": -0.75,
-          "rest_difference": 0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 65.4,
-          "v2_home_pct": 56.2,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 2.52,
-            "recent_margin_component": -1.04,
-            "recent_wins_component": -0.35,
-            "scoring_component": -0.26,
-            "rest_component": 0.0,
-            "player_component": -0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 65.4,
       "revised_prediction": null,
@@ -17862,35 +17816,12 @@
       "prediction": {
         "home_pct": 41.4,
         "away_pct": 58.6,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 44.6,
-        "factors": {
-          "elo_difference": -0.9241,
-          "margin_difference": -1.29,
-          "win_rate_difference": -0.2,
-          "scoring_difference": -0.23,
-          "defense_difference": -1.06,
-          "rest_difference": 0.5
-        },
-        "hybrid": {
-          "v3_home_pct": 44.9,
-          "v2_home_pct": 37.9,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -3.33,
-            "recent_margin_component": -3.16,
-            "recent_wins_component": -0.74,
-            "scoring_component": -0.98,
-            "rest_component": 0.0,
-            "player_component": 0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 47.3,
       "revised_prediction": null,
@@ -17961,35 +17892,12 @@
       "prediction": {
         "home_pct": 66.9,
         "away_pct": 33.1,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "elo_baseline_home_pct": 63.5,
-        "factors": {
-          "elo_difference": 0.4118,
-          "margin_difference": 0.71,
-          "win_rate_difference": 0.4,
-          "scoring_difference": -0.03,
-          "defense_difference": 0.74,
-          "rest_difference": 0.0
-        },
-        "hybrid": {
-          "v3_home_pct": 61.8,
-          "v2_home_pct": 72.0,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 5.24,
-            "recent_margin_component": 2.1,
-            "recent_wins_component": 1.05,
-            "scoring_component": 0.58,
-            "rest_component": 0.0,
-            "player_component": 0.14
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 72.8,
       "revised_prediction": null,
@@ -18045,35 +17953,12 @@
       "prediction": {
         "home_pct": 71.5,
         "away_pct": 28.5,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "elo_baseline_home_pct": 70.0,
-        "factors": {
-          "elo_difference": 0.9236,
-          "margin_difference": 1.15,
-          "win_rate_difference": 0.3,
-          "scoring_difference": 0.25,
-          "defense_difference": 0.9,
-          "rest_difference": 0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 72.7,
-          "v2_home_pct": 70.2,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 4.81,
-            "recent_margin_component": 2.18,
-            "recent_wins_component": 0.35,
-            "scoring_component": 0.85,
-            "rest_component": 0.0,
-            "player_component": -0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 71.7,
       "revised_prediction": null,
@@ -18129,35 +18014,12 @@
       "prediction": {
         "home_pct": 53.0,
         "away_pct": 47.0,
+        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 37.2,
-        "factors": {
-          "elo_difference": -1.4593,
-          "margin_difference": -0.25,
-          "win_rate_difference": 0.0,
-          "scoring_difference": 0.26,
-          "defense_difference": -0.51,
-          "rest_difference": 0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 43.0,
-          "v2_home_pct": 63.0,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 1.49,
-            "recent_margin_component": 1.58,
-            "recent_wins_component": 0.43,
-            "scoring_component": 0.6,
-            "rest_component": 0.0,
-            "player_component": 0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 62.4,
       "revised_prediction": null,
@@ -18221,35 +18083,12 @@
       "prediction": {
         "home_pct": 56.6,
         "away_pct": 43.4,
+        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 46.4,
-        "factors": {
-          "elo_difference": -0.7974,
-          "margin_difference": 0.34,
-          "win_rate_difference": 0.0,
-          "scoring_difference": 0.38,
-          "defense_difference": -0.04,
-          "rest_difference": -0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 49.2,
-          "v2_home_pct": 63.9,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 1.69,
-            "recent_margin_component": 1.92,
-            "recent_wins_component": 0.26,
-            "scoring_component": 0.61,
-            "rest_component": 0.0,
-            "player_component": 0.2
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 63.0,
       "revised_prediction": null,
@@ -18313,35 +18152,12 @@
       "prediction": {
         "home_pct": 40.7,
         "away_pct": 59.3,
+        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 55.7,
-        "factors": {
-          "elo_difference": -0.1502,
-          "margin_difference": -0.98,
-          "win_rate_difference": -0.4,
-          "scoring_difference": -0.09,
-          "defense_difference": -0.89,
-          "rest_difference": 0.0
-        },
-        "hybrid": {
-          "v3_home_pct": 52.5,
-          "v2_home_pct": 29.0,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -7.32,
-            "recent_margin_component": -3.12,
-            "recent_wins_component": -1.09,
-            "scoring_component": -1.13,
-            "rest_component": 0.0,
-            "player_component": -0.27
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 35.0,
       "revised_prediction": null,
@@ -26555,64 +26371,57 @@
   ],
   "news": [
     {
-      "title": "Spurs tune up for Christmas NBA Finals rematch in New York by beating the Nets",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNX2p5T2NQRXVFNF9VdXFnWjJHU1RXMWZ3MUUxRkpYVzZ3dGRQNzd2NjhQVVlYSEdBUTU2YmxaWnNTNXY4YldxcHFuSkhMeTRBNl9ZaEtEUFZzN2g2N29UNHJWZ1hHY21CRjdJZmE2WHVZcExiYW80QWZZeU9pTXBLdEUtSi1ublNVVklnbDliSXZHZXdyYUJma080OFlHdUtFMVZuTm90Z01rMUZjVVZrYjJiS0VDVTdyTHNZMG5seDNNaHdHVkg5MDlTZmd0RWRsTDFKUlpRaUlMYzZWU2xDSmRfa3JwNEI4eDJ6bVQ3YWFFREZWZkJKUg?oc=5",
-      "published": "Thu, 24 Dec 2026 03:17:06 GMT",
-      "source": "pmg-ky2.com",
-      "feed": "Google News"
-    },
-    {
-      "title": "Stephen Curry becomes 15th player in NBA history with 27,000 career points",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSEdXbGVwU2QxeWRPQjhvczRIblU4THJuSl9Bd2dZb1A4dEt5VHlXb3VJYmpHOE9ibWFjQmJYY3RyamJrUTNnMzRYYmUwSTNBQUFZclVVTEY3b25yLW9zUkd0V3JseWticzAtSWdLNTJlMEUzUFVaN2M1VFBwUFdPTExqNXctZVdLUHNkUExNRnI3S0pKNVV4eTF6c0h6dFVLTXhzVHRhQkNUNXNnbkRmMGNCaWJRSGZTX1ZOV2kwc1YxNFUxMjJUWUFXQ2dKQ2JITVVjaUd1ZDE5eWhQUG9OS2I3bXV5YWdWOUxTMDJBQU1JUDQwZ21MdkxlTWRCM2o3eVRz?oc=5",
-      "published": "Thu, 24 Dec 2026 04:54:44 GMT",
-      "source": "Oskaloosa Herald",
-      "feed": "Google News"
-    },
-    {
-      "title": "TST Images: Nuggets defeat Lakers, 132-110, at Crypto.com Arena",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SnoxcXJ0aGhXVHVWZktULW1RT3l0MUg5VlNmdDJrTDdmVW1YOGd6OUliVUtaTGxrRHJ4c0o2aFpFSG9IbVN6ZDBUMGc0TndVdUZ5YmdSTXZNTnJISWdsY0VxcGJGS0xDcVBfVndidHFQTmpZOGNyRkVnYnlYWFE?oc=5",
-      "published": "Thu, 24 Dec 2026 06:01:02 GMT",
+      "title": "TST Images: Clippers defeat Warriors, 114-109, at Intuit Dome",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanZwM28ydzF4ZlJBNlNGRlh4NGREQXFNd1gxZ0tIenVRaFVzOWtLdzJJcDFKTU95WHByMnRHdjFhVnRqT0lhRmctRW5Wc0I4Y1FPMTlrZkxMcVNrc0FLQXJrUTJMdkJ0dUVaZ0hvQ3lER01CRUhwSEpMdlNOZzBBNW1jWQ?oc=5",
+      "published": "Thu, 24 Dec 2026 07:15:45 GMT",
       "source": "The Sporting Tribune",
       "feed": "Google News"
     },
     {
-      "title": "Jamal Murray scores 39, leads Nuggets' 3-point spree to down Lakers 132-110 in Christmas tune-up",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeXp1VFd3S1BfZEdyNTFaMXdGc3pLSUk2R1RVOGhRMUl2OXU2OTYySDlNMzdpMGo3T1JOaENsZVBVdS01N2Q0VUk4ZHhDcUU2djg3NElpb1g2WUxfSE94WndRWm9YS0dhbnhRSTBNdDkzSFFJX2tVVUJjNWRERXFMRlEwajJtMVBMOHp3WEU3bnE?oc=5",
-      "published": "Thu, 24 Dec 2026 05:52:57 GMT",
-      "source": "Seattle Post-Intelligencer",
+      "title": "Stephen Curry becomes 15th player in NBA history with 27,000 career points",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa21yV0F2SjdqU1VPNnpNeUs3Ukw1YTZBTFJQSXIxbFlKWGhYNFRUNno5eHQ5czlTY0dWRmZqa3M2T25KT29Wb256UEgwNy1pTWo2WTFKNTZZbTktcllRd2VZbWU0Y2I3M3ZYYVRiSENDb3pjQTFQY3ZYME1Ud3Z0Z180S1I0cWNHRUZjOTljb3RHcHdhY3lJM1prdGIxRjhRbndPaFhmMmh0ZGlrRzFsN3VoeUVKVmt1UGpTUnp3?oc=5",
+      "published": "Thu, 24 Dec 2026 09:44:32 GMT",
+      "source": "WKMG",
       "feed": "Google News"
     },
     {
-      "title": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdWJWOXRpSlBpdnhNZzA1amU4dTl0bjJycWoxcWNReFpUR0pXRnJfckNXaE9sa0RQXy1DcXptLWNqRVE3UFJwX3J1Yi1OZTFnUWNqZ1IwSVNmdFB3bVZaT3kxSUtwMFBtMHNucWNLWjhMVU9NRHByRkNuVkpGQmZHNkxnc29TN0Qxazg2VzVGWXZhV2hOa3RFQmUwS0t0enp5VGpWZ0FQZXR3b0dVQnRCOExOT1lfc0xBYnVQRkwzU3A4dVhSUnBDWmpZWjFxNEFXdXAzSTQyQWFkcDFQWE4tOHZSb1dELVBGX2swVnZDQ3Q0dVhzNER2YnVDN0lJMWpESXA5RV9ycWFKUQ?oc=5",
-      "published": "Thu, 24 Dec 2026 03:59:38 GMT",
-      "source": "Daily Jefferson County Union",
+      "title": "Las Vegas wins NBA team as league opens new chapter",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Q2UVNyX3ZOeEJrbW14RmRMLWd3M0J2TEl5Y3AyVGE5ZDNuX1VRX1dxekgyRkdvbE9BM0VyQkxJSmxzLXhlelFIT1pZRW1sTGtISm9sbHd0dFZ4M3VKMVV1ZEdrN1VSdlFtQzVtZmIzdHhLVWN1QWtld1FFSy1MUlJRRUVHWTh3bXRxUVA5WFpPV0hxd2I4M0lWdw?oc=5",
+      "published": "Thu, 24 Dec 2026 07:03:54 GMT",
+      "source": "Türkiye Today",
       "feed": "Google News"
     },
     {
-      "title": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYUcwSzM2V2xINFkxSVpxZlFjVmFWWGVJV084UXI5b3FDX2ZwZy1idTNVaXNCYmM1YXhWRTU0eEd2aDg0ZW14ckFGd3NiYVZMLTFDc3BQbGliTm1iUWlfcmlUWmdUTzdVM1NoRDFMS3YwYnNhb2s2czR3aHZoT19fOUdkTFhmTWx5SFpGanpuYjRVc2czeVR3cnpoQ1drYjYxRF83Tkc1Y2kyb1c1TEMxWUQ5Q3UzTnJXcldnR280d3p2dlV2dWpYeDU0NlVES0xVYVN3MGIwSlc4QjNCMnFqMVh6QkQtZnM2TVg0?oc=5",
-      "published": "Thu, 24 Dec 2026 04:27:06 GMT",
-      "source": "pmg-ky2.com",
-      "feed": "Google News"
-    },
-    {
-      "title": "Jamal Murray scores 39, leads Nuggets' 3-point barrage to down Lakers 132-110 in Christmas tune-up",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ3pCem5SVXBNcGdXZ1l6TkVKOW5uUkFJTVBDbm1ZMk5GeGRkLWdfWWdfRVU4T3RzaWRzV3cycF9mQzhYbExaU25XVzUwWElLU1JGdWFFTndqZFI4NzAtME9ITzVQc3pXaU5RS1FIUmtlbllSOHNrZ3VGYU9kTWRFRUJIeHhMNGIzY2pib0JCeHRHLUVRellzcnFWTUZXY2tTcGJPZVJEVDNUR2pXbUtXcGxHcVF2d1k1RnpNXzBCTUJERG1TLWRnUEttR1VWWGt6eWMwSzRnV2VrVzhCdW9QVXJBaWVaM0NNN3pKLV9BcnU?oc=5",
-      "published": "Thu, 24 Dec 2026 05:47:29 GMT",
+      "title": "Luka Doncic leaves Lakers' loss with quad contusion",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3R3c0FGUk9OQld0Skk0WjFaUlpMN1lVMzZRZmJYMlBwdXpoOGVGUmNCVU5BRlRTYWZBY3ZPc0dEelRoVS1nTHdKN1BuNzdrb1JiSG40LWg2bDRBcjlPVjY3d0RFM2h5aHNNRGdTdFBobmlQT1QxajdnaTVlT2J4ZVlNSVExOUJEUWRnQlNtUUppbkZoa3d1dVYtbmFIbEJmaU1INGc3Vk5OYnpvRGZYdTJjMHYwNXkxNVNSZTFpUFdjNENSbllFS1VPaw?oc=5",
+      "published": "Thu, 24 Dec 2026 07:17:10 GMT",
       "source": "The Killeen Daily Herald",
       "feed": "Google News"
     },
     {
-      "title": "Rudy Gobert has 23 points and 18 rebounds as Timberwolves beat Bucks 104-96",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ3Zib1hSTjNlT2QzOVNTZzJCSDBBT282RE5QSks3TUE3alludk9PT1VkUWwyOUdQWXlCV3hQQXM2UEZPY2E0WENxS25ra0NIcXRuS3p2M0NTNVRaZU5JUHhVZlNoOW51TzVZWGc4MHBqS2dqU0k5RC1RVjhaRVIwN3kyYksxSU5LQWZ3Y1E5UzFsdWZSZENydS0zNlpTNkVZMjJIc0NsWTBQWXBSMFRoLWVBM0ZiU1J0UlBfZnZSX0VwRlpsVjhGVHF4UGJ6WjJjYzIwUVdmbDREd2VacWduVmNWVU5aOFlVTWt2X1RGU2tjV09VbUNiLTdpRFY?oc=5",
-      "published": "Thu, 24 Dec 2026 03:43:35 GMT",
-      "source": "Daily Jefferson County Union",
+      "title": "Spurs tune up for Christmas NBA Finals rematch in New York by beating the Nets",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYjYxV2NObFFWSThBS1JlSFFHVHlfLVNtZDBDbno0TDZOTFM0OUJ3YWd5cE1JRDNINXVhUHBucjgyaFZ0c3FwSk00OGd0d243bVlOOUM2M2xFaXVfYUZSekZ0RTY2b0wtdlFmWFl0VVVPZjhxYXJfN2pVVmtMLWM1cXNRMUxGSHVNaTlhMmFiSXZHZ2lYMEtPcHJEVTd3VE82RXNzcnVzb2Vyd1cyWTlVQnhHMUp5QW1GTTRkeTZvWHdoelhvTXYxRWg4NGNVSVZwU0dQdHdYdTQxMjM1OHhzNFMtdG5PUU44dVZj?oc=5",
+      "published": "Thu, 24 Dec 2026 03:17:06 GMT",
+      "source": "The Star Democrat",
+      "feed": "Google News"
+    },
+    {
+      "title": "Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUklCaW0tWHQzZGthdGhjTnFtbmFfTGJ6Vi1Hekpmckhtd1dBQjFuLWpVbFJtQU00SE9uRWthU3ZoMFdNOFpXYjRTNVoxMDlOWmdXSzZfWTJRbG1wdm5Ta0tkdVptOE1GVzFNa1J1aThWTzJXMmEwR0RSZzlCV3ROS3lSWGJxOXlFd3hySXJVNXFXY2JnSlVZWUdzSDRqRHFtZXJVUXAtTW9XalNiSjVN?oc=5",
+      "published": "Thu, 24 Dec 2026 09:40:23 GMT",
+      "source": "The Edwardsville Intelligencer",
+      "feed": "Google News"
+    },
+    {
+      "title": "Spurs Nets Basketball",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkRyX2lndG84a1NxV2p0aktiQnEtdXo4QzFCZjJfWjVXLVpFWG1taUxUYzlxYWxIbzMzcFJ5T2tseGF5MmRMQXZpSVlNRFBNTi1GZEN1dXdmU0RUS2VaRGo2MU56WkxjWm9hLS16cFpSTFktR2FEZnRaTnM4YldpR2ZUV0pDbkJjSlBjYXBBTEZtbW5ZN1NYWmpSeG8yVWh5VUxOVzQ4S2ptZnoyQ3hUUkJ0RWdsdm8?oc=5",
+      "published": "Thu, 24 Dec 2026 06:39:46 GMT",
+      "source": "dailyrecordnews.com",
       "feed": "Google News"
     }
   ],
   "news_source": "Google News RSS",
-  "news_updated_at": "2026-12-24T06:09:35.339360+00:00",
+  "news_updated_at": "2026-12-24T13:41:57.831614+00:00",
   "archive_days": 7,
   "validation": {
     "completed_predictions": 329,
@@ -30134,7 +29943,7 @@
     "history_partial": false,
     "missing_historical_days": 0,
     "cached_games": 320,
-    "cached_player_boxes": 314
+    "cached_player_boxes": 307
   },
   "notes": [
     "Modelo activo experimental híbrido: mezcla 50% de V3 y 50% de V2",

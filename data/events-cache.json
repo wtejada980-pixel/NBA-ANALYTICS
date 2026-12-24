@@ -6470,35 +6470,12 @@
       "prediction": {
         "home_pct": 41.1,
         "away_pct": 58.9,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales.",
-        "elo_baseline_home_pct": 26.2,
-        "factors": {
-          "elo_difference": -2.3457,
-          "margin_difference": 0.12,
-          "win_rate_difference": 0.0,
-          "scoring_difference": 0.07,
-          "defense_difference": 0.05,
-          "rest_difference": -0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 32.3,
-          "v2_home_pct": 49.9,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -3.16,
-            "recent_margin_component": 0.07,
-            "recent_wins_component": 0.18,
-            "scoring_component": 0.02,
-            "rest_component": 0.0,
-            "player_component": 0.66
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 47.8,
       "revised_prediction": null,
@@ -6562,35 +6539,12 @@
       "prediction": {
         "home_pct": 60.8,
         "away_pct": 39.2,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y descanso. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "elo_baseline_home_pct": 68.5,
-        "factors": {
-          "elo_difference": 0.7975,
-          "margin_difference": -0.41,
-          "win_rate_difference": -0.1,
-          "scoring_difference": 0.34,
-          "defense_difference": -0.75,
-          "rest_difference": 0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 65.4,
-          "v2_home_pct": 56.2,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 2.52,
-            "recent_margin_component": -1.04,
-            "recent_wins_component": -0.35,
-            "scoring_component": -0.26,
-            "rest_component": 0.0,
-            "player_component": -0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 65.4,
       "revised_prediction": null,
@@ -6646,35 +6600,12 @@
       "prediction": {
         "home_pct": 41.4,
         "away_pct": 58.6,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 44.6,
-        "factors": {
-          "elo_difference": -0.9241,
-          "margin_difference": -1.29,
-          "win_rate_difference": -0.2,
-          "scoring_difference": -0.23,
-          "defense_difference": -1.06,
-          "rest_difference": 0.5
-        },
-        "hybrid": {
-          "v3_home_pct": 44.9,
-          "v2_home_pct": 37.9,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -3.33,
-            "recent_margin_component": -3.16,
-            "recent_wins_component": -0.74,
-            "scoring_component": -0.98,
-            "rest_component": 0.0,
-            "player_component": 0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 47.3,
       "revised_prediction": null,
@@ -6745,35 +6676,12 @@
       "prediction": {
         "home_pct": 66.9,
         "away_pct": 33.1,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "elo_baseline_home_pct": 63.5,
-        "factors": {
-          "elo_difference": 0.4118,
-          "margin_difference": 0.71,
-          "win_rate_difference": 0.4,
-          "scoring_difference": -0.03,
-          "defense_difference": 0.74,
-          "rest_difference": 0.0
-        },
-        "hybrid": {
-          "v3_home_pct": 61.8,
-          "v2_home_pct": 72.0,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 5.24,
-            "recent_margin_component": 2.1,
-            "recent_wins_component": 1.05,
-            "scoring_component": 0.58,
-            "rest_component": 0.0,
-            "player_component": 0.14
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 72.8,
       "revised_prediction": null,
@@ -6829,35 +6737,12 @@
       "prediction": {
         "home_pct": 71.5,
         "away_pct": 28.5,
+        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por Elo previo y margen reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y ventaja de localía.",
-        "elo_baseline_home_pct": 70.0,
-        "factors": {
-          "elo_difference": 0.9236,
-          "margin_difference": 1.15,
-          "win_rate_difference": 0.3,
-          "scoring_difference": 0.25,
-          "defense_difference": 0.9,
-          "rest_difference": 0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 72.7,
-          "v2_home_pct": 70.2,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 4.81,
-            "recent_margin_component": 2.18,
-            "recent_wins_component": 0.35,
-            "scoring_component": 0.85,
-            "rest_component": 0.0,
-            "player_component": -0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 71.7,
       "revised_prediction": null,
@@ -6913,35 +6798,12 @@
       "prediction": {
         "home_pct": 53.0,
         "away_pct": 47.0,
+        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por descanso y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 37.2,
-        "factors": {
-          "elo_difference": -1.4593,
-          "margin_difference": -0.25,
-          "win_rate_difference": 0.0,
-          "scoring_difference": 0.26,
-          "defense_difference": -0.51,
-          "rest_difference": 0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 43.0,
-          "v2_home_pct": 63.0,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 1.49,
-            "recent_margin_component": 1.58,
-            "recent_wins_component": 0.43,
-            "scoring_component": 0.6,
-            "rest_component": 0.0,
-            "player_component": 0.09
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 62.4,
       "revised_prediction": null,
@@ -7005,35 +6867,12 @@
       "prediction": {
         "home_pct": 56.6,
         "away_pct": 43.4,
+        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y anotación reciente. Señales V2: Ventaja por ventaja de localía y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 46.4,
-        "factors": {
-          "elo_difference": -0.7974,
-          "margin_difference": 0.34,
-          "win_rate_difference": 0.0,
-          "scoring_difference": 0.38,
-          "defense_difference": -0.04,
-          "rest_difference": -0.25
-        },
-        "hybrid": {
-          "v3_home_pct": 49.2,
-          "v2_home_pct": 63.9,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": 1.69,
-            "recent_margin_component": 1.92,
-            "recent_wins_component": 0.26,
-            "scoring_component": 0.61,
-            "rest_component": 0.0,
-            "player_component": 0.2
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 63.0,
       "revised_prediction": null,
@@ -7097,35 +6936,12 @@
       "prediction": {
         "home_pct": 40.7,
         "away_pct": 59.3,
+        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
         "model": "hybrid-v2-v3-experimental",
         "experimental": true,
         "calibrated": false,
-        "reason": "Híbrido V2/V3: Ventaja V3 por margen reciente y defensa reciente. Señales V2: Ventaja por mejor rendimiento ante sus rivales y mejor margen de puntos reciente.",
-        "elo_baseline_home_pct": 55.7,
-        "factors": {
-          "elo_difference": -0.1502,
-          "margin_difference": -0.98,
-          "win_rate_difference": -0.4,
-          "scoring_difference": -0.09,
-          "defense_difference": -0.89,
-          "rest_difference": 0.0
-        },
-        "hybrid": {
-          "v3_home_pct": 52.5,
-          "v2_home_pct": 29.0,
-          "v3_weight_pct": 50,
-          "v2_weight_pct": 50,
-          "v2_factors": {
-            "home_advantage_points": 2.2,
-            "elo_component": -7.32,
-            "recent_margin_component": -3.12,
-            "recent_wins_component": -1.09,
-            "scoring_component": -1.13,
-            "rest_component": 0.0,
-            "player_component": -0.27
-          }
-        },
-        "explanation": "Pronóstico experimental que combina 50% de la regresión logística V3 con 50% de las señales V2: Elo, forma, anotación, descanso y tendencia reciente de jugadores cuando está disponible. Solo usa datos previos."
+        "predicted_at": "2026-12-24T06:09:12.569221+00:00",
+        "locked": true
       },
       "elo_baseline_home_pct": 35.0,
       "revised_prediction": null,
